@@ -33,7 +33,8 @@
     "url": "https://sr.ht/~cadence/bibliogram/",
     "category": "utilidades",
     "note": "",
-    "added": "2021-03-19"
+    "added": "2021-03-19",
+    "icon": "icons/sr-ht.webp"
   },
   {
     "id": "nitter-2",
@@ -97,7 +98,8 @@
     "url": "https://sr.ht/~yerinalexey/gtranslate/",
     "category": "utilidades",
     "note": "",
-    "added": "2021-03-19"
+    "added": "2021-03-19",
+    "icon": "icons/sr-ht-2.webp"
   },
   {
     "id": "cloudflare-com",
@@ -218,7 +220,8 @@
     "url": "https://shadowlibraries.github.io/",
     "category": "busqueda",
     "note": "",
-    "added": "2022-06-04"
+    "added": "2022-06-04",
+    "icon": "icons/shadow-libraries.webp"
   },
   {
     "id": "start-me",
@@ -269,7 +272,8 @@
       "src": "img/trendhero.webp",
       "width": 640,
       "height": 368
-    }
+    },
+    "icon": "icons/trendhero.webp"
   },
   {
     "id": "translate",
@@ -397,7 +401,8 @@
       "src": "img/tailwindcss-com.webp",
       "width": 640,
       "height": 320
-    }
+    },
+    "icon": "icons/tailwindcss-com.webp"
   },
   {
     "id": "schools-seminars-and-courses-indico",
@@ -424,7 +429,8 @@
       "src": "img/digitalocean.webp",
       "width": 640,
       "height": 267
-    }
+    },
+    "icon": "icons/digitalocean.webp"
   },
   {
     "id": "github-find-active-forks-embeded-edition",
@@ -437,7 +443,8 @@
       "src": "img/github-find-active-forks-embeded-edition.webp",
       "width": 640,
       "height": 313
-    }
+    },
+    "icon": "icons/github-find-active-forks-embeded-edition.webp"
   },
   {
     "id": "trickster-dev",
@@ -500,7 +507,8 @@
       "src": "img/explorable-physics.webp",
       "width": 640,
       "height": 320
-    }
+    },
+    "icon": "icons/explorable-physics.webp"
   },
   {
     "id": "github-io",
@@ -508,7 +516,8 @@
     "url": "https://crul.github.io/CursoTeoriaCuanticaDeCamposJavierGarcia/",
     "category": "aprender",
     "note": "",
-    "added": "2022-07-04"
+    "added": "2022-07-04",
+    "icon": "icons/github-io.webp"
   },
   {
     "id": "repositorio",
@@ -533,7 +542,8 @@
     "url": "https://codeamigo.dev/lessons/preview/232",
     "category": "aprender",
     "note": "",
-    "added": "2022-07-05"
+    "added": "2022-07-05",
+    "icon": "icons/learn-by-doing.webp"
   },
   {
     "id": "listen-notes-the-best-podcast-search-eng",
@@ -616,7 +626,8 @@
     "url": "https://developer.chrome.com/docs/devtools/css/animations/",
     "category": "aprender",
     "note": "",
-    "added": "2022-07-20"
+    "added": "2022-07-20",
+    "icon": "icons/css-scan-3.webp"
   },
   {
     "id": "css-scan-2",
@@ -624,7 +635,8 @@
     "url": "https://chrome.google.com/webstore/detail/css-inspector/ncgpjidaohcjajcpafgagmejnooepbml/related",
     "category": "aprender",
     "note": "",
-    "added": "2022-07-20"
+    "added": "2022-07-20",
+    "icon": "icons/css-scan-2.webp"
   },
   {
     "id": "curso-c-introduccion",
@@ -677,7 +689,13 @@
     "url": "https://active2022.icmab.es/",
     "category": "diseno",
     "note": "",
-    "added": "2022-07-26"
+    "added": "2022-07-26",
+    "icon": "icons/active2022.webp",
+    "image": {
+      "src": "img/active2022.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "machine-learning-papers",
@@ -698,7 +716,8 @@
       "src": "img/metaosint.webp",
       "width": 640,
       "height": 616
-    }
+    },
+    "icon": "icons/metaosint.webp"
   },
   {
     "id": "original-usenet-physics-faq",
@@ -724,7 +743,12 @@
     "category": "diseno",
     "note": "",
     "added": "2022-10-26",
-    "icon": "icons/nikhef.webp"
+    "icon": "icons/nikhef.webp",
+    "image": {
+      "src": "img/nikhef.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "the-markup",
@@ -737,7 +761,8 @@
       "src": "img/the-markup.webp",
       "width": 640,
       "height": 335
-    }
+    },
+    "icon": "icons/the-markup.webp"
   },
   {
     "id": "how-netlify-supabase-enables-supa-dx",
@@ -799,7 +824,12 @@
     "category": "diseno",
     "note": "",
     "added": "2022-10-26",
-    "icon": "icons/astron.webp"
+    "icon": "icons/astron.webp",
+    "image": {
+      "src": "img/astron.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "slite",
@@ -836,7 +866,12 @@
     "category": "diseno",
     "note": "",
     "added": "2022-11-20",
-    "icon": "icons/youtube-com.webp"
+    "icon": "icons/youtube-com.webp",
+    "image": {
+      "src": "img/youtube-com.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "infinity",
@@ -889,7 +924,8 @@
     "url": "https://www.quantamagazine.org/crucial-computer-program-for-particle-physics-at-risk-of-obsolescence-20221201",
     "category": "aprender",
     "note": "",
-    "added": "2022-12-02"
+    "added": "2022-12-02",
+    "icon": "icons/quantamagazine-org.webp"
   },
   {
     "id": "think-better-decide-better-live-better",
@@ -916,7 +952,8 @@
       "src": "img/midjourney-documentation.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/midjourney-documentation.webp"
   },
   {
     "id": "congress-wiki",
@@ -929,7 +966,8 @@
       "src": "img/congress-wiki.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/congress-wiki.webp"
   },
   {
     "id": "superannotate",
@@ -995,7 +1033,8 @@
       "src": "img/machine-learning-model-reveals-protein-f.webp",
       "width": 500,
       "height": 250
-    }
+    },
+    "icon": "icons/machine-learning-model-reveals-protein-f.webp"
   },
   {
     "id": "agencia-digital",
@@ -1004,7 +1043,12 @@
     "category": "diseno",
     "note": "",
     "added": "2022-10-27",
-    "icon": "icons/agencia-digital.webp"
+    "icon": "icons/agencia-digital.webp",
+    "image": {
+      "src": "img/agencia-digital.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "product-hunt-2022-rewind",
@@ -1144,7 +1188,13 @@
     "url": "https://store.google.com/us/",
     "category": "diseno",
     "note": "",
-    "added": "2023-01-19"
+    "added": "2023-01-19",
+    "icon": "icons/ask-more-of-your-phone.webp",
+    "image": {
+      "src": "img/ask-more-of-your-phone.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "gpt-3-is-the-best-journal-i-ve-ever-used-2",
@@ -1179,7 +1229,8 @@
       "src": "img/megaphone-by-spotify.webp",
       "width": 640,
       "height": 352
-    }
+    },
+    "icon": "icons/megaphone-by-spotify.webp"
   },
   {
     "id": "adplist",
@@ -1243,7 +1294,8 @@
     "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Matrices_and_determinants/",
     "category": "aprender",
     "note": "",
-    "added": "2023-02-12"
+    "added": "2023-02-12",
+    "icon": "icons/matrices-and-determinants.webp"
   },
   {
     "id": "the-blog-of-maxime-heckel",
@@ -1256,7 +1308,8 @@
       "src": "img/the-blog-of-maxime-heckel.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/the-blog-of-maxime-heckel.webp"
   },
   {
     "id": "motionity",
@@ -1283,7 +1336,8 @@
       "src": "img/storing-openai-embeddings-in-postgres-wi.webp",
       "width": 640,
       "height": 360
-    }
+    },
+    "icon": "icons/storing-openai-embeddings-in-postgres-wi.webp"
   },
   {
     "id": "la-primera-linea-del-servicio-al-cliente",
@@ -1315,7 +1369,12 @@
     "category": "diseno",
     "note": "",
     "added": "2023-02-22",
-    "icon": "icons/bain-company.webp"
+    "icon": "icons/bain-company.webp",
+    "image": {
+      "src": "img/bain-company.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "lesswrong",
@@ -1365,7 +1424,8 @@
       "src": "img/replicate.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/replicate.webp"
   },
   {
     "id": "writeout-ai",
@@ -1410,7 +1470,8 @@
     "url": "https://www.xuetangx.com/search?query=physics&page=1&ss=manual_search&channel=i.area.manual_search",
     "category": "aprender",
     "note": "",
-    "added": "2023-03-05"
+    "added": "2023-03-05",
+    "icon": "icons/xuetangx-online-courses-from-top-univers.webp"
   },
   {
     "id": "excalidraw",
@@ -1437,7 +1498,8 @@
       "src": "img/ai-cto-for-codebases.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/ai-cto-for-codebases.webp"
   },
   {
     "id": "windstatic-com",
@@ -1450,7 +1512,8 @@
       "src": "img/windstatic-com.webp",
       "width": 440,
       "height": 110
-    }
+    },
+    "icon": "icons/windstatic-com.webp"
   },
   {
     "id": "hue-tools",
@@ -1458,7 +1521,13 @@
     "url": "https://hue.tools/",
     "category": "diseno",
     "note": "",
-    "added": "2023-03-22"
+    "added": "2023-03-22",
+    "icon": "icons/hue-tools.webp",
+    "image": {
+      "src": "img/hue-tools.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "motion-canvas",
@@ -1507,7 +1576,8 @@
       "src": "img/runway-ai-festival-2027.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/runway-ai-festival-2027.webp"
   },
   {
     "id": "most-useful-chatgpt-prompts-explainthis",
@@ -1535,7 +1605,8 @@
       "src": "img/inflection-ai.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/inflection-ai.webp"
   },
   {
     "id": "in-a-first-astronomers-spot-a-star-swall",
@@ -1548,7 +1619,8 @@
       "src": "img/in-a-first-astronomers-spot-a-star-swall.webp",
       "width": 640,
       "height": 427
-    }
+    },
+    "icon": "icons/in-a-first-astronomers-spot-a-star-swall.webp"
   },
   {
     "id": "geo-search-tool",
@@ -1613,7 +1685,8 @@
       "src": "img/ai-powered.webp",
       "width": 640,
       "height": 360
-    }
+    },
+    "icon": "icons/ai-powered.webp"
   },
   {
     "id": "reverse-photo-lookup",
@@ -1640,7 +1713,8 @@
       "src": "img/microanalytics-io.webp",
       "width": 640,
       "height": 360
-    }
+    },
+    "icon": "icons/microanalytics-io.webp"
   },
   {
     "id": "producter-co",
@@ -1730,7 +1804,13 @@
     "url": "https://fly.io/docs/about/pricing/",
     "category": "diseno",
     "note": "",
-    "added": "2023-07-10"
+    "added": "2023-07-10",
+    "icon": "icons/fly-io.webp",
+    "image": {
+      "src": "img/fly-io.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "llamaindex-0-8-22",
@@ -1772,7 +1852,8 @@
       "src": "img/engineering-career-map.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/engineering-career-map.webp"
   },
   {
     "id": "browse-30-000-ai-voice-models-for-rvc",
@@ -1780,7 +1861,8 @@
     "url": "https://voice-models.com/",
     "category": "ia",
     "note": "",
-    "added": "2023-10-06"
+    "added": "2023-10-06",
+    "icon": "icons/browse-30-000-ai-voice-models-for-rvc.webp"
   },
   {
     "id": "runway-pricing",
@@ -1807,7 +1889,8 @@
       "src": "img/your-ai-work-assistant.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/your-ai-work-assistant.webp"
   },
   {
     "id": "runway-pricing-2",
@@ -1820,7 +1903,8 @@
       "src": "img/runway-pricing-2.webp",
       "width": 640,
       "height": 335
-    }
+    },
+    "icon": "icons/runway-pricing-2.webp"
   },
   {
     "id": "lemonade",
@@ -1854,7 +1938,8 @@
       "src": "img/mashable-com.webp",
       "width": 640,
       "height": 360
-    }
+    },
+    "icon": "icons/mashable-com.webp"
   },
   {
     "id": "an-exabyte-of-disk-storage-at-cern",
@@ -1862,7 +1947,8 @@
     "url": "https://home.cern/news/news/computing/exabyte-disk-storage-cern",
     "category": "aprender",
     "note": "",
-    "added": "2023-09-29"
+    "added": "2023-09-29",
+    "icon": "icons/an-exabyte-of-disk-storage-at-cern.webp"
   },
   {
     "id": "build-backends-fast",
@@ -1889,7 +1975,8 @@
       "src": "img/design-studio-shaping-web3-tech-ai-horiz.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/design-studio-shaping-web3-tech-ai-horiz.webp"
   },
   {
     "id": "uc-cl",
@@ -1911,7 +1998,8 @@
     "url": "https://blog.langchain.dev/the-prompt-landscape/",
     "category": "ia",
     "note": "",
-    "added": "2023-10-26"
+    "added": "2023-10-26",
+    "icon": "icons/the-prompt-landscape.webp"
   },
   {
     "id": "puck-the-latest-news-with-smart-and-enga",
@@ -1933,7 +2021,8 @@
       "src": "img/bgr.webp",
       "width": 640,
       "height": 359
-    }
+    },
+    "icon": "icons/bgr.webp"
   },
   {
     "id": "view-transitions",
@@ -1958,7 +2047,8 @@
     "url": "https://flamingtempura.github.io/bibtex-tidy/index.html",
     "category": "herramientas",
     "note": "",
-    "added": "2023-11-20"
+    "added": "2023-11-20",
+    "icon": "icons/clean-up-bibtex-files.webp"
   },
   {
     "id": "ai-dubbing-studio-localize-content-in-90",
@@ -2059,7 +2149,8 @@
       "src": "img/sit-rafa-pastuszak.webp",
       "width": 640,
       "height": 350
-    }
+    },
+    "icon": "icons/sit-rafa-pastuszak.webp"
   },
   {
     "id": "youtube-com-2",
@@ -2068,7 +2159,12 @@
     "category": "diseno",
     "note": "",
     "added": "2024-01-23",
-    "icon": "icons/youtube-com-2.webp"
+    "icon": "icons/youtube-com-2.webp",
+    "image": {
+      "src": "img/youtube-com-2.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "better-stack",
@@ -2090,7 +2186,13 @@
     "url": "https://ifp.org/",
     "category": "diseno",
     "note": "",
-    "added": "2024-01-14"
+    "added": "2024-01-14",
+    "icon": "icons/the-institute-for-progress.webp",
+    "image": {
+      "src": "img/the-institute-for-progress.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "deeplearning-ai",
@@ -2099,7 +2201,12 @@
     "category": "diseno",
     "note": "",
     "added": "2024-01-15",
-    "icon": "icons/deeplearning-ai.webp"
+    "icon": "icons/deeplearning-ai.webp",
+    "image": {
+      "src": "img/deeplearning-ai.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "tampereen-yliopisto-ja-tamk",
@@ -2112,7 +2219,8 @@
       "src": "img/tampereen-yliopisto-ja-tamk.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/tampereen-yliopisto-ja-tamk.webp"
   },
   {
     "id": "easybranding",
@@ -2133,7 +2241,8 @@
       "src": "img/albert-laszlo-barabasi.webp",
       "width": 640,
       "height": 640
-    }
+    },
+    "icon": "icons/albert-laszlo-barabasi.webp"
   },
   {
     "id": "build-fast-secure-websites",
@@ -2190,7 +2299,8 @@
       "src": "img/pitch.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/pitch.webp"
   },
   {
     "id": "qutech-scholarship-8211-qutech-academy",
@@ -2199,7 +2309,12 @@
     "category": "diseno",
     "note": "",
     "added": "2024-01-24",
-    "icon": "icons/qutech-scholarship-8211-qutech-academy.webp"
+    "icon": "icons/qutech-scholarship-8211-qutech-academy.webp",
+    "image": {
+      "src": "img/qutech-scholarship-8211-qutech-academy.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "universidad-nacional-de-ingenieria-2",
@@ -2219,10 +2334,10 @@
   },
   {
     "id": "geospy",
-    "name": "GeoSpy",
+    "name": "TIB Geoestimation",
     "url": "https://labs.tib.eu/geoestimation/",
     "category": "busqueda",
-    "note": "",
+    "note": "[EN] Estima en qué lugar del mundo se tomó una foto.",
     "added": "2024-01-27"
   },
   {
@@ -2236,7 +2351,8 @@
       "src": "img/emergence.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/emergence.webp"
   },
   {
     "id": "universidad-nacional-de-ingenieria",
@@ -2249,7 +2365,8 @@
       "src": "img/universidad-nacional-de-ingenieria.webp",
       "width": 640,
       "height": 427
-    }
+    },
+    "icon": "icons/universidad-nacional-de-ingenieria.webp"
   },
   {
     "id": "huemint",
@@ -2257,7 +2374,13 @@
     "url": "https://huemint.com/website-monochrome/",
     "category": "diseno",
     "note": "",
-    "added": "2024-03-04"
+    "added": "2024-03-04",
+    "icon": "icons/huemint.webp",
+    "image": {
+      "src": "img/huemint.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "theblock-co",
@@ -2312,7 +2435,8 @@
       "src": "img/a-little-less-on-your-mind.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/a-little-less-on-your-mind.webp"
   },
   {
     "id": "curated",
@@ -2353,7 +2477,8 @@
       "src": "img/404s-design.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/404s-design.webp"
   },
   {
     "id": "remove-bg-for-free-online",
@@ -2408,7 +2533,8 @@
       "src": "img/hunterbrook.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/hunterbrook.webp"
   },
   {
     "id": "github-education-intro-to-github-flow",
@@ -2443,7 +2569,8 @@
       "src": "img/notion.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/notion.webp"
   },
   {
     "id": "saaskits-dev",
@@ -2483,7 +2610,8 @@
       "src": "img/build-your-ideas-for-six-weeks.webp",
       "width": 640,
       "height": 335
-    }
+    },
+    "icon": "icons/build-your-ideas-for-six-weeks.webp"
   },
   {
     "id": "charlota-k-blunarova",
@@ -2496,7 +2624,8 @@
       "src": "img/charlota-k-blunarova.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/charlota-k-blunarova.webp"
   },
   {
     "id": "what-makes-an-album-the-greatest-of-all-",
@@ -2625,7 +2754,8 @@
       "src": "img/empathy.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/empathy.webp"
   },
   {
     "id": "shift-nudge",
@@ -2694,7 +2824,8 @@
       "src": "img/everything-app-for-your-teams.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/everything-app-for-your-teams.webp"
   },
   {
     "id": "air-street-events-events-calendar",
@@ -2703,7 +2834,12 @@
     "category": "diseno",
     "note": "",
     "added": "2024-06-29",
-    "icon": "icons/air-street-events-events-calendar.webp"
+    "icon": "icons/air-street-events-events-calendar.webp",
+    "image": {
+      "src": "img/air-street-events-events-calendar.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "canopi-2",
@@ -2724,7 +2860,8 @@
       "src": "img/astro.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/astro.webp"
   },
   {
     "id": "your-new-home-for-health",
@@ -2737,7 +2874,8 @@
       "src": "img/your-new-home-for-health.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/your-new-home-for-health.webp"
   },
   {
     "id": "fey-joined-wealthsimple",
@@ -2778,7 +2916,8 @@
       "src": "img/marketing-examples.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/marketing-examples.webp"
   },
   {
     "id": "how-we-help-users-resend",
@@ -2814,7 +2953,8 @@
       "src": "img/the-ultimate-music-accessory-for-your-ma.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/the-ultimate-music-accessory-for-your-ma.webp"
   },
   {
     "id": "stripe-dot-dev",
@@ -2841,7 +2981,8 @@
       "src": "img/aave.webp",
       "width": 640,
       "height": 360
-    }
+    },
+    "icon": "icons/aave.webp"
   },
   {
     "id": "continue-acquired-by-cursor",
@@ -2849,7 +2990,13 @@
     "url": "https://www.continue.dev/",
     "category": "diseno",
     "note": "",
-    "added": "2024-09-30"
+    "added": "2024-09-30",
+    "icon": "icons/continue-acquired-by-cursor.webp",
+    "image": {
+      "src": "img/continue-acquired-by-cursor.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "using-chatgpt-to-reverse-engineer-minifi",
@@ -2889,7 +3036,8 @@
       "src": "img/family-values.webp",
       "width": 640,
       "height": 338
-    }
+    },
+    "icon": "icons/family-values.webp"
   },
   {
     "id": "net-au",
@@ -2912,7 +3060,12 @@
     "category": "diseno",
     "note": "",
     "added": "2024-12-15",
-    "icon": "icons/sona.webp"
+    "icon": "icons/sona.webp",
+    "image": {
+      "src": "img/sona.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "oldmapsonline-org",
@@ -2934,7 +3087,8 @@
       "src": "img/writing-examples.webp",
       "width": 640,
       "height": 335
-    }
+    },
+    "icon": "icons/writing-examples.webp"
   },
   {
     "id": "learn-your-way",
@@ -2942,7 +3096,8 @@
     "url": "https://illuminate.google.com/home",
     "category": "ia",
     "note": "",
-    "added": "2024-10-08"
+    "added": "2024-10-08",
+    "icon": "icons/learn-your-way.webp"
   },
   {
     "id": "deta-surf",
@@ -3005,7 +3160,8 @@
       "src": "img/public-com.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/public-com.webp"
   },
   {
     "id": "plot",
@@ -3018,7 +3174,8 @@
       "src": "img/plot.webp",
       "width": 640,
       "height": 433
-    }
+    },
+    "icon": "icons/plot.webp"
   },
   {
     "id": "spiral",
@@ -3089,7 +3246,8 @@
       "src": "img/luma.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/luma.webp"
   },
   {
     "id": "the-process-platform",
@@ -3159,7 +3317,8 @@
       "src": "img/highlight-ai.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/highlight-ai.webp"
   },
   {
     "id": "tollbit-com",
@@ -3186,7 +3345,8 @@
       "src": "img/fixify.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/fixify.webp"
   },
   {
     "id": "ebay-facebook",
@@ -3208,7 +3368,13 @@
     "url": "https://docs.highlightai.com/learn/developers/",
     "category": "diseno",
     "note": "",
-    "added": "2024-12-16"
+    "added": "2024-12-16",
+    "icon": "icons/highlight-ai-2.webp",
+    "image": {
+      "src": "img/highlight-ai-2.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "reactive-network",
@@ -3238,7 +3404,12 @@
     "category": "diseno",
     "note": "",
     "added": "2024-12-16",
-    "icon": "icons/arcade-ai-design-unique-products-with-ai.webp"
+    "icon": "icons/arcade-ai-design-unique-products-with-ai.webp",
+    "image": {
+      "src": "img/arcade-ai-design-unique-products-with-ai.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "agentic-work-management-de-asana",
@@ -3279,7 +3450,8 @@
       "src": "img/cerebras-ai-blog.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/cerebras-ai-blog.webp"
   },
   {
     "id": "upsolve-ai",
@@ -3292,7 +3464,8 @@
       "src": "img/upsolve-ai.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/upsolve-ai.webp"
   },
   {
     "id": "prelude",
@@ -3305,7 +3478,8 @@
       "src": "img/prelude.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/prelude.webp"
   },
   {
     "id": "measure-and-improve-real-world-voice-ai-",
@@ -3342,7 +3516,13 @@
     "url": "https://docs.phidata.com/introduction",
     "category": "diseno",
     "note": "",
-    "added": "2024-12-16"
+    "added": "2024-12-16",
+    "icon": "icons/phidata.webp",
+    "image": {
+      "src": "img/phidata.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "sana",
@@ -3369,7 +3549,8 @@
       "src": "img/11x.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/11x.webp"
   },
   {
     "id": "epoch-ai",
@@ -3382,7 +3563,8 @@
       "src": "img/epoch-ai.webp",
       "width": 640,
       "height": 361
-    }
+    },
+    "icon": "icons/epoch-ai.webp"
   },
   {
     "id": "lamatic",
@@ -3395,7 +3577,8 @@
       "src": "img/lamatic.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/lamatic.webp"
   },
   {
     "id": "what-will-you-ship",
@@ -3408,7 +3591,8 @@
       "src": "img/what-will-you-ship.webp",
       "width": 640,
       "height": 335
-    }
+    },
+    "icon": "icons/what-will-you-ship.webp"
   },
   {
     "id": "krea",
@@ -3435,7 +3619,8 @@
       "src": "img/professional-class-ai.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/professional-class-ai.webp"
   },
   {
     "id": "koncile",
@@ -3448,7 +3633,8 @@
       "src": "img/koncile.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/koncile.webp"
   },
   {
     "id": "trellis-ai",
@@ -3461,7 +3647,8 @@
       "src": "img/trellis-ai.webp",
       "width": 640,
       "height": 383
-    }
+    },
+    "icon": "icons/trellis-ai.webp"
   },
   {
     "id": "api-parrot",
@@ -3469,7 +3656,8 @@
     "url": "https://docs.apiparrot.com/docs/getting-started/download-and-install-apiparrot/",
     "category": "herramientas",
     "note": "",
-    "added": "2025-01-11"
+    "added": "2025-01-11",
+    "icon": "icons/api-parrot.webp"
   },
   {
     "id": "the-agentic-cloud-for-healthcare",
@@ -3492,7 +3680,12 @@
     "category": "diseno",
     "note": "",
     "added": "2025-01-18",
-    "icon": "icons/scrapeless-agent-browser-ai-scraper-web-.webp"
+    "icon": "icons/scrapeless-agent-browser-ai-scraper-web-.webp",
+    "image": {
+      "src": "img/scrapeless-agent-browser-ai-scraper-web-.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "halliday-g2",
@@ -3541,7 +3734,12 @@
     "category": "diseno",
     "note": "",
     "added": "2025-03-17",
-    "icon": "icons/jakelazaroff-com.webp"
+    "icon": "icons/jakelazaroff-com.webp",
+    "image": {
+      "src": "img/jakelazaroff-com.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "model-context-protocol",
@@ -3618,7 +3816,8 @@
       "src": "img/take-your-notes-with-you.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/take-your-notes-with-you.webp"
   },
   {
     "id": "ghost-the-independent-substack-alternati",
@@ -3668,7 +3867,8 @@
       "src": "img/san-francisco-ca.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/san-francisco-ca.webp"
   },
   {
     "id": "accrual-automation-software",
@@ -3681,7 +3881,8 @@
       "src": "img/accrual-automation-software.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/accrual-automation-software.webp"
   },
   {
     "id": "speechmatics-2",
@@ -3732,7 +3933,12 @@
     "category": "diseno",
     "note": "",
     "added": "2025-05-28",
-    "icon": "icons/protocol-development-planning.webp"
+    "icon": "icons/protocol-development-planning.webp",
+    "image": {
+      "src": "img/protocol-development-planning.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "endless-tools",
@@ -3745,7 +3951,8 @@
       "src": "img/endless-tools.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/endless-tools.webp"
   },
   {
     "id": "superai-global-2027",
@@ -3758,7 +3965,8 @@
       "src": "img/superai-global-2027.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/superai-global-2027.webp"
   },
   {
     "id": "massiveonlinemarketing-nl",
@@ -3767,7 +3975,12 @@
     "category": "diseno",
     "note": "",
     "added": "2025-05-24",
-    "icon": "icons/massiveonlinemarketing-nl.webp"
+    "icon": "icons/massiveonlinemarketing-nl.webp",
+    "image": {
+      "src": "img/massiveonlinemarketing-nl.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "the-html-review-04",
@@ -3846,7 +4059,8 @@
       "src": "img/the-openai-files.webp",
       "width": 640,
       "height": 334
-    }
+    },
+    "icon": "icons/the-openai-files.webp"
   },
   {
     "id": "making-software",
@@ -3895,7 +4109,8 @@
       "src": "img/sudowrite.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/sudowrite.webp"
   },
   {
     "id": "poliigon",
@@ -3936,7 +4151,8 @@
       "src": "img/edu-au.webp",
       "width": 640,
       "height": 360
-    }
+    },
+    "icon": "icons/edu-au.webp"
   },
   {
     "id": "royal-society",
@@ -3963,7 +4179,8 @@
       "src": "img/your-favorite-crypto-wallet.webp",
       "width": 640,
       "height": 338
-    }
+    },
+    "icon": "icons/your-favorite-crypto-wallet.webp"
   },
   {
     "id": "livestreams",
@@ -4002,7 +4219,13 @@
     "url": "https://hellojames.co.uk/writing/better-feedback/",
     "category": "diseno",
     "note": "",
-    "added": "2025-09-30"
+    "added": "2025-09-30",
+    "icon": "icons/hellojames.webp",
+    "image": {
+      "src": "img/hellojames.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "select26",
@@ -4043,7 +4266,8 @@
       "src": "img/bullish-europe.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/bullish-europe.webp"
   },
   {
     "id": "markup-ai",
@@ -4056,7 +4280,8 @@
       "src": "img/markup-ai.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/markup-ai.webp"
   },
   {
     "id": "data-gov-sg",
@@ -4105,7 +4330,8 @@
       "src": "img/pioneer-by-fin.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/pioneer-by-fin.webp"
   },
   {
     "id": "interactive-presentations",
@@ -4146,7 +4372,8 @@
       "src": "img/ai-for-mental-health.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/ai-for-mental-health.webp"
   },
   {
     "id": "roundhillinvestments-com",
@@ -4159,7 +4386,8 @@
       "src": "img/roundhillinvestments-com.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/roundhillinvestments-com.webp"
   },
   {
     "id": "quant-by-sourcetable-2",
@@ -4200,7 +4428,8 @@
       "src": "img/advanced-framer.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/advanced-framer.webp"
   },
   {
     "id": "firecrawl",
@@ -4269,7 +4498,8 @@
       "src": "img/sketch-animate-share.webp",
       "width": 640,
       "height": 360
-    }
+    },
+    "icon": "icons/sketch-animate-share.webp"
   },
   {
     "id": "expo",
@@ -4282,7 +4512,8 @@
       "src": "img/expo.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/expo.webp"
   },
   {
     "id": "new-jersey-s-rising-coastal-risk",
@@ -4295,7 +4526,8 @@
       "src": "img/new-jersey-s-rising-coastal-risk.webp",
       "width": 640,
       "height": 335
-    }
+    },
+    "icon": "icons/new-jersey-s-rising-coastal-risk.webp"
   },
   {
     "id": "axios-com",
@@ -4336,7 +4568,8 @@
       "src": "img/first-article.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/first-article.webp"
   },
   {
     "id": "recovery-com-find-addiction-mental-healt",
@@ -4366,7 +4599,12 @@
     "category": "diseno",
     "note": "",
     "added": "2025-10-18",
-    "icon": "icons/tech.webp"
+    "icon": "icons/tech.webp",
+    "image": {
+      "src": "img/tech.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "dedalus-labs-2",
@@ -4379,7 +4617,8 @@
       "src": "img/dedalus-labs-2.webp",
       "width": 640,
       "height": 360
-    }
+    },
+    "icon": "icons/dedalus-labs-2.webp"
   },
   {
     "id": "dedalus-labs",
@@ -4414,7 +4653,8 @@
       "src": "img/luzia-your-intelligent-assistant-at-a-cl.webp",
       "width": 640,
       "height": 640
-    }
+    },
+    "icon": "icons/luzia-your-intelligent-assistant-at-a-cl.webp"
   },
   {
     "id": "luzia-your-intelligent-assistant-at-a-cl-5",
@@ -4436,7 +4676,8 @@
       "src": "img/luzia-your-intelligent-assistant-at-a-cl-3.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/luzia-your-intelligent-assistant-at-a-cl-3.webp"
   },
   {
     "id": "details-so",
@@ -4450,7 +4691,8 @@
       "src": "img/details-so.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/details-so.webp"
   },
   {
     "id": "luzia-your-intelligent-assistant-at-a-cl-2",
@@ -4477,7 +4719,8 @@
       "src": "img/luzia-your-intelligent-assistant-at-a-cl-4.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/luzia-your-intelligent-assistant-at-a-cl-4.webp"
   },
   {
     "id": "better-insights-faster",
@@ -4486,7 +4729,12 @@
     "category": "diseno",
     "note": "",
     "added": "2025-11-23",
-    "icon": "icons/better-insights-faster.webp"
+    "icon": "icons/better-insights-faster.webp",
+    "image": {
+      "src": "img/better-insights-faster.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "pricing-2",
@@ -4551,7 +4799,12 @@
     "category": "diseno",
     "note": "",
     "added": "2025-11-06",
-    "icon": "icons/modular-cloud.webp"
+    "icon": "icons/modular-cloud.webp",
+    "image": {
+      "src": "img/modular-cloud.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "design-tools",
@@ -4559,7 +4812,12 @@
     "url": "https://www.cloudcb.me/pattern-composition.html",
     "category": "diseno",
     "note": "",
-    "added": "2025-11-25"
+    "added": "2025-11-25",
+    "image": {
+      "src": "img/design-tools.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "momentic-3",
@@ -4567,7 +4825,13 @@
     "url": "https://www.modelml.com/",
     "category": "diseno",
     "note": "",
-    "added": "2025-11-30"
+    "added": "2025-11-30",
+    "icon": "icons/momentic-3.webp",
+    "image": {
+      "src": "img/momentic-3.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "momentic-2",
@@ -4580,7 +4844,8 @@
       "src": "img/momentic-2.webp",
       "width": 640,
       "height": 337
-    }
+    },
+    "icon": "icons/momentic-2.webp"
   },
   {
     "id": "momentic-5",
@@ -4607,7 +4872,8 @@
       "src": "img/people-at-the-quantum-field-theory-centr.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/people-at-the-quantum-field-theory-centr.webp"
   },
   {
     "id": "keeper-the-ai-matchmaker-that-finds-the--2",
@@ -4620,7 +4886,8 @@
       "src": "img/keeper-the-ai-matchmaker-that-finds-the--2.webp",
       "width": 640,
       "height": 337
-    }
+    },
+    "icon": "icons/keeper-the-ai-matchmaker-that-finds-the--2.webp"
   },
   {
     "id": "festival-dell",
@@ -4674,7 +4941,8 @@
       "src": "img/keeper-the-ai-matchmaker-that-finds-the--4.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/keeper-the-ai-matchmaker-that-finds-the--4.webp"
   },
   {
     "id": "keeper-the-ai-matchmaker-that-finds-the-",
@@ -4687,7 +4955,8 @@
       "src": "img/keeper-the-ai-matchmaker-that-finds-the-.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/keeper-the-ai-matchmaker-that-finds-the-.webp"
   },
   {
     "id": "keeper-the-ai-matchmaker-that-finds-the--3",
@@ -4700,7 +4969,8 @@
       "src": "img/keeper-the-ai-matchmaker-that-finds-the--3.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/keeper-the-ai-matchmaker-that-finds-the--3.webp"
   },
   {
     "id": "x402-org",
@@ -4791,7 +5061,13 @@
     "url": "https://www.dromerouniversity.com/",
     "category": "diseno",
     "note": "",
-    "added": "2026-03-06"
+    "added": "2026-03-06",
+    "icon": "icons/universidad-100-online.webp",
+    "image": {
+      "src": "img/universidad-100-online.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "domain-maps",
@@ -4799,7 +5075,12 @@
     "url": "https://domainmaps.co/",
     "category": "diseno",
     "note": "",
-    "added": "2026-03-06"
+    "added": "2026-03-06",
+    "image": {
+      "src": "img/domain-maps.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "self-hosted",
@@ -4829,7 +5110,13 @@
     "url": "https://explore.ghost.org/",
     "category": "diseno",
     "note": "",
-    "added": "2026-03-24"
+    "added": "2026-03-24",
+    "icon": "icons/ghost-explore.webp",
+    "image": {
+      "src": "img/ghost-explore.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "get-better-at-getting-better-2",
@@ -4842,7 +5129,8 @@
       "src": "img/get-better-at-getting-better-2.webp",
       "width": 640,
       "height": 360
-    }
+    },
+    "icon": "icons/get-better-at-getting-better-2.webp"
   },
   {
     "id": "josh-farrant",
@@ -4850,7 +5138,13 @@
     "url": "https://farrant.me/",
     "category": "diseno",
     "note": "",
-    "added": "2026-04-05"
+    "added": "2026-04-05",
+    "icon": "icons/josh-farrant.webp",
+    "image": {
+      "src": "img/josh-farrant.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "introducing-once",
@@ -4863,7 +5157,8 @@
       "src": "img/introducing-once.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/introducing-once.webp"
   },
   {
     "id": "dodo-payments",
@@ -4886,7 +5181,12 @@
     "category": "diseno",
     "note": "",
     "added": "2026-05-15",
-    "icon": "icons/summer-program-2026.webp"
+    "icon": "icons/summer-program-2026.webp",
+    "image": {
+      "src": "img/summer-program-2026.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "vantor-forging-the-new-frontier-of-spati",
@@ -4909,7 +5209,12 @@
     "category": "diseno",
     "note": "",
     "added": "2026-05-15",
-    "icon": "icons/zellify.webp"
+    "icon": "icons/zellify.webp",
+    "image": {
+      "src": "img/zellify.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "ndstudio-gov",
@@ -5014,7 +5319,13 @@
     "url": "https://openinnovation.ai/",
     "category": "diseno",
     "note": "",
-    "added": "2026-05-23"
+    "added": "2026-05-23",
+    "icon": "icons/open-innovation-ai.webp",
+    "image": {
+      "src": "img/open-innovation-ai.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "sunnie-kapar-2",
@@ -5065,7 +5376,12 @@
     "category": "diseno",
     "note": "",
     "added": "2026-09-04",
-    "icon": "icons/on-formtec-la-sujecion-que-te-libera.webp"
+    "icon": "icons/on-formtec-la-sujecion-que-te-libera.webp",
+    "image": {
+      "src": "img/on-formtec-la-sujecion-que-te-libera.webp",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "creative-studio-shaping-brands-visuals-a",
@@ -5106,7 +5422,8 @@
       "src": "img/v7-go.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/v7-go.webp"
   },
   {
     "id": "runey",
@@ -5133,7 +5450,8 @@
       "src": "img/design-inspiration.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/design-inspiration.webp"
   },
   {
     "id": "instinct-ai-personal-assistant-you-can-t",
@@ -5188,7 +5506,8 @@
       "src": "img/openbase.webp",
       "width": 640,
       "height": 640
-    }
+    },
+    "icon": "icons/openbase.webp"
   },
   {
     "id": "carter-ogunsola-creative-developer-brand-4",
@@ -5201,7 +5520,8 @@
       "src": "img/carter-ogunsola-creative-developer-brand-4.webp",
       "width": 640,
       "height": 336
-    }
+    },
+    "icon": "icons/carter-ogunsola-creative-developer-brand-4.webp"
   },
   {
     "id": "carter-ogunsola-creative-developer-brand-3",
@@ -5246,7 +5566,7 @@
   },
   {
     "id": "momentic-6",
-    "name": "Momentic",
+    "name": "Amp Free",
     "url": "https://web.archive.org/web/20251201175048/https://ampcode.com/free",
     "category": "diseno",
     "note": "",
