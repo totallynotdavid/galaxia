@@ -1,4 +1,5 @@
 import { entries } from "../data/entries.ts";
+import { describe } from "../describe.ts";
 import "./Latest.css";
 
 const newest = entries
@@ -19,7 +20,7 @@ export function Latest() {
           rel="noopener noreferrer"
         >
           <span className="latest-name">{entry.name}</span>
-          <span className="latest-note">{entry.note}</span>
+          <span className="latest-note">{describe(entry)}</span>
         </a>
       ))}
     </section>
