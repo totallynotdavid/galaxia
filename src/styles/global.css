@@ -32,9 +32,12 @@
 @layer base {
   :root {
     --ink: oklch(0.15 0 0);
-    --ink-muted: oklch(0 0 0 / 0.486);
-    --ink-faint: oklch(0 0 0 / 0.267);
+    /* Text needs 4.5:1 on --surface, so nothing lighter than muted holds text.
+       Faint is for icons. */
+    --ink-muted: oklch(0 0 0 / 0.57);
+    --ink-faint: oklch(0 0 0 / 0.44);
     --surface: oklch(0.97 0 0);
+    --surface-hover: oklch(0.945 0 0);
     --pill: oklch(0 0 0 / 0.063);
     --paper: oklch(1 0 0);
     --ease: cubic-bezier(0.2, 0, 0, 1);
