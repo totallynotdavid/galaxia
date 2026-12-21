@@ -33,13 +33,6 @@
     background: var(--paper);
   }
 
-  .empty {
-    padding: 48px 16px;
-    color: var(--ink-muted);
-    text-align: center;
-    overflow-wrap: anywhere;
-  }
-
   @media (max-width: 759px) {
     .main {
       margin-left: 0;

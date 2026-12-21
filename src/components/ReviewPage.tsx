@@ -61,7 +61,7 @@ function Row({ entry, problem }: Finding) {
 export function ReviewPage() {
   return (
     <div className="shell">
-      <Rail current="revision" base={import.meta.env.BASE_URL} />
+      <Rail current="revision" />
       <main className="main review">
         <header className="title-row">
           <h1 className="title">Enlaces por revisar</h1>

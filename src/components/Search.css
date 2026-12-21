@@ -1,20 +1,20 @@
 @layer components {
   .search {
-    display: block;
-    margin-left: auto;
+    --search-height: 28px;
+    position: relative;
+    margin-inline-start: auto;
     width: 200px;
   }
   .search input {
     width: 100%;
-    height: 28px;
-    padding: 0 12px;
+    height: var(--search-height);
+    padding-inline: 12px var(--search-height);
     border: 0;
     border-radius: 9999px;
     background: var(--pill);
     color: var(--ink);
     font: inherit;
-    outline-offset: 2px;
-    transition: background-color 0.12s var(--ease);
+    outline-offset: -2px;
   }
   .search input::placeholder {
     color: var(--ink-muted);
@@ -23,13 +23,48 @@
     appearance: none;
   }
 
+  .search-clear {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-end: 0;
+    display: grid;
+    place-items: center;
+    width: var(--search-height);
+    height: var(--search-height);
+    border-radius: 9999px;
+    color: var(--ink-muted);
+    transition-property: color, transform;
+    transition-duration: 0.12s;
+    transition-timing-function: var(--ease);
+  }
+  .search-clear::before {
+    content: "";
+    position: absolute;
+    inset: -6px -6px -6px -4px;
+  }
+  .search-clear svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.25;
+    stroke-linecap: round;
+  }
+  .search-clear:active {
+    transform: scale(0.96);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .search-clear:hover {
+      color: var(--ink);
+    }
+  }
+
   @media (max-width: 759px) {
     .search {
+      --search-height: 36px;
       width: 100%;
-      margin-top: 12px;
+      margin-block-start: 12px;
     }
     .search input {
-      height: 36px;
       font-size: 16px;
     }
   }

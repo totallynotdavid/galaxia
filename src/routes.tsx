@@ -1,6 +1,7 @@
-import { categories, home } from "./categories.ts";
+import { home } from "./categories.ts";
 import { FeedPage } from "./components/FeedPage.tsx";
 import { ReviewPage } from "./components/ReviewPage.tsx";
+import { sections } from "./data/sections.ts";
 import type { ReactElement } from "react";
 
 export type Route = {
@@ -17,7 +18,7 @@ export const routes: Route[] = [
     element: <FeedPage category={home} />,
     metadata: { title: `${site}: ${home.title}`, description: home.subtitle },
   },
-  ...categories.map((category) => ({
+  ...sections.map((category) => ({
     path: `/${category.slug}`,
     element: <FeedPage category={category} />,
     metadata: {
