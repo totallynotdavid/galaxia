@@ -27,7 +27,7 @@ export function FeedPage({ category }: { category: Category }) {
   return (
     <div className="shell">
       <Rail current={category.slug} />
-      <main className="main">
+      <main className="main" id="contenido" tabIndex={-1}>
         <header className="title-row" ref={header}>
           <h1 className="title">{category.title}</h1>
           <p className="subtitle">{category.subtitle}</p>

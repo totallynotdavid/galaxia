@@ -62,7 +62,7 @@ export function ReviewPage() {
   return (
     <div className="shell">
       <Rail current="revision" />
-      <main className="main review">
+      <main className="main review" id="contenido" tabIndex={-1}>
         <header className="title-row">
           <h1 className="title">Enlaces por revisar</h1>
           <p className="subtitle">Última comprobación: {day}</p>
