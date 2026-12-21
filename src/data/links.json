@@ -1,0 +1,503 @@
+{
+  "checked": "2026-12-21",
+  "problems": [
+    {
+      "id": "all-it-books-7e26",
+      "url": "https://www.allitebooks.org/",
+      "state": "doubtful",
+      "reason": "Certificado no válido"
+    },
+    {
+      "id": "ares-fd79",
+      "url": "https://ares.hankstoever.com/",
+      "state": "doubtful",
+      "reason": "Certificado no válido"
+    },
+    {
+      "id": "biblioteca-g-nesis-1-2-630d",
+      "url": "http://libgen.lc/",
+      "state": "dead",
+      "reason": "El dominio está en venta"
+    },
+    {
+      "id": "bookfi-1-duda-c92e",
+      "url": "http://en.bookfi.net/",
+      "state": "dead",
+      "reason": "La página fue retirada (410)"
+    },
+    {
+      "id": "boostnote-5a86",
+      "url": "https://boostnote.io/",
+      "state": "doubtful",
+      "reason": "Certificado no válido"
+    },
+    {
+      "id": "british-council-s-learning-english-e05e",
+      "url": "https://learnenglish.britishcouncil.org/",
+      "state": "doubtful",
+      "reason": "No respondió a tiempo"
+    },
+    {
+      "id": "c-mic-extra-1c03",
+      "url": "https://www.comicextra.com/",
+      "state": "doubtful",
+      "reason": "Certificado no válido"
+    },
+    {
+      "id": "cheveretodownloader-6be0",
+      "url": "https://github.com/MandoCoding/CheveretoDownloader",
+      "state": "dead",
+      "reason": "La página no existe (404)"
+    },
+    {
+      "id": "chimera-32ee",
+      "url": "https://notabug.org/Aesir/chimera",
+      "state": "dead",
+      "reason": "La página no existe (404)"
+    },
+    {
+      "id": "cnsexy-1cb8",
+      "url": "https://cnsexy.top/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "cocos-y-lucas-bcp-6290",
+      "url": "https://www.cocosylucasbcp.com/",
+      "state": "dead",
+      "reason": "El dominio está en venta"
+    },
+    {
+      "id": "course-hunter-83a8",
+      "url": "https://coursehunter.org/",
+      "state": "doubtful",
+      "reason": "Error del servidor (523)"
+    },
+    {
+      "id": "crwd-92a8",
+      "url": "https://www.crwd.to/discord/",
+      "state": "dead",
+      "reason": "El dominio está en venta"
+    },
+    {
+      "id": "deezloader-remix-deezer-b729",
+      "url": "https://notabug.org/RemixDevs/DeezloaderRemix",
+      "state": "dead",
+      "reason": "La página no existe (404)"
+    },
+    {
+      "id": "digital-socrates-7872",
+      "url": "https://www.socratesdigital.net/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "disposable-gmail-4c73",
+      "url": "https://gmailnator.com/",
+      "state": "doubtful",
+      "reason": "El dominio no responde"
+    },
+    {
+      "id": "dlscrib-scribd-eb53",
+      "url": "https://dlscrib.com/",
+      "state": "doubtful",
+      "reason": "El dominio no responde"
+    },
+    {
+      "id": "dynamic-drive-64da",
+      "url": "https://tools.dynamicdrive.com",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "esp-desarrolladores-719e",
+      "url": "http://www.esp-desarrolladores.com/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "eye-of-justice-747e",
+      "url": "https://www.eyeofjustice.com/od/",
+      "state": "doubtful",
+      "reason": "El dominio no responde"
+    },
+    {
+      "id": "falconmasters-8b6f",
+      "url": "http://www.falconmasters.com/tutoriales/como-hacer-slideshow/",
+      "state": "dead",
+      "reason": "La página no existe (404)"
+    },
+    {
+      "id": "fc2-web-05fd",
+      "url": "http://web.fc2.com/en/?lang=en",
+      "state": "doubtful",
+      "reason": "No respondió a tiempo"
+    },
+    {
+      "id": "filechef-6cbd",
+      "url": "https://filechef.com/",
+      "state": "dead",
+      "reason": "El dominio está en venta"
+    },
+    {
+      "id": "filepursuit-f600",
+      "url": "https://filepursuit.com/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "flag-cn-mm131-40eb",
+      "url": "https://www.mm131.net/",
+      "state": "doubtful",
+      "reason": "Certificado no válido"
+    },
+    {
+      "id": "flag-cn-mntp-174d",
+      "url": "https://www.mntp01.com/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "flag-cn-mziba-pago-1b58",
+      "url": "https://www.mziba.cc/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "flock-network",
+      "url": "https://www.flock.network/",
+      "state": "dead",
+      "reason": "El dominio está en venta"
+    },
+    {
+      "id": "fontkey-acab",
+      "url": "https://www.fontkey.design/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "fontspark-3836",
+      "url": "https://fontspark.app/",
+      "state": "doubtful",
+      "reason": "No respondió a tiempo"
+    },
+    {
+      "id": "get-the-font-b7c5",
+      "url": "https://www.getthefont.com/",
+      "state": "doubtful",
+      "reason": "Certificado no válido"
+    },
+    {
+      "id": "getpickle-ai",
+      "url": "https://getpickle.ai/",
+      "state": "dead",
+      "reason": "El dominio está en venta"
+    },
+    {
+      "id": "gooboodoo-google-play-books-5dcf",
+      "url": "https://github.com/vaibhavk97/GoBooDo",
+      "state": "dead",
+      "reason": "La página no existe (404)"
+    },
+    {
+      "id": "hikari-no-akari-ost-4468",
+      "url": "https://hikarinoakariost.info/",
+      "state": "doubtful",
+      "reason": "Certificado no válido"
+    },
+    {
+      "id": "ikoula-40cb",
+      "url": "https://order.ikoula.com/sign_in.php",
+      "state": "doubtful",
+      "reason": "Certificado no válido"
+    },
+    {
+      "id": "ixirc-6005",
+      "url": "https://ixirc.com/",
+      "state": "dead",
+      "reason": "El dominio está en venta"
+    },
+    {
+      "id": "jamps-discograf-as-f2dc",
+      "url": "http://jamps.com.ar/foro/portal.php",
+      "state": "doubtful",
+      "reason": "Error del servidor (503)"
+    },
+    {
+      "id": "lendx-3b0c",
+      "url": "https://lendx.org/",
+      "state": "doubtful",
+      "reason": "Certificado no válido"
+    },
+    {
+      "id": "mangazuki-a6d0",
+      "url": "https://raws.mangazuki.co/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "medco-1602",
+      "url": "https://medco.io/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "music-for-video-5085",
+      "url": "https://music-for-video.com/blog/free-sound-effects-for-videomakers",
+      "state": "dead",
+      "reason": "La página no existe (404)"
+    },
+    {
+      "id": "nmhdds-832f",
+      "url": "https://doyou.needmorehdd.space/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "notas-de-fourier-mit-0e35",
+      "url": "https://math.mit.edu/~jorloff/18.04/notes/topic4.pdf",
+      "state": "dead",
+      "reason": "La página no existe (404)"
+    },
+    {
+      "id": "nudegirls4u-0376",
+      "url": "https://nudegirls4u.com/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "nvshens-3450",
+      "url": "https://www.nvshens.net/",
+      "state": "doubtful",
+      "reason": "Certificado no válido"
+    },
+    {
+      "id": "oclc-classify-28ed",
+      "url": "http://classify.oclc.org/classify2/",
+      "state": "dead",
+      "reason": "La página no existe (404)"
+    },
+    {
+      "id": "oldest-search-bedb",
+      "url": "https://www.oldestsearch.com/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "openlibra-licencia-libre-b6e4",
+      "url": "https://openlibra.com/en/collection",
+      "state": "doubtful",
+      "reason": "El dominio no responde"
+    },
+    {
+      "id": "page-headers-98c0",
+      "url": "https://pageheaders.com/",
+      "state": "doubtful",
+      "reason": "Error del servidor (520)"
+    },
+    {
+      "id": "potion-templates-ff5f",
+      "url": "https://potion.so/templates",
+      "state": "doubtful",
+      "reason": "Certificado no válido"
+    },
+    {
+      "id": "privus-reader-294d",
+      "url": "https://privusreader.com/explore",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "problema-de-brown-university-adf4",
+      "url": "https://www.cfm.brown.edu/people/dobrush/am34/s18/hw/s5.pdf",
+      "state": "doubtful",
+      "reason": "No respondió a tiempo"
+    },
+    {
+      "id": "pronabec-beca-presidente-7ff6",
+      "url": "https://www.pronabec.gob.pe/beca-presidente/",
+      "state": "dead",
+      "reason": "La página no existe (404)"
+    },
+    {
+      "id": "python-curriculum",
+      "url": "https://app.learney.me/maps/PythonCurriculum",
+      "state": "dead",
+      "reason": "El dominio está en venta"
+    },
+    {
+      "id": "retrowave-radio-d738",
+      "url": "https://retrowave.ru/",
+      "state": "doubtful",
+      "reason": "No respondió a tiempo"
+    },
+    {
+      "id": "sci122-lab-kinematics-22b9",
+      "url": "https://www.honolulu.hawaii.edu/instruct/natsci/science/brill/sci122/SciLab/L6/kinelab.html",
+      "state": "dead",
+      "reason": "La página no existe (404)"
+    },
+    {
+      "id": "scihub-1-da09",
+      "url": "https://sci-hub.tw/",
+      "state": "dead",
+      "reason": "El dominio está en venta"
+    },
+    {
+      "id": "sfx-cellar-accusonus-4bd0",
+      "url": "https://sfxcellar.accusonus.com/free-sound-effects",
+      "state": "doubtful",
+      "reason": "El dominio no responde"
+    },
+    {
+      "id": "shinobi-sandbox-1b47",
+      "url": "http://sandbox.shinobi.jp/manage/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "slideshare-downloader-0afb",
+      "url": "https://www.slidesharedownloader.com/",
+      "state": "doubtful",
+      "reason": "El dominio no responde"
+    },
+    {
+      "id": "smsfinders-0f1b",
+      "url": "https://smsfinders.com/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "spotmybackup-f244",
+      "url": "https://www.spotmybackup.com/",
+      "state": "doubtful",
+      "reason": "Certificado no válido"
+    },
+    {
+      "id": "strike-market-63b6",
+      "url": "https://strike.market/",
+      "state": "doubtful",
+      "reason": "No acepta la conexión"
+    },
+    {
+      "id": "sunxdcc-042d",
+      "url": "https://sunxdcc.com/",
+      "state": "dead",
+      "reason": "La página no existe (404)"
+    },
+    {
+      "id": "sweet-sound-effects-9c4a",
+      "url": "http://sweetsoundeffects.com/",
+      "state": "doubtful",
+      "reason": "Error del servidor (500)"
+    },
+    {
+      "id": "taurin-io",
+      "url": "https://taurin.io/",
+      "state": "dead",
+      "reason": "El dominio está en venta"
+    },
+    {
+      "id": "teechip-f967",
+      "url": "https://teechip.com/",
+      "state": "doubtful",
+      "reason": "Certificado no válido"
+    },
+    {
+      "id": "the-eye-801a",
+      "url": "https://the-eye.eu/",
+      "state": "doubtful",
+      "reason": "Certificado no válido"
+    },
+    {
+      "id": "the-throve-fb67",
+      "url": "https://thetrove.net/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "timo-4561",
+      "url": "https://hellotimo.co/",
+      "state": "doubtful",
+      "reason": "Error del servidor (500)"
+    },
+    {
+      "id": "todohq-73c3",
+      "url": "https://todohq.co/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "treasite",
+      "url": "https://www.treasite.com/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "tumangaonline-dcdd",
+      "url": "https://tmofans.com/",
+      "state": "doubtful",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "uget-b12c",
+      "url": "https://ugetdm.com/",
+      "state": "doubtful",
+      "reason": "El dominio no responde"
+    },
+    {
+      "id": "ust-digital-library-b8d7",
+      "url": "http://digitallibrary.ust.edu.ph/",
+      "state": "doubtful",
+      "reason": "No respondió a tiempo"
+    },
+    {
+      "id": "uutu-dc4e",
+      "url": "http://www.uutu.me/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "watch-all-you-want-2c68",
+      "url": "https://watchallyouwant.com/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "websiteiq-dbd4",
+      "url": "https://www.websiteiq.com/explore/",
+      "state": "dead",
+      "reason": "El dominio está en venta"
+    },
+    {
+      "id": "what-in-the-world-5a9e",
+      "url": "https://whatintheworld.xyz/",
+      "state": "dead",
+      "reason": "El dominio está en venta"
+    },
+    {
+      "id": "works-of-sankaracharya-14dc",
+      "url": "http://www.sankaracharya.org/index.php",
+      "state": "dead",
+      "reason": "La página no existe (404)"
+    },
+    {
+      "id": "writty-ed0c",
+      "url": "https://iamcharlie.design/writty/online/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "wtdb-0492",
+      "url": "https://webtoonsdb.com/en/",
+      "state": "doubtful",
+      "reason": "El dominio no responde"
+    },
+    {
+      "id": "x2hosting-8592",
+      "url": "http://x2hosting.ga/",
+      "state": "dead",
+      "reason": "El dominio ya no existe"
+    }
+  ]
+}

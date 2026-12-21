@@ -1,8 +1,8 @@
-import { entries } from "../data/entries.ts";
+import { listed } from "../data/review.ts";
 import { describe } from "../describe.ts";
 import "./Latest.css";
 
-const newest = entries
+const newest = listed
   .toSorted((a, b) => b.added.localeCompare(a.added))
   .slice(0, 5);
 

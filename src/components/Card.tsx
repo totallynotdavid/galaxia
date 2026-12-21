@@ -1,5 +1,6 @@
 import { describe } from "../describe.ts";
 import type { Entry } from "../types.ts";
+import { Icon } from "./Icon.tsx";
 import "./Card.css";
 
 function Arrow() {
@@ -12,26 +13,6 @@ function Arrow() {
         strokeWidth="1.5"
       />
     </svg>
-  );
-}
-
-function Icon({ entry }: { entry: Entry }) {
-  const base = import.meta.env.BASE_URL;
-  if (entry.icon)
-    return (
-      <img
-        className="icon"
-        src={`${base}${entry.icon}`}
-        width="28"
-        height="28"
-        alt=""
-        loading="lazy"
-      />
-    );
-  return (
-    <span className="icon icon-letter" aria-hidden="true">
-      {entry.name.slice(0, 1).toUpperCase()}
-    </span>
   );
 }
 

@@ -1,11 +1,12 @@
 import { categories, home } from "./categories.ts";
 import { FeedPage } from "./components/FeedPage.tsx";
+import { ReviewPage } from "./components/ReviewPage.tsx";
 import type { ReactElement } from "react";
 
 export type Route = {
   path: string;
   element: ReactElement;
-  metadata: { title: string; description: string };
+  metadata: { title: string; description: string; robots?: "noindex" };
 };
 
 const site = "Galaxia";
@@ -24,6 +25,15 @@ export const routes: Route[] = [
       description: category.subtitle,
     },
   })),
+  {
+    path: "/revision",
+    element: <ReviewPage />,
+    metadata: {
+      title: `Enlaces por revisar · ${site}`,
+      description: "Enlaces que fallaron en la última comprobación.",
+      robots: "noindex",
+    },
+  },
 ];
 
 export function resolveRoute(pathname: string): Route {

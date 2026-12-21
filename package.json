@@ -10,6 +10,7 @@
     "dev:lan": "vite --host 0.0.0.0",
     "typecheck": "tsc",
     "fix": "oxlint --fix && oxfmt .",
+    "links": "bun scripts/check-links.ts",
     "lint": "bun run lint:js && bun run lint:format && bun run lint:md",
     "lint:format": "oxfmt --check .",
     "lint:js": "oxlint --deny-warnings",

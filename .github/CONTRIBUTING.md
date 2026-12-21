@@ -27,6 +27,7 @@ El sitio queda en <http://localhost:5173/urls/> y se recarga al guardar.
 | `bun run typecheck` | Revisa los tipos.                                                    |
 | `bun run fix`       | Aplica las correcciones seguras y da formato.                        |
 | `bun run check`     | Ejecuta `lint`, `typecheck` y `build`, como la integración continua. |
+| `bun run links`     | Comprueba los enlaces y escribe `src/data/links.json`.               |
 
 ## Añadir o corregir un enlace
 
@@ -37,6 +38,22 @@ El sitio queda en <http://localhost:5173/urls/> y se recarga al guardar.
 3. Escribe una nota de una línea que diga para qué sirve el enlace. `[EN]` al
    inicio de la nota indica que el sitio está en inglés.
 4. Revisa el resultado con `bun run dev`.
+
+## Revisar los enlaces rotos
+
+`bun run links` visita cada enlace y guarda los que fallan en
+[`src/data/links.json`](../src/data/links.json). Tarda uno o dos minutos y no se
+ejecuta en la integración continua. El archivo separa dos estados:
+
+- `dead`: la página o el dominio ya no existen, o el dominio está en venta. La
+  entrada sale de la galería.
+- `doubtful`: el sitio no respondió, bloqueó la visita o dio otro error. La
+  entrada sigue en la galería.
+
+La página <https://totallynotdavid.github.io/urls/revision> muestra ambos
+grupos. No está enlazada ni aparece en buscadores, pero es pública. Al corregir
+la `url` de una entrada, sale de la lista sin repetir la comprobación. Las
+copias de Internet Archive y las direcciones `.onion` no se comprueban.
 
 ## Añadir una categoría
 
