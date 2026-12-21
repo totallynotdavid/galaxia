@@ -1,0 +1,5260 @@
+[
+  {
+    "id": "twint",
+    "name": "twint",
+    "url": "https://github.com/twintproject/twint",
+    "category": "herramientas",
+    "note": "",
+    "added": "2020-05-18",
+    "image": {
+      "src": "img/twint.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/twint.webp"
+  },
+  {
+    "id": "windows10debloater",
+    "name": "Windows10Debloater",
+    "url": "https://github.com/Sycnex/Windows10Debloater",
+    "category": "ia",
+    "note": "",
+    "added": "2020-05-18",
+    "image": {
+      "src": "img/windows10debloater.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/windows10debloater.webp"
+  },
+  {
+    "id": "sr-ht",
+    "name": "sr.ht",
+    "url": "https://sr.ht/~cadence/bibliogram/",
+    "category": "utilidades",
+    "note": "",
+    "added": "2021-03-19"
+  },
+  {
+    "id": "nitter-2",
+    "name": "nitter",
+    "url": "https://github.com/zedeus/nitter/wiki/Instances",
+    "category": "utilidades",
+    "note": "",
+    "added": "2021-03-19",
+    "image": {
+      "src": "img/nitter-2.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/nitter-2.webp"
+  },
+  {
+    "id": "yotter-2",
+    "name": "Yotter",
+    "url": "https://github.com/ytorg/Yotter#public-instances",
+    "category": "utilidades",
+    "note": "",
+    "added": "2021-03-19",
+    "image": {
+      "src": "img/yotter-2.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/yotter-2.webp"
+  },
+  {
+    "id": "libreddit-2",
+    "name": "libreddit",
+    "url": "https://github.com/spikecodes/libreddit#instances",
+    "category": "utilidades",
+    "note": "",
+    "added": "2021-03-19",
+    "image": {
+      "src": "img/libreddit-2.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/libreddit-2.webp"
+  },
+  {
+    "id": "yotter",
+    "name": "Yotter",
+    "url": "https://github.com/ytorg/Yotter",
+    "category": "utilidades",
+    "note": "",
+    "added": "2021-03-19",
+    "image": {
+      "src": "img/yotter.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/yotter.webp"
+  },
+  {
+    "id": "sr-ht-2",
+    "name": "sr.ht",
+    "url": "https://sr.ht/~yerinalexey/gtranslate/",
+    "category": "utilidades",
+    "note": "",
+    "added": "2021-03-19"
+  },
+  {
+    "id": "cloudflare-com",
+    "name": "cloudflare.com",
+    "url": "https://radar.cloudflare.com/?date_filter=last_24_hours",
+    "category": "busqueda",
+    "note": "",
+    "added": "2022-04-24"
+  },
+  {
+    "id": "invidious-instances",
+    "name": "Invidious Instances",
+    "url": "https://api.invidious.io/",
+    "category": "utilidades",
+    "note": "",
+    "added": "2021-03-19"
+  },
+  {
+    "id": "whoogle-search",
+    "name": "whoogle-search",
+    "url": "https://github.com/benbusby/whoogle-search#public-instances",
+    "category": "utilidades",
+    "note": "",
+    "added": "2021-03-19",
+    "image": {
+      "src": "img/whoogle-search.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/whoogle-search.webp"
+  },
+  {
+    "id": "find-facebook-page-id",
+    "name": "Find Facebook Page ID",
+    "url": "https://lookup-id.com/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-04-24",
+    "icon": "icons/find-facebook-page-id.webp"
+  },
+  {
+    "id": "awesome-youtubers",
+    "name": "awesome-youtubers",
+    "url": "https://github.com/JoseDeFreitas/awesome-youtubers",
+    "category": "busqueda",
+    "note": "",
+    "added": "2022-05-05",
+    "image": {
+      "src": "img/awesome-youtubers.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/awesome-youtubers.webp"
+  },
+  {
+    "id": "web-traffic-leadboard",
+    "name": "Web Traffic Leadboard",
+    "url": "https://web.archive.org/web/20220527180448/https://ranks.ch/",
+    "category": "busqueda",
+    "note": "",
+    "added": "2022-04-24"
+  },
+  {
+    "id": "cursos-libres",
+    "name": "Cursos Libres",
+    "url": "https://web.archive.org/web/20220526131951/https://www.sistemasuni.edu.pe/index.php/cursos-libres",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-04-24"
+  },
+  {
+    "id": "aggregate-intellect",
+    "name": "Aggregate Intellect",
+    "url": "https://web.archive.org/web/20220528093846/https://ai.science/l/65160d27-a880-452d-bc6f-79a9ca564001/items/8e1e2a52-7e4f-4e6b-990b-21aa4f85602e@/assets",
+    "category": "ia",
+    "note": "",
+    "added": "2022-04-28"
+  },
+  {
+    "id": "flock-network",
+    "name": "flock.network",
+    "url": "https://www.flock.network/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-05-05"
+  },
+  {
+    "id": "advanced-search-operators-list",
+    "name": "Advanced-search-operators-list",
+    "url": "https://github.com/cipher387/Advanced-search-operators-list",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-05-16",
+    "image": {
+      "src": "img/advanced-search-operators-list.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/advanced-search-operators-list.webp"
+  },
+  {
+    "id": "teddit-2",
+    "name": "teddit",
+    "url": "https://codeberg.org/teddit/teddit#instances",
+    "category": "utilidades",
+    "note": "",
+    "added": "2021-03-19",
+    "image": {
+      "src": "img/teddit-2.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/teddit-2.webp"
+  },
+  {
+    "id": "shadow-libraries",
+    "name": "Shadow Libraries",
+    "url": "https://shadowlibraries.github.io/",
+    "category": "busqueda",
+    "note": "",
+    "added": "2022-06-04"
+  },
+  {
+    "id": "start-me",
+    "name": "Start.me",
+    "url": "https://start.me/p/Pwy0X4/osint-inception",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-05-14",
+    "image": {
+      "src": "img/start-me.webp",
+      "width": 640,
+      "height": 426
+    },
+    "icon": "icons/start-me.webp"
+  },
+  {
+    "id": "textbook-index",
+    "name": "Textbook Index",
+    "url": "https://web.archive.org/web/20210616075549/https://stemjock.com/index.htm",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-05-31"
+  },
+  {
+    "id": "scask-ru",
+    "name": "scask.ru",
+    "url": "https://web.archive.org/web/20221013131415/https://scask.ru/index.php",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-05-31"
+  },
+  {
+    "id": "david-hestenes",
+    "name": "David Hestenes",
+    "url": "https://web.archive.org/web/20221002185516/https://geocalc.clas.asu.edu/GA_Primer/GA_Primer/index.html",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-06-01"
+  },
+  {
+    "id": "trendhero",
+    "name": "trendHERO",
+    "url": "https://trendhero.io/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-05-16",
+    "image": {
+      "src": "img/trendhero.webp",
+      "width": 640,
+      "height": 368
+    }
+  },
+  {
+    "id": "translate",
+    "name": "Translate",
+    "url": "https://web.archive.org/web/20210226193203/https://gtranslate.metalune.xyz/",
+    "category": "utilidades",
+    "note": "",
+    "added": "2021-03-19"
+  },
+  {
+    "id": "simple-web-translator",
+    "name": "Simple Web Translator",
+    "url": "https://web.archive.org/web/20210312192904/https://translate.metalune.xyz/",
+    "category": "utilidades",
+    "note": "",
+    "added": "2021-03-19"
+  },
+  {
+    "id": "udemypy",
+    "name": "UdemyPy",
+    "url": "https://github.com/dylannalex/UdemyPy",
+    "category": "busqueda",
+    "note": "",
+    "added": "2022-06-05",
+    "image": {
+      "src": "img/udemypy.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/udemypy.webp"
+  },
+  {
+    "id": "videomentions-com",
+    "name": "videomentions.com",
+    "url": "https://videomentions.com/search",
+    "category": "busqueda",
+    "note": "",
+    "added": "2022-06-05",
+    "image": {
+      "src": "img/videomentions-com.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/videomentions-com.webp"
+  },
+  {
+    "id": "git-time",
+    "name": "Git Time",
+    "url": "https://git.bradwoods.io/",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-06-05",
+    "image": {
+      "src": "img/git-time.webp",
+      "width": 640,
+      "height": 335
+    },
+    "icon": "icons/git-time.webp"
+  },
+  {
+    "id": "millersville-edu",
+    "name": "millersville.edu",
+    "url": "https://sites.millersville.edu/bikenaga/linear-algebra/",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-06-05",
+    "icon": "icons/millersville-edu.webp"
+  },
+  {
+    "id": "exploring-javascript-temporarily-offline",
+    "name": "Exploring JavaScript: temporarily offline",
+    "url": "https://exploringjs.com/",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-06-05"
+  },
+  {
+    "id": "nsfw-subreddit-listing",
+    "name": "NSFW Subreddit Listing",
+    "url": "https://web.archive.org/web/20220414172942/http://redditlist.com/nsfw",
+    "category": "busqueda",
+    "note": "",
+    "added": "2022-04-24"
+  },
+  {
+    "id": "bitsearch",
+    "name": "Bitsearch",
+    "url": "https://bitsearch.to/",
+    "category": "busqueda",
+    "note": "",
+    "added": "2022-06-13",
+    "icon": "icons/bitsearch.webp"
+  },
+  {
+    "id": "wolfram-blog-news-views-and-insights-fro",
+    "name": "Wolfram Blog: News, Views and Insights from Wolfra",
+    "url": "https://blog.wolfram.com/2022/01/19/learning-differential-equations-in-10-hours-or-fewer-with-the-wolfram-language/",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-06-05",
+    "image": {
+      "src": "img/wolfram-blog-news-views-and-insights-fro.webp",
+      "width": 640,
+      "height": 361
+    },
+    "icon": "icons/wolfram-blog-news-views-and-insights-fro.webp"
+  },
+  {
+    "id": "what-s-that-site-running",
+    "name": "What's that site running?",
+    "url": "https://sitereport.netcraft.com/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-06-13",
+    "icon": "icons/what-s-that-site-running.webp"
+  },
+  {
+    "id": "tailwindcss-com",
+    "name": "tailwindcss.com",
+    "url": "https://play.tailwindcss.com/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-06-13",
+    "image": {
+      "src": "img/tailwindcss-com.webp",
+      "width": 640,
+      "height": 320
+    }
+  },
+  {
+    "id": "schools-seminars-and-courses-indico",
+    "name": "Schools, Seminars and Courses · Indico",
+    "url": "https://indico.cern.ch/category/6745/calendar",
+    "category": "busqueda",
+    "note": "",
+    "added": "2022-06-06",
+    "image": {
+      "src": "img/schools-seminars-and-courses-indico.webp",
+      "width": 300,
+      "height": 300
+    },
+    "icon": "icons/schools-seminars-and-courses-indico.webp"
+  },
+  {
+    "id": "digitalocean",
+    "name": "DigitalOcean",
+    "url": "https://www.digitalocean.com/community/tools/nginx",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-06-12",
+    "image": {
+      "src": "img/digitalocean.webp",
+      "width": 640,
+      "height": 267
+    }
+  },
+  {
+    "id": "github-find-active-forks-embeded-edition",
+    "name": "Github Find Active Forks [Embeded Edition]",
+    "url": "https://greasyfork.org/en/scripts/429483-github-find-active-forks-embeded-edition",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-06-13",
+    "image": {
+      "src": "img/github-find-active-forks-embeded-edition.webp",
+      "width": 640,
+      "height": 313
+    }
+  },
+  {
+    "id": "trickster-dev",
+    "name": "Trickster Dev",
+    "url": "https://www.trickster.dev/post/how-to-scrape-youtube-view-intensity-time-series/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-06-16"
+  },
+  {
+    "id": "waymore",
+    "name": "waymore",
+    "url": "https://github.com/xnl-h4ck3r/waymore",
+    "category": "busqueda",
+    "note": "",
+    "added": "2022-07-04",
+    "image": {
+      "src": "img/waymore.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/waymore.webp"
+  },
+  {
+    "id": "sheethacks",
+    "name": "Sheethacks",
+    "url": "https://sheethacks.com/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-06-15",
+    "image": {
+      "src": "img/sheethacks.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/sheethacks.webp"
+  },
+  {
+    "id": "awesome-hacker-search-engines",
+    "name": "awesome-hacker-search-engines",
+    "url": "https://github.com/edoardottt/awesome-hacker-search-engines",
+    "category": "busqueda",
+    "note": "",
+    "added": "2022-07-04",
+    "image": {
+      "src": "img/awesome-hacker-search-engines.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/awesome-hacker-search-engines.webp"
+  },
+  {
+    "id": "explorable-physics",
+    "name": "Explorable Physics",
+    "url": "https://landgreen.github.io/physics/",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-06-19",
+    "image": {
+      "src": "img/explorable-physics.webp",
+      "width": 640,
+      "height": 320
+    }
+  },
+  {
+    "id": "github-io",
+    "name": "github.io",
+    "url": "https://crul.github.io/CursoTeoriaCuanticaDeCamposJavierGarcia/",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-07-04"
+  },
+  {
+    "id": "repositorio",
+    "name": "Repositório",
+    "url": "http://www1.fisica.org.br/ravsbf/index.php/repositorio",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-06-17"
+  },
+  {
+    "id": "scgp-video-portal",
+    "name": "SCGP VIDEO PORTAL",
+    "url": "http://scgp.stonybrook.edu/video_portal/by_event.php",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-07-05",
+    "icon": "icons/scgp-video-portal.webp"
+  },
+  {
+    "id": "learn-by-doing",
+    "name": "Learn by doing",
+    "url": "https://codeamigo.dev/lessons/preview/232",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-07-05"
+  },
+  {
+    "id": "listen-notes-the-best-podcast-search-eng",
+    "name": "Listen Notes: The best podcast search engine",
+    "url": "https://www.podchaser.com/",
+    "category": "busqueda",
+    "note": "",
+    "added": "2022-07-04",
+    "image": {
+      "src": "img/listen-notes-the-best-podcast-search-eng.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/listen-notes-the-best-podcast-search-eng.webp"
+  },
+  {
+    "id": "royalty-free-beats",
+    "name": "Royalty Free Beats",
+    "url": "https://soundraw.io/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-06-16",
+    "image": {
+      "src": "img/royalty-free-beats.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/royalty-free-beats.webp"
+  },
+  {
+    "id": "intro",
+    "name": "Intro",
+    "url": "https://web.archive.org/web/20220611005731/http://orca.phys.uvic.ca/~tatum/intro.html",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-06-10"
+  },
+  {
+    "id": "courses",
+    "name": "weizmann.ac.il",
+    "url": "https://www.weizmann.ac.il/complex/falkovich/courses",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-07-05"
+  },
+  {
+    "id": "hacker-news",
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=32037740",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-07-11",
+    "icon": "icons/hacker-news.webp"
+  },
+  {
+    "id": "officerbreaker",
+    "name": "OfficerBreaker",
+    "url": "https://github.com/nedlir/OfficerBreaker",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-07-23",
+    "image": {
+      "src": "img/officerbreaker.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/officerbreaker.webp"
+  },
+  {
+    "id": "yacy-osint-search-page",
+    "name": "YaCy 'OSINT': Search Page",
+    "url": "https://web.archive.org/web/20220703230819/https://osint.ngrok.io/",
+    "category": "busqueda",
+    "note": "",
+    "added": "2022-07-04"
+  },
+  {
+    "id": "css-scan-3",
+    "name": "CSS Scan",
+    "url": "https://developer.chrome.com/docs/devtools/css/animations/",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-07-20"
+  },
+  {
+    "id": "css-scan-2",
+    "name": "CSS Scan",
+    "url": "https://chrome.google.com/webstore/detail/css-inspector/ncgpjidaohcjajcpafgagmejnooepbml/related",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-07-20"
+  },
+  {
+    "id": "curso-c-introduccion",
+    "name": "Curso C++: Introducción",
+    "url": "https://conclase.net/c/curso/cap0",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-07-18",
+    "icon": "icons/curso-c-introduccion.webp"
+  },
+  {
+    "id": "inpaint",
+    "name": "Inpaint",
+    "url": "https://theinpaint.com/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-07-16",
+    "image": {
+      "src": "img/inpaint.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/inpaint.webp"
+  },
+  {
+    "id": "css-scan",
+    "name": "CSS Scan",
+    "url": "https://getcssscan.com/",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-07-20",
+    "image": {
+      "src": "img/css-scan.webp",
+      "width": 640,
+      "height": 334
+    },
+    "icon": "icons/css-scan.webp"
+  },
+  {
+    "id": "bitdl-ir",
+    "name": "bitdl.ir",
+    "url": "https://web.archive.org/web/20220518023216/http://s28.bitdl.ir/Video/",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-06-17"
+  },
+  {
+    "id": "active2022",
+    "name": "ACTIVE2022",
+    "url": "https://active2022.icmab.es/",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-07-26"
+  },
+  {
+    "id": "machine-learning-papers",
+    "name": "Machine Learning Papers",
+    "url": "https://web.archive.org/web/20220710103155/https://papers.labml.ai/paper/063dc7ec6d1111ec905035ac8856fc87",
+    "category": "ia",
+    "note": "",
+    "added": "2022-07-10"
+  },
+  {
+    "id": "metaosint",
+    "name": "MetaOSINT",
+    "url": "https://metaosint.github.io/chart",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-08-05",
+    "image": {
+      "src": "img/metaosint.webp",
+      "width": 640,
+      "height": 616
+    }
+  },
+  {
+    "id": "original-usenet-physics-faq",
+    "name": "Original Usenet Physics FAQ",
+    "url": "https://math.ucr.edu/home/baez/physics/",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-10-26"
+  },
+  {
+    "id": "physics-education",
+    "name": "Physics Education",
+    "url": "https://arxiv.org/list/physics.ed-ph/recent",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-10-26",
+    "icon": "icons/physics-education.webp"
+  },
+  {
+    "id": "nikhef",
+    "name": "Nikhef",
+    "url": "https://www.nikhef.nl/en/",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-10-26",
+    "icon": "icons/nikhef.webp"
+  },
+  {
+    "id": "the-markup",
+    "name": "The Markup",
+    "url": "https://themarkup.org/",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-10-12",
+    "image": {
+      "src": "img/the-markup.webp",
+      "width": 640,
+      "height": 335
+    }
+  },
+  {
+    "id": "how-netlify-supabase-enables-supa-dx",
+    "name": "How Netlify + Supabase enables “Supa” DX",
+    "url": "https://www.netlify.com/resources/webinars/how-netlify-supabase-enables-supa-dx/",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-10-07",
+    "image": {
+      "src": "img/how-netlify-supabase-enables-supa-dx.webp",
+      "width": 640,
+      "height": 341
+    },
+    "icon": "icons/how-netlify-supabase-enables-supa-dx.webp"
+  },
+  {
+    "id": "the-fire-place",
+    "name": "The FIRE Place",
+    "url": "https://web.archive.org/web/20220609000119/https://fire.pppl.gov/",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-06-15"
+  },
+  {
+    "id": "aip-org",
+    "name": "aip.org",
+    "url": "https://web.archive.org/web/20220812084657/https://www.aip.org/history-programs/physics-history/teaching-guides/browse",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-10-26"
+  },
+  {
+    "id": "deepnote-analytics-and-data-science-note",
+    "name": "Deepnote: Analytics and data science notebook for",
+    "url": "https://deepnote.com/home",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-11-06",
+    "image": {
+      "src": "img/deepnote-analytics-and-data-science-note.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/deepnote-analytics-and-data-science-note.webp"
+  },
+  {
+    "id": "miscellany",
+    "name": "Miscellany",
+    "url": "http://sjbyrnes.com/pedagogy.html",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-10-27",
+    "icon": "icons/miscellany.webp"
+  },
+  {
+    "id": "astron",
+    "name": "ASTRON",
+    "url": "https://www.astron.nl/",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-10-26",
+    "icon": "icons/astron.webp"
+  },
+  {
+    "id": "slite",
+    "name": "Slite",
+    "url": "https://slite.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-11-11",
+    "image": {
+      "src": "img/slite.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/slite.webp"
+  },
+  {
+    "id": "all-in-one-place",
+    "name": "all in one place.",
+    "url": "https://capital.xyz/",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-11-10",
+    "image": {
+      "src": "img/all-in-one-place.webp",
+      "width": 640,
+      "height": 334
+    },
+    "icon": "icons/all-in-one-place.webp"
+  },
+  {
+    "id": "youtube-com",
+    "name": "youtube.com",
+    "url": "https://www.youtube.com/@ByteByteGo",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-11-20",
+    "icon": "icons/youtube-com.webp"
+  },
+  {
+    "id": "infinity",
+    "name": "Infinity",
+    "url": "https://startinfinity.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-11-11",
+    "image": {
+      "src": "img/infinity.webp",
+      "width": 640,
+      "height": 380
+    },
+    "icon": "icons/infinity.webp"
+  },
+  {
+    "id": "devdocs",
+    "name": "devdocs",
+    "url": "https://github.com/freeCodeCamp/devdocs",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-11-21",
+    "image": {
+      "src": "img/devdocs.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/devdocs.webp"
+  },
+  {
+    "id": "height",
+    "name": "Height",
+    "url": "https://web.archive.org/web/20221005180145/https://height.app/",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-10-06"
+  },
+  {
+    "id": "copy-ai",
+    "name": "copy.ai",
+    "url": "https://app.copy.ai/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2022-11-24",
+    "icon": "icons/copy-ai.webp"
+  },
+  {
+    "id": "quantamagazine-org",
+    "name": "quantamagazine.org",
+    "url": "https://www.quantamagazine.org/crucial-computer-program-for-particle-physics-at-risk-of-obsolescence-20221201",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-12-02"
+  },
+  {
+    "id": "think-better-decide-better-live-better",
+    "name": "Think better. Decide better. Live better.",
+    "url": "https://fs.blog/",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-11-30",
+    "image": {
+      "src": "img/think-better-decide-better-live-better.webp",
+      "width": 640,
+      "height": 640
+    },
+    "icon": "icons/think-better-decide-better-live-better.webp"
+  },
+  {
+    "id": "midjourney-documentation",
+    "name": "Midjourney Documentation",
+    "url": "https://midjourney.gitbook.io/docs/",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-11-11",
+    "image": {
+      "src": "img/midjourney-documentation.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "congress-wiki",
+    "name": "congress.wiki",
+    "url": "https://congress.wiki/",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-11-30",
+    "image": {
+      "src": "img/congress-wiki.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "superannotate",
+    "name": "SuperAnnotate",
+    "url": "https://www.superannotate.com/webinar",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-11-19",
+    "image": {
+      "src": "img/superannotate.webp",
+      "width": 640,
+      "height": 364
+    },
+    "icon": "icons/superannotate.webp"
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity",
+    "url": "https://www.perplexity.ai/",
+    "category": "busqueda",
+    "note": "",
+    "added": "2022-12-15",
+    "image": {
+      "src": "img/perplexity.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/perplexity.webp"
+  },
+  {
+    "id": "plan-de-estudios-y-mapa-curricular",
+    "name": "Plan de Estudios y Mapa Curricular",
+    "url": "https://web.archive.org/web/20230416205611/https://cbi.izt.uam.mx/coddaa/index.php/fisica-pe",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-12-08"
+  },
+  {
+    "id": "the-joy-of-condensed-matter",
+    "name": "The Joy of Condensed Matter",
+    "url": "https://web.archive.org/web/20221209150149/https://nautil.us/the-joy-of-condensed-matter-2-238395/",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-10-26"
+  },
+  {
+    "id": "institut-fur-physik",
+    "name": "Institut für Physik",
+    "url": "https://physik.uni-graz.at/de/neuigkeiten/",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-12-08",
+    "icon": "icons/institut-fur-physik.webp"
+  },
+  {
+    "id": "machine-learning-model-reveals-protein-f",
+    "name": "Machine-Learning Model Reveals Protein-Folding Phy",
+    "url": "https://physics.aps.org/articles/v15/183",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-12-20",
+    "image": {
+      "src": "img/machine-learning-model-reveals-protein-f.webp",
+      "width": 500,
+      "height": 250
+    }
+  },
+  {
+    "id": "agencia-digital",
+    "name": "Agencia digital",
+    "url": "https://www.staffcreativa.pe/portafolio/todos",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-10-27",
+    "icon": "icons/agencia-digital.webp"
+  },
+  {
+    "id": "product-hunt-2022-rewind",
+    "name": "Product Hunt 2022 Rewind",
+    "url": "https://www.producthunt.com/rewind",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-01-10",
+    "icon": "icons/product-hunt-2022-rewind.webp"
+  },
+  {
+    "id": "data-science-copywriter",
+    "name": "Data Science Copywriter",
+    "url": "https://web.archive.org/web/20221021212854/https://www.polywork.com/kingabzpro",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-10-28"
+  },
+  {
+    "id": "aprende-haciendo",
+    "name": "Aprendé haciendo",
+    "url": "https://www.coderhouse.com.pe/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-01-10",
+    "image": {
+      "src": "img/aprende-haciendo.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/aprende-haciendo.webp"
+  },
+  {
+    "id": "darkmodes",
+    "name": "DarkModes",
+    "url": "https://web.archive.org/web/20221023043434/https://darkmodes.vercel.app/",
+    "category": "diseno",
+    "note": "",
+    "added": "2022-10-24"
+  },
+  {
+    "id": "the-front-page-of-ai",
+    "name": "The front page of AI",
+    "url": "https://theresanaiforthat.com/",
+    "category": "ia",
+    "note": "",
+    "added": "2023-01-18",
+    "icon": "icons/the-front-page-of-ai.webp"
+  },
+  {
+    "id": "nhost",
+    "name": "Nhost",
+    "url": "https://nhost.io/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-01-15",
+    "image": {
+      "src": "img/nhost.webp",
+      "width": 640,
+      "height": 341
+    },
+    "icon": "icons/nhost.webp"
+  },
+  {
+    "id": "grammarquiz-net",
+    "name": "GrammarQuiz.net",
+    "url": "https://grammarquiz.net/",
+    "category": "aprender",
+    "note": "",
+    "added": "2023-01-11",
+    "image": {
+      "src": "img/grammarquiz-net.webp",
+      "width": 286,
+      "height": 286
+    },
+    "icon": "icons/grammarquiz-net.webp"
+  },
+  {
+    "id": "claude-vs-chatgpt-let-s-think-step-by-st",
+    "name": "Claude vs. ChatGPT: Let’s Think Step by Step",
+    "url": "https://scale.com/blog/chatgpt-vs-claude",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-01-18",
+    "image": {
+      "src": "img/claude-vs-chatgpt-let-s-think-step-by-st.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/claude-vs-chatgpt-let-s-think-step-by-st.webp"
+  },
+  {
+    "id": "the-front-page-of-ai-2",
+    "name": "The front page of AI",
+    "url": "https://publicdoc.clickup.com/25598832/d/h/rd6vg-14247/0b79ca1dc0f7429/rd6vg-12605",
+    "category": "ia",
+    "note": "",
+    "added": "2023-01-18",
+    "image": {
+      "src": "img/the-front-page-of-ai-2.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/the-front-page-of-ai-2.webp"
+  },
+  {
+    "id": "real-sociedad-espanola-de-fisica",
+    "name": "Real Sociedad Española de Física",
+    "url": "https://rsef.es/publicaciones/boletin-electronico-de-la-rsef#+",
+    "category": "aprender",
+    "note": "",
+    "added": "2022-12-08",
+    "image": {
+      "src": "img/real-sociedad-espanola-de-fisica.webp",
+      "width": 222,
+      "height": 300
+    },
+    "icon": "icons/real-sociedad-espanola-de-fisica.webp"
+  },
+  {
+    "id": "unete-a-jobrun-y-encuentra-empleo-como-d",
+    "name": "Únete a JobRun y encuentra empleo como desarrollad",
+    "url": "https://jobrun.dev/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-01-15",
+    "image": {
+      "src": "img/unete-a-jobrun-y-encuentra-empleo-como-d.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/unete-a-jobrun-y-encuentra-empleo-como-d.webp"
+  },
+  {
+    "id": "ask-more-of-your-phone",
+    "name": "Ask more of your phone.",
+    "url": "https://store.google.com/us/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-01-19"
+  },
+  {
+    "id": "gpt-3-is-the-best-journal-i-ve-ever-used-2",
+    "name": "GPT-3 Is the Best Journal I’ve Ever Used",
+    "url": "https://every.to/superorganizers/gpt-3-is-the-best-journal-you-ve-ever-used",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-01-18",
+    "image": {
+      "src": "img/gpt-3-is-the-best-journal-i-ve-ever-used-2.webp",
+      "width": 640,
+      "height": 365
+    },
+    "icon": "icons/gpt-3-is-the-best-journal-i-ve-ever-used-2.webp"
+  },
+  {
+    "id": "a-catalyst-for-curiosity",
+    "name": "A Catalyst for Curiosity",
+    "url": "https://wikenigma.org.uk/content/physics/quantum_physics/supersymmetry",
+    "category": "aprender",
+    "note": "",
+    "added": "2023-01-22"
+  },
+  {
+    "id": "megaphone-by-spotify",
+    "name": "Megaphone by Spotify",
+    "url": "https://megaphone.spotify.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-01-20",
+    "image": {
+      "src": "img/megaphone-by-spotify.webp",
+      "width": 640,
+      "height": 352
+    }
+  },
+  {
+    "id": "adplist",
+    "name": "ADPList",
+    "url": "https://adplist.org/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-01-20",
+    "image": {
+      "src": "img/adplist.webp",
+      "width": 640,
+      "height": 334
+    },
+    "icon": "icons/adplist.webp"
+  },
+  {
+    "id": "ai-analytics-platform-built-for-modern-d",
+    "name": "AI Analytics Platform Built for Modern Data Teams",
+    "url": "https://hex.tech/magic/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-02-04",
+    "image": {
+      "src": "img/ai-analytics-platform-built-for-modern-d.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/ai-analytics-platform-built-for-modern-d.webp"
+  },
+  {
+    "id": "reflect-app",
+    "name": "reflect.app",
+    "url": "https://reflect.app/home",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-01-25",
+    "image": {
+      "src": "img/reflect-app.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/reflect-app.webp"
+  },
+  {
+    "id": "ai-note-taker",
+    "name": "AI Note Taker",
+    "url": "https://amie.so/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-01-25",
+    "image": {
+      "src": "img/ai-note-taker.webp",
+      "width": 640,
+      "height": 414
+    },
+    "icon": "icons/ai-note-taker.webp"
+  },
+  {
+    "id": "matrices-and-determinants",
+    "name": "Matrices and determinants",
+    "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Matrices_and_determinants/",
+    "category": "aprender",
+    "note": "",
+    "added": "2023-02-12"
+  },
+  {
+    "id": "the-blog-of-maxime-heckel",
+    "name": "The Blog of Maxime Heckel",
+    "url": "https://blog.maximeheckel.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-02-02",
+    "image": {
+      "src": "img/the-blog-of-maxime-heckel.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "motionity",
+    "name": "Motionity",
+    "url": "https://www.motionity.app/",
+    "category": "aprender",
+    "note": "",
+    "added": "2023-01-25",
+    "image": {
+      "src": "img/motionity.webp",
+      "width": 640,
+      "height": 335
+    },
+    "icon": "icons/motionity.webp"
+  },
+  {
+    "id": "storing-openai-embeddings-in-postgres-wi",
+    "name": "Storing OpenAI embeddings in Postgres with pgvecto",
+    "url": "https://supabase.com/blog/openai-embeddings-postgres-vector",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-02-12",
+    "image": {
+      "src": "img/storing-openai-embeddings-in-postgres-wi.webp",
+      "width": 640,
+      "height": 360
+    }
+  },
+  {
+    "id": "la-primera-linea-del-servicio-al-cliente",
+    "name": "La primera línea del servicio al cliente",
+    "url": "https://chaskiq.io/es",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-02-04",
+    "image": {
+      "src": "img/la-primera-linea-del-servicio-al-cliente.webp",
+      "width": 640,
+      "height": 219
+    },
+    "icon": "icons/la-primera-linea-del-servicio-al-cliente.webp"
+  },
+  {
+    "id": "learn-prompting-your-guide-to-communicat",
+    "name": "Learn Prompting: Your Guide to Communicating with",
+    "url": "https://learnprompting.org/",
+    "category": "ia",
+    "note": "",
+    "added": "2023-02-22",
+    "icon": "icons/learn-prompting-your-guide-to-communicat.webp"
+  },
+  {
+    "id": "bain-company",
+    "name": "Bain & Company",
+    "url": "https://www.bain.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-02-22",
+    "icon": "icons/bain-company.webp"
+  },
+  {
+    "id": "lesswrong",
+    "name": "LessWrong",
+    "url": "https://www.lesswrong.com/posts/bJ2haLkcGeLtTWaD5/welcome-to-lesswrong",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-02-21",
+    "image": {
+      "src": "img/lesswrong.webp",
+      "width": 640,
+      "height": 105
+    },
+    "icon": "icons/lesswrong.webp"
+  },
+  {
+    "id": "explore-midjourney-prompts-images-videos",
+    "name": "Explore Midjourney Prompts, Images, & Videos",
+    "url": "https://www.midjourney.com/showcase/recent",
+    "category": "ia",
+    "note": "",
+    "added": "2023-03-03",
+    "icon": "icons/explore-midjourney-prompts-images-videos.webp"
+  },
+  {
+    "id": "ask-my-pdf",
+    "name": "ask-my-pdf",
+    "url": "https://github.com/mobarski/ask-my-pdf",
+    "category": "ia",
+    "note": "",
+    "added": "2023-02-22",
+    "image": {
+      "src": "img/ask-my-pdf.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/ask-my-pdf.webp"
+  },
+  {
+    "id": "replicate",
+    "name": "Replicate",
+    "url": "https://replicate.com/prompthero/openjourney",
+    "category": "ia",
+    "note": "",
+    "added": "2023-02-22",
+    "image": {
+      "src": "img/replicate.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "writeout-ai",
+    "name": "writeout.ai",
+    "url": "https://writeout.ai/transcribe",
+    "category": "herramientas",
+    "note": "",
+    "added": "2023-03-12",
+    "image": {
+      "src": "img/writeout-ai.webp",
+      "width": 640,
+      "height": 640
+    },
+    "icon": "icons/writeout-ai.webp"
+  },
+  {
+    "id": "treasite-2",
+    "name": "Treasite",
+    "url": "https://www.spirokit.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-03-03",
+    "image": {
+      "src": "img/treasite-2.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/treasite-2.webp"
+  },
+  {
+    "id": "sympy-makes-math-fun-again",
+    "name": "SymPy makes math fun again",
+    "url": "https://wordsandbuttons.online/sympy_makes_math_fun_again.html",
+    "category": "aprender",
+    "note": "",
+    "added": "2023-03-05",
+    "icon": "icons/sympy-makes-math-fun-again.webp"
+  },
+  {
+    "id": "xuetangx-online-courses-from-top-univers",
+    "name": "XuetangX: Online Courses from Top Universities",
+    "url": "https://www.xuetangx.com/search?query=physics&page=1&ss=manual_search&channel=i.area.manual_search",
+    "category": "aprender",
+    "note": "",
+    "added": "2023-03-05"
+  },
+  {
+    "id": "excalidraw",
+    "name": "Excalidraw",
+    "url": "https://excalidraw.com/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2023-03-14",
+    "image": {
+      "src": "img/excalidraw.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/excalidraw.webp"
+  },
+  {
+    "id": "ai-cto-for-codebases",
+    "name": "AI CTO for Codebases",
+    "url": "https://kodezi.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-03-17",
+    "image": {
+      "src": "img/ai-cto-for-codebases.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "windstatic-com",
+    "name": "windstatic.com",
+    "url": "https://windstatic.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-03-05",
+    "image": {
+      "src": "img/windstatic-com.webp",
+      "width": 440,
+      "height": 110
+    }
+  },
+  {
+    "id": "hue-tools",
+    "name": "hue.tools",
+    "url": "https://hue.tools/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-03-22"
+  },
+  {
+    "id": "motion-canvas",
+    "name": "Motion Canvas",
+    "url": "https://motioncanvas.io/docs/quickstart/",
+    "category": "aprender",
+    "note": "",
+    "added": "2023-03-22",
+    "image": {
+      "src": "img/motion-canvas.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/motion-canvas.webp"
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "url": "https://web.archive.org/web/20230205234106/https://www.figma.com/community/plugin/1151890004010191690/Magician",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-02-13"
+  },
+  {
+    "id": "hive",
+    "name": "Hive",
+    "url": "https://hivemoderation.com/ai-generated-content-detection",
+    "category": "ia",
+    "note": "",
+    "added": "2023-03-31",
+    "image": {
+      "src": "img/hive.webp",
+      "width": 640,
+      "height": 338
+    },
+    "icon": "icons/hive.webp"
+  },
+  {
+    "id": "runway-ai-festival-2027",
+    "name": "Runway AI Festival 2027",
+    "url": "https://aiff.runwayml.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-03-24",
+    "image": {
+      "src": "img/runway-ai-festival-2027.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "most-useful-chatgpt-prompts-explainthis",
+    "name": "Most Useful ChatGPT Prompts ExplainThis",
+    "url": "https://www.explainthis.io/en/chatgpt",
+    "category": "ia",
+    "note": "",
+    "added": "2023-03-03",
+    "image": {
+      "src": "img/most-useful-chatgpt-prompts-explainthis.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/most-useful-chatgpt-prompts-explainthis.webp"
+  },
+  {
+    "id": "inflection-ai",
+    "name": "Inflection AI",
+    "url": "https://inflection.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-06-24",
+    "sub": "Animaciones",
+    "image": {
+      "src": "img/inflection-ai.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "in-a-first-astronomers-spot-a-star-swall",
+    "name": "In a first, astronomers spot a star swallowing a p",
+    "url": "https://news.mit.edu/2023/astronomers-spot-star-swallowing-planet-0503",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-06-26",
+    "image": {
+      "src": "img/in-a-first-astronomers-spot-a-star-swall.webp",
+      "width": 640,
+      "height": 427
+    }
+  },
+  {
+    "id": "geo-search-tool",
+    "name": "Geo Search Tool",
+    "url": "https://youtube.github.io/geo-search-tool/search.html",
+    "category": "busqueda",
+    "note": "",
+    "added": "2023-07-02"
+  },
+  {
+    "id": "serp-ai-directory-of-products-and-resour",
+    "name": "SERP AI Directory of Products and Resources",
+    "url": "https://serp.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-04-24",
+    "image": {
+      "src": "img/serp-ai-directory-of-products-and-resour.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/serp-ai-directory-of-products-and-resour.webp"
+  },
+  {
+    "id": "filmot",
+    "name": "Filmot",
+    "url": "https://filmot.com/",
+    "category": "busqueda",
+    "note": "",
+    "added": "2023-07-02",
+    "icon": "icons/filmot.webp"
+  },
+  {
+    "id": "pricing",
+    "name": "starlight.money",
+    "url": "https://web.archive.org/web/20230130040722/https://www.starlight.money/pricing",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-01-23",
+    "image": {
+      "src": "img/pricing.webp",
+      "width": 640,
+      "height": 340
+    }
+  },
+  {
+    "id": "hashatit-com",
+    "name": "hashatit.com",
+    "url": "https://web.archive.org/web/20230704152023/https://www.hashatit.com/",
+    "category": "busqueda",
+    "note": "",
+    "added": "2023-07-02"
+  },
+  {
+    "id": "ai-powered",
+    "name": "AI-Powered",
+    "url": "https://riverside.fm/transcription",
+    "category": "herramientas",
+    "note": "",
+    "added": "2023-06-26",
+    "image": {
+      "src": "img/ai-powered.webp",
+      "width": 640,
+      "height": 360
+    }
+  },
+  {
+    "id": "reverse-photo-lookup",
+    "name": "Reverse Photo Lookup",
+    "url": "https://www.numlookup.com/reverse-image-search",
+    "category": "busqueda",
+    "note": "",
+    "added": "2023-07-02",
+    "image": {
+      "src": "img/reverse-photo-lookup.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/reverse-photo-lookup.webp"
+  },
+  {
+    "id": "microanalytics-io",
+    "name": "microanalytics.io",
+    "url": "https://microanalytics.io/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-07-02",
+    "image": {
+      "src": "img/microanalytics-io.webp",
+      "width": 640,
+      "height": 360
+    }
+  },
+  {
+    "id": "producter-co",
+    "name": "producter.co",
+    "url": "https://web.archive.org/web/20230329120857/https://producter.co/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-04-01"
+  },
+  {
+    "id": "laws-of-ux-2",
+    "name": "Laws of UX",
+    "url": "https://leaddev.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-07-15",
+    "image": {
+      "src": "img/laws-of-ux-2.webp",
+      "width": 640,
+      "height": 427
+    },
+    "icon": "icons/laws-of-ux-2.webp"
+  },
+  {
+    "id": "how-i-used-midjourney-to-design-a-brand-",
+    "name": "How I used Midjourney to design a brand identity",
+    "url": "https://uxdesign.cc/how-i-used-midjourney-to-design-a-brand-identity-394cf9ddaeed",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-07-06",
+    "image": {
+      "src": "img/how-i-used-midjourney-to-design-a-brand-.webp",
+      "width": 640,
+      "height": 427
+    },
+    "icon": "icons/how-i-used-midjourney-to-design-a-brand-.webp"
+  },
+  {
+    "id": "vlt-volt",
+    "name": "vlt /vōlt/",
+    "url": "https://blog.vlt.sh/blog",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-07-26",
+    "image": {
+      "src": "img/vlt-volt.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/vlt-volt.webp"
+  },
+  {
+    "id": "leonardo-ai-app",
+    "name": "Leonardo.Ai App",
+    "url": "https://app.leonardo.ai/",
+    "category": "ia",
+    "note": "",
+    "added": "2023-07-28",
+    "image": {
+      "src": "img/leonardo-ai-app.webp",
+      "width": 640,
+      "height": 400
+    },
+    "icon": "icons/leonardo-ai-app.webp"
+  },
+  {
+    "id": "three-minute-thesis-competition",
+    "name": "Three Minute Thesis Competition",
+    "url": "https://ceps.unh.edu/ocean-engineering/three-minute-thesis-competition",
+    "category": "aprender",
+    "note": "",
+    "added": "2023-07-30",
+    "icon": "icons/three-minute-thesis-competition.webp"
+  },
+  {
+    "id": "webaim-webaim-s-wcag-2-checklist",
+    "name": "WebAIM: WebAIM's WCAG 2 Checklist",
+    "url": "https://webaim.org/standards/wcag/checklist",
+    "category": "aprender",
+    "note": "",
+    "added": "2023-08-08",
+    "icon": "icons/webaim-webaim-s-wcag-2-checklist.webp"
+  },
+  {
+    "id": "fly-io",
+    "name": "Fly.io",
+    "url": "https://fly.io/docs/about/pricing/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-07-10"
+  },
+  {
+    "id": "llamaindex-0-8-22",
+    "name": "LlamaIndex   0.8.22",
+    "url": "https://web.archive.org/web/20230908194037/https://gpt-index.readthedocs.io/en/latest/getting_started/starter_example.html",
+    "category": "ia",
+    "note": "",
+    "added": "2023-07-27"
+  },
+  {
+    "id": "data-to-design-design-with-real-data",
+    "name": "data.to.design · Design with real data",
+    "url": "https://web.archive.org/web/20230321053345/https://www.usekernel.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-03-27"
+  },
+  {
+    "id": "marqo-raises-us-5-2m-in-seed-funding",
+    "name": "Marqo Raises US$5.2M in Seed Funding",
+    "url": "https://www.finsmes.com/2023/08/marqo-raises-us5-2m-in-seed-funding.html",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-08-23",
+    "image": {
+      "src": "img/marqo-raises-us-5-2m-in-seed-funding.webp",
+      "width": 640,
+      "height": 700
+    }
+  },
+  {
+    "id": "engineering-career-map",
+    "name": "Engineering career map",
+    "url": "https://www.wise.jobs/engineering-career-map/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-08-03",
+    "image": {
+      "src": "img/engineering-career-map.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "browse-30-000-ai-voice-models-for-rvc",
+    "name": "Browse 30,000+ AI Voice Models for RVC",
+    "url": "https://voice-models.com/",
+    "category": "ia",
+    "note": "",
+    "added": "2023-10-06"
+  },
+  {
+    "id": "runway-pricing",
+    "name": "Runway Pricing",
+    "url": "https://www.descript.com/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2023-10-06",
+    "image": {
+      "src": "img/runway-pricing.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/runway-pricing.webp"
+  },
+  {
+    "id": "your-ai-work-assistant",
+    "name": "Your AI work assistant",
+    "url": "https://www.dimension.dev/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-10-05",
+    "image": {
+      "src": "img/your-ai-work-assistant.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "runway-pricing-2",
+    "name": "Runway Pricing",
+    "url": "https://www.opus.pro/pricing",
+    "category": "herramientas",
+    "note": "",
+    "added": "2023-10-06",
+    "image": {
+      "src": "img/runway-pricing-2.webp",
+      "width": 640,
+      "height": 335
+    }
+  },
+  {
+    "id": "lemonade",
+    "name": "Lemonade",
+    "url": "https://www.lemonade.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-10-10"
+  },
+  {
+    "id": "ad-free-private-search",
+    "name": "Ad-free, private search",
+    "url": "https://web.archive.org/web/20230119223852/https://neeva.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-01-18",
+    "image": {
+      "src": "img/ad-free-private-search.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "mashable-com",
+    "name": "mashable.com",
+    "url": "https://mashable.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-10-06",
+    "image": {
+      "src": "img/mashable-com.webp",
+      "width": 640,
+      "height": 360
+    }
+  },
+  {
+    "id": "an-exabyte-of-disk-storage-at-cern",
+    "name": "An exabyte of disk storage at CERN",
+    "url": "https://home.cern/news/news/computing/exabyte-disk-storage-cern",
+    "category": "aprender",
+    "note": "",
+    "added": "2023-09-29"
+  },
+  {
+    "id": "build-backends-fast",
+    "name": "Build Backends Fast",
+    "url": "https://www.shuttle.rs/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-10-06",
+    "image": {
+      "src": "img/build-backends-fast.webp",
+      "width": 640,
+      "height": 261
+    },
+    "icon": "icons/build-backends-fast.webp"
+  },
+  {
+    "id": "design-studio-shaping-web3-tech-ai-horiz",
+    "name": "Design Studio Shaping Web3, Tech & AI Horizons",
+    "url": "https://www.syncrely.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-10-15",
+    "image": {
+      "src": "img/design-studio-shaping-web3-tech-ai-horiz.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "uc-cl",
+    "name": "uc.cl",
+    "url": "https://fisica.uc.cl/actividades-y-noticias/981-entre-el-10-y-el-12-de-octubre-participa-en-la-expo-futuro-novato-y-novata-uc-2023",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-10-10",
+    "image": {
+      "src": "img/uc-cl.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/uc-cl.webp"
+  },
+  {
+    "id": "the-prompt-landscape",
+    "name": "The Prompt Landscape",
+    "url": "https://blog.langchain.dev/the-prompt-landscape/",
+    "category": "ia",
+    "note": "",
+    "added": "2023-10-26"
+  },
+  {
+    "id": "puck-the-latest-news-with-smart-and-enga",
+    "name": "Puck: The Latest News with Smart and Engaging Jour",
+    "url": "https://puck.news/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-11-06",
+    "icon": "icons/puck-the-latest-news-with-smart-and-enga.webp"
+  },
+  {
+    "id": "bgr",
+    "name": "BGR",
+    "url": "https://bgr.com/science/nasa-just-sent-a-software-update-to-a-spacecraft-12-billion-miles-away/",
+    "category": "aprender",
+    "note": "",
+    "added": "2023-10-25",
+    "image": {
+      "src": "img/bgr.webp",
+      "width": 640,
+      "height": 359
+    }
+  },
+  {
+    "id": "view-transitions",
+    "name": "View Transitions",
+    "url": "https://codepen.io/collection/GoGOGK",
+    "category": "aprender",
+    "note": "",
+    "added": "2023-10-26",
+    "icon": "icons/view-transitions.webp"
+  },
+  {
+    "id": "headline-hero",
+    "name": "Headline Hero",
+    "url": "https://web.archive.org/web/20231001154305/https://www.headlinehero.io/",
+    "category": "aprender",
+    "note": "",
+    "added": "2023-09-28"
+  },
+  {
+    "id": "clean-up-bibtex-files",
+    "name": "Clean up BibTeX files",
+    "url": "https://flamingtempura.github.io/bibtex-tidy/index.html",
+    "category": "herramientas",
+    "note": "",
+    "added": "2023-11-20"
+  },
+  {
+    "id": "ai-dubbing-studio-localize-content-in-90",
+    "name": "AI Dubbing Studio: Localize Content In 90+ Languag",
+    "url": "https://elevenlabs.io/dubbing",
+    "category": "aprender",
+    "note": "",
+    "added": "2023-10-26",
+    "image": {
+      "src": "img/ai-dubbing-studio-localize-content-in-90.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/ai-dubbing-studio-localize-content-in-90.webp"
+  },
+  {
+    "id": "youtu-be",
+    "name": "youtu.be",
+    "url": "https://youtu.be/2iu_I72HjeM?si=wHVXOpAw9eZVRFkE",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-01-09",
+    "icon": "icons/youtu-be.webp"
+  },
+  {
+    "id": "nougat",
+    "name": "nougat",
+    "url": "http://github.com/facebookresearch/nougat",
+    "category": "herramientas",
+    "note": "",
+    "added": "2023-12-02",
+    "image": {
+      "src": "img/nougat.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/nougat.webp"
+  },
+  {
+    "id": "donut",
+    "name": "donut",
+    "url": "https://github.com/clovaai/donut?utm_source=substack&utm_medium=email",
+    "category": "herramientas",
+    "note": "",
+    "added": "2023-12-02",
+    "image": {
+      "src": "img/donut.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/donut.webp"
+  },
+  {
+    "id": "where-ai-vision-becomes-market-advantage",
+    "name": "Where AI vision becomes market advantage",
+    "url": "https://ventizo.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-11-03",
+    "image": {
+      "src": "img/where-ai-vision-becomes-market-advantage.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/where-ai-vision-becomes-market-advantage.webp"
+  },
+  {
+    "id": "preferable-future-of-food-typewolf",
+    "name": "Preferable Future of Food · Typewolf",
+    "url": "https://www.typewolf.com/site-of-the-day/preferable-future-of-food",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-12-02",
+    "image": {
+      "src": "img/preferable-future-of-food-typewolf.webp",
+      "width": 640,
+      "height": 384
+    },
+    "icon": "icons/preferable-future-of-food-typewolf.webp"
+  },
+  {
+    "id": "researchgate-net",
+    "name": "researchgate.net",
+    "url": "https://www.researchgate.net/publication/241778960_A_Pseudo-Quantum_Triad_Schrodinger%27s_Equation_the_Uncertainty_Principle_and_the_Heisenberg_Group",
+    "category": "aprender",
+    "note": "",
+    "added": "2024-01-09",
+    "icon": "icons/researchgate-net.webp"
+  },
+  {
+    "id": "sit-rafa-pastuszak",
+    "name": "Sit. · Rafał Pastuszak",
+    "url": "https://sonnet.io/posts/sit/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-01-09",
+    "image": {
+      "src": "img/sit-rafa-pastuszak.webp",
+      "width": 640,
+      "height": 350
+    }
+  },
+  {
+    "id": "youtube-com-2",
+    "name": "youtube.com",
+    "url": "https://www.youtube.com/@joindiveclub/videos",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-01-23",
+    "icon": "icons/youtube-com-2.webp"
+  },
+  {
+    "id": "better-stack",
+    "name": "Better Stack",
+    "url": "https://betterstack.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-01-13",
+    "image": {
+      "src": "img/better-stack.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/better-stack.webp"
+  },
+  {
+    "id": "the-institute-for-progress",
+    "name": "The Institute for Progress",
+    "url": "https://ifp.org/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-01-14"
+  },
+  {
+    "id": "deeplearning-ai",
+    "name": "DeepLearning.AI",
+    "url": "https://www.deeplearning.ai/short-courses/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-01-15",
+    "icon": "icons/deeplearning-ai.webp"
+  },
+  {
+    "id": "tampereen-yliopisto-ja-tamk",
+    "name": "Tampereen yliopisto ja TAMK",
+    "url": "https://www.tuni.fi/fi",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-11-09",
+    "image": {
+      "src": "img/tampereen-yliopisto-ja-tamk.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "easybranding",
+    "name": "easybranding",
+    "url": "https://web.archive.org/web/20240127081708/https://app.easybranding.io/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-01-27"
+  },
+  {
+    "id": "albert-laszlo-barabasi",
+    "name": "Albert-Laszlo Barabasi",
+    "url": "https://cos.northeastern.edu/people/albert-laszlo-barabasi/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-01-24",
+    "image": {
+      "src": "img/albert-laszlo-barabasi.webp",
+      "width": 640,
+      "height": 640
+    }
+  },
+  {
+    "id": "build-fast-secure-websites",
+    "name": "Build fast, secure websites",
+    "url": "https://web.archive.org/web/20231216030629/https://gethyas.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-11-03",
+    "image": {
+      "src": "img/build-fast-secure-websites.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "philos-digest",
+    "name": "Philos Digest",
+    "url": "https://web.archive.org/web/20230226160559/https://www.philodigest.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2023-02-26"
+  },
+  {
+    "id": "archive-org",
+    "name": "archive.org",
+    "url": "https://web.archive.org/web/20220703100638/https://neuralink.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-01-29"
+  },
+  {
+    "id": "webhook-cool",
+    "name": "webhook.cool",
+    "url": "https://webhook.cool/at/average-raincoat-95",
+    "category": "herramientas",
+    "note": "",
+    "added": "2024-01-24",
+    "image": {
+      "src": "img/webhook-cool.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/webhook-cool.webp"
+  },
+  {
+    "id": "pitch",
+    "name": "Pitch",
+    "url": "https://pitch.com/whats-new/a-look-back-at-pitch-in-2023",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-01-24",
+    "sub": "Animaciones",
+    "image": {
+      "src": "img/pitch.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "qutech-scholarship-8211-qutech-academy",
+    "name": "QuTech Scholarship &#8211; QuTech Academy",
+    "url": "https://qutechacademy.nl/scholarships/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-01-24",
+    "icon": "icons/qutech-scholarship-8211-qutech-academy.webp"
+  },
+  {
+    "id": "universidad-nacional-de-ingenieria-2",
+    "name": "Universidad Nacional de Ingeniería",
+    "url": "https://web.archive.org/web/20240219204743/https://portal.uni.edu.pe/index.php/rss/item/6808-tengo-55-articulos-cientificos-en-scopus-y-mas-de-20-en-scielo-estoy-en-el-nivel-i-del-renacyt",
+    "category": "aprender",
+    "note": "",
+    "added": "2024-02-08"
+  },
+  {
+    "id": "the-trailblazing-career-of-willie-hobbs-",
+    "name": "The trailblazing career of Willie Hobbs Moore",
+    "url": "https://pubs.aip.org/physicstoday/article/75/9/30/2845466/The-trailblazing-career-of-Willie-Hobbs-MooreThe",
+    "category": "aprender",
+    "note": "",
+    "added": "2024-02-15"
+  },
+  {
+    "id": "geospy",
+    "name": "GeoSpy",
+    "url": "https://labs.tib.eu/geoestimation/",
+    "category": "busqueda",
+    "note": "",
+    "added": "2024-01-27"
+  },
+  {
+    "id": "emergence",
+    "name": "Emergence",
+    "url": "https://www.emcap.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-01-29",
+    "image": {
+      "src": "img/emergence.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "universidad-nacional-de-ingenieria",
+    "name": "Universidad Nacional de Ingeniería",
+    "url": "https://andina.pe/agencia/noticia-amor-a-las-ciencias-conoce-a-primera-mujer-grado-doctora-ciencias-de-uni-973929.aspx",
+    "category": "aprender",
+    "note": "",
+    "added": "2024-02-08",
+    "image": {
+      "src": "img/universidad-nacional-de-ingenieria.webp",
+      "width": 640,
+      "height": 427
+    }
+  },
+  {
+    "id": "huemint",
+    "name": "Huemint",
+    "url": "https://huemint.com/website-monochrome/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-03-04"
+  },
+  {
+    "id": "theblock-co",
+    "name": "theblock.co",
+    "url": "https://www.theblock.co/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-03-01",
+    "image": {
+      "src": "img/theblock-co.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/theblock-co.webp"
+  },
+  {
+    "id": "ea-forum",
+    "name": "EA Forum",
+    "url": "https://forum.effectivealtruism.org/posts/B99Wk4n6yvJFrzL6w/marginal-revolution-university-s-courses-and-series",
+    "category": "aprender",
+    "note": "",
+    "added": "2024-03-03",
+    "image": {
+      "src": "img/ea-forum.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/ea-forum.webp"
+  },
+  {
+    "id": "using-internet-archives-in-osint-and-soc",
+    "name": "Using Internet archives in #OSINT and #SOCMINT",
+    "url": "https://telegra.ph/using-internet-archives-in-osint-and-socmint-12-20",
+    "category": "busqueda",
+    "note": "",
+    "added": "2024-02-16",
+    "image": {
+      "src": "img/using-internet-archives-in-osint-and-soc.webp",
+      "width": 640,
+      "height": 461
+    },
+    "icon": "icons/using-internet-archives-in-osint-and-soc.webp"
+  },
+  {
+    "id": "a-little-less-on-your-mind",
+    "name": "A little less on your mind",
+    "url": "https://www.superlist.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-03-04",
+    "image": {
+      "src": "img/a-little-less-on-your-mind.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "curated",
+    "name": "Curated",
+    "url": "https://curated.design/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-03-12",
+    "image": {
+      "src": "img/curated.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/curated.webp"
+  },
+  {
+    "id": "cohere-labs",
+    "name": "Cohere Labs",
+    "url": "https://cohere.com/research/aya",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-02-16",
+    "image": {
+      "src": "img/cohere-labs.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/cohere-labs.webp"
+  },
+  {
+    "id": "404s-design",
+    "name": "404s.design",
+    "url": "https://404s.design/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-03-12",
+    "image": {
+      "src": "img/404s-design.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "remove-bg-for-free-online",
+    "name": "Remove Bg for Free Online",
+    "url": "https://www.photoroom.com/tools/background-remover",
+    "category": "herramientas",
+    "note": "",
+    "added": "2024-03-18",
+    "image": {
+      "src": "img/remove-bg-for-free-online.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/remove-bg-for-free-online.webp"
+  },
+  {
+    "id": "navbar-gallery",
+    "name": "Navbar Gallery",
+    "url": "https://navbar.gallery/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-03-12",
+    "image": {
+      "src": "img/navbar-gallery.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/navbar-gallery.webp"
+  },
+  {
+    "id": "remove-bg-for-free-online-2",
+    "name": "Remove Bg for Free Online",
+    "url": "https://create.pixelcut.ai/background-remover",
+    "category": "herramientas",
+    "note": "",
+    "added": "2024-03-18",
+    "image": {
+      "src": "img/remove-bg-for-free-online-2.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/remove-bg-for-free-online-2.webp"
+  },
+  {
+    "id": "hunterbrook",
+    "name": "Hunterbrook",
+    "url": "https://hntrbrk.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-04-06",
+    "image": {
+      "src": "img/hunterbrook.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "github-education-intro-to-github-flow",
+    "name": "GitHub Education Intro to GitHub Flow",
+    "url": "https://education.github.com/experiences/series_intro_github_flow",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-04-07",
+    "image": {
+      "src": "img/github-education-intro-to-github-flow.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/github-education-intro-to-github-flow.webp"
+  },
+  {
+    "id": "fons-mans",
+    "name": "Fons Mans",
+    "url": "https://web.archive.org/web/20240412181409/https://fonsmans.com/resources",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-04-07"
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "url": "https://www.notion.so/es-la/blog/topic/first-block",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-04-10",
+    "image": {
+      "src": "img/notion.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "saaskits-dev",
+    "name": "saaskits.dev",
+    "url": "https://web.archive.org/web/20240108000541/https://saaskits.dev/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-01-15",
+    "image": {
+      "src": "img/saaskits-dev.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "leading-ai-summit",
+    "name": "Leading AI Summit",
+    "url": "https://raais.co/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-04-07",
+    "image": {
+      "src": "img/leading-ai-summit.webp",
+      "width": 640,
+      "height": 359
+    },
+    "icon": "icons/leading-ai-summit.webp"
+  },
+  {
+    "id": "build-your-ideas-for-six-weeks",
+    "name": "build your ideas for six weeks.",
+    "url": "https://buildspace.so/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-04-10",
+    "image": {
+      "src": "img/build-your-ideas-for-six-weeks.webp",
+      "width": 640,
+      "height": 335
+    }
+  },
+  {
+    "id": "charlota-k-blunarova",
+    "name": "Charlota K. Blunarova",
+    "url": "https://www.blunarova.com/ai",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-04-30",
+    "image": {
+      "src": "img/charlota-k-blunarova.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "what-makes-an-album-the-greatest-of-all-",
+    "name": "What Makes an Album the Greatest of All Time?",
+    "url": "https://pudding.cool/2024/03/greatest-music/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-04-13",
+    "image": {
+      "src": "img/what-makes-an-album-the-greatest-of-all-.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/what-makes-an-album-the-greatest-of-all-.webp"
+  },
+  {
+    "id": "linear",
+    "name": "Linear",
+    "url": "https://linear.app/blog/rethinking-the-startup-mvp-building-a-competitive-product",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-04-10",
+    "image": {
+      "src": "img/linear.webp",
+      "width": 640,
+      "height": 335
+    },
+    "icon": "icons/linear.webp"
+  },
+  {
+    "id": "sonnet-ai-meeting-notetaker",
+    "name": "Sonnet AI Meeting Notetaker",
+    "url": "https://www.sonnetai.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-04-30",
+    "image": {
+      "src": "img/sonnet-ai-meeting-notetaker.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/sonnet-ai-meeting-notetaker.webp"
+  },
+  {
+    "id": "co-manager-beta-by-venice-music",
+    "name": "Co-Manager Beta by Venice Music",
+    "url": "https://web.archive.org/web/20240425014640/https://www.venicemusic.co/co-manager",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-04-07"
+  },
+  {
+    "id": "ux-ui-designer",
+    "name": "UX/UI Designer",
+    "url": "https://web.archive.org/web/20240301075858/https://www.jeremymoreau.io/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-03-24"
+  },
+  {
+    "id": "from-atomic-habits",
+    "name": "from Atomic Habits",
+    "url": "https://apps.apple.com/ro/app/atoms-from-atomic-habits/id6474421906",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-06-21",
+    "image": {
+      "src": "img/from-atomic-habits.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/from-atomic-habits.webp"
+  },
+  {
+    "id": "creators",
+    "name": "Creators",
+    "url": "https://web.archive.org/web/20240412122911/https://www.webai.com/creators",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-04-07"
+  },
+  {
+    "id": "zachary-hamed",
+    "name": "Zachary Hamed",
+    "url": "https://zmh.org/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-06-15",
+    "image": {
+      "src": "img/zachary-hamed.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/zachary-hamed.webp"
+  },
+  {
+    "id": "easy-investing-app-for-saving-growing-yo",
+    "name": "Easy Investing App For Saving & Growing Your Money",
+    "url": "https://www.acorns.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-06-21",
+    "image": {
+      "src": "img/easy-investing-app-for-saving-growing-yo.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/easy-investing-app-for-saving-growing-yo.webp"
+  },
+  {
+    "id": "revolut-united-kingdom",
+    "name": "Revolut United Kingdom",
+    "url": "https://www.revolut.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-06-21"
+  },
+  {
+    "id": "empathy",
+    "name": "Empathy",
+    "url": "https://www.empathy.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-06-21",
+    "image": {
+      "src": "img/empathy.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "shift-nudge",
+    "name": "Shift Nudge",
+    "url": "https://shiftnudge.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-06-29",
+    "image": {
+      "src": "img/shift-nudge.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/shift-nudge.webp"
+  },
+  {
+    "id": "world-leader-in-artificial-intelligence-",
+    "name": "World Leader in Artificial Intelligence Computing",
+    "url": "https://octo.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-05-30",
+    "image": {
+      "src": "img/world-leader-in-artificial-intelligence-.webp",
+      "width": 640,
+      "height": 359
+    },
+    "icon": "icons/world-leader-in-artificial-intelligence-.webp"
+  },
+  {
+    "id": "what-we-learned-from-a-year-of-building-",
+    "name": "What We Learned from a Year of Building with LLMs",
+    "url": "https://www.oreilly.com/radar/what-we-learned-from-a-year-of-building-with-llms-part-i/",
+    "category": "ia",
+    "note": "",
+    "added": "2024-07-01",
+    "image": {
+      "src": "img/what-we-learned-from-a-year-of-building-.webp",
+      "width": 640,
+      "height": 434
+    },
+    "icon": "icons/what-we-learned-from-a-year-of-building-.webp"
+  },
+  {
+    "id": "unlock-your-career-growth",
+    "name": "Unlock your career growth",
+    "url": "https://maven.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-07-02",
+    "image": {
+      "src": "img/unlock-your-career-growth.webp",
+      "width": 640,
+      "height": 362
+    },
+    "icon": "icons/unlock-your-career-growth.webp"
+  },
+  {
+    "id": "everything-app-for-your-teams",
+    "name": "Everything App for your teams",
+    "url": "https://huly.io/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-07-03",
+    "image": {
+      "src": "img/everything-app-for-your-teams.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "air-street-events-events-calendar",
+    "name": "Air Street events · Events Calendar",
+    "url": "https://lu.ma/airstreet",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-06-29",
+    "icon": "icons/air-street-events-events-calendar.webp"
+  },
+  {
+    "id": "canopi-2",
+    "name": "Canopi",
+    "url": "https://web.archive.org/web/20240616203750/https://www.whatiftheresabetterway.com/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2024-06-21"
+  },
+  {
+    "id": "astro",
+    "name": "Astro",
+    "url": "https://astro.build/themes/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-07-03",
+    "image": {
+      "src": "img/astro.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "your-new-home-for-health",
+    "name": "Your new home for health",
+    "url": "https://superpower.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-07-03",
+    "image": {
+      "src": "img/your-new-home-for-health.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "fey-joined-wealthsimple",
+    "name": "Fey joined Wealthsimple",
+    "url": "https://www.fey.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-07-04",
+    "image": {
+      "src": "img/fey-joined-wealthsimple.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/fey-joined-wealthsimple.webp"
+  },
+  {
+    "id": "design-spells-design-details-that-feel-l",
+    "name": "Design Spells · Design details that feel like magi",
+    "url": "https://www.designspells.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-07-03",
+    "image": {
+      "src": "img/design-spells-design-details-that-feel-l.webp",
+      "width": 640,
+      "height": 334
+    },
+    "icon": "icons/design-spells-design-details-that-feel-l.webp"
+  },
+  {
+    "id": "marketing-examples",
+    "name": "Marketing Examples",
+    "url": "https://marketingexamples.com/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2024-09-24",
+    "image": {
+      "src": "img/marketing-examples.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "how-we-help-users-resend",
+    "name": "How we help users · Resend",
+    "url": "https://resend.com/handbook/support/how-we-help-users",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-09-23",
+    "image": {
+      "src": "img/how-we-help-users-resend.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/how-we-help-users-resend.webp"
+  },
+  {
+    "id": "earthkit",
+    "name": "EarthKit",
+    "url": "https://earthkit.app/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2024-09-29",
+    "icon": "icons/earthkit.webp"
+  },
+  {
+    "id": "the-ultimate-music-accessory-for-your-ma",
+    "name": "The ultimate music accessory for your Mac.",
+    "url": "https://replay.software/sleeve",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-09-29",
+    "image": {
+      "src": "img/the-ultimate-music-accessory-for-your-ma.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "stripe-dot-dev",
+    "name": "Stripe Dot Dev",
+    "url": "https://stripe.dev/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-09-29",
+    "image": {
+      "src": "img/stripe-dot-dev.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/stripe-dot-dev.webp"
+  },
+  {
+    "id": "aave",
+    "name": "Aave",
+    "url": "https://aave.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-09-29",
+    "image": {
+      "src": "img/aave.webp",
+      "width": 640,
+      "height": 360
+    }
+  },
+  {
+    "id": "continue-acquired-by-cursor",
+    "name": "Continue (acquired by Cursor)",
+    "url": "https://www.continue.dev/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-09-30"
+  },
+  {
+    "id": "using-chatgpt-to-reverse-engineer-minifi",
+    "name": "Using ChatGPT to reverse engineer minified JavaScr",
+    "url": "https://glama.ai/blog/2024-08-29-reverse-engineering-minified-code-using-openai",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-09-29",
+    "image": {
+      "src": "img/using-chatgpt-to-reverse-engineer-minifi.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/using-chatgpt-to-reverse-engineer-minifi.webp"
+  },
+  {
+    "id": "ramp",
+    "name": "Ramp",
+    "url": "https://web.archive.org/web/20241217235728/https://marketing.ramp.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-06-15",
+    "image": {
+      "src": "img/ramp.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "family-values",
+    "name": "Family Values",
+    "url": "https://benji.org/family-values",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-09-29",
+    "image": {
+      "src": "img/family-values.webp",
+      "width": 640,
+      "height": 338
+    }
+  },
+  {
+    "id": "net-au",
+    "name": "net.au",
+    "url": "https://www.abc.net.au/news/science/2024-09-06/kidney-stones-carbon-dating-health/104217876",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-09-29",
+    "image": {
+      "src": "img/net-au.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/net-au.webp"
+  },
+  {
+    "id": "sona",
+    "name": "Sona",
+    "url": "https://sona.wtf/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-15",
+    "icon": "icons/sona.webp"
+  },
+  {
+    "id": "oldmapsonline-org",
+    "name": "oldmapsonline.org",
+    "url": "https://www.oldmapsonline.org/en/history/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-15",
+    "icon": "icons/oldmapsonline-org.webp"
+  },
+  {
+    "id": "writing-examples",
+    "name": "Writing Examples",
+    "url": "https://writingexamples.com/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2024-10-07",
+    "image": {
+      "src": "img/writing-examples.webp",
+      "width": 640,
+      "height": 335
+    }
+  },
+  {
+    "id": "learn-your-way",
+    "name": "Learn Your Way",
+    "url": "https://illuminate.google.com/home",
+    "category": "ia",
+    "note": "",
+    "added": "2024-10-08"
+  },
+  {
+    "id": "deta-surf",
+    "name": "Deta Surf",
+    "url": "https://deta.surf/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-15",
+    "image": {
+      "src": "img/deta-surf.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/deta-surf.webp"
+  },
+  {
+    "id": "giant-magellan-telescope",
+    "name": "Giant Magellan Telescope",
+    "url": "https://giantmagellan.org/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-15",
+    "image": {
+      "src": "img/giant-magellan-telescope.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/giant-magellan-telescope.webp"
+  },
+  {
+    "id": "getpickle-ai",
+    "name": "getpickle.ai",
+    "url": "https://getpickle.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-15"
+  },
+  {
+    "id": "bricks",
+    "name": "Bricks",
+    "url": "https://www.thebricks.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-15",
+    "image": {
+      "src": "img/bricks.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/bricks.webp"
+  },
+  {
+    "id": "public-com",
+    "name": "Public.com",
+    "url": "https://public.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-15",
+    "image": {
+      "src": "img/public-com.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "plot",
+    "name": "Plot",
+    "url": "https://www.plot.so/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-15",
+    "image": {
+      "src": "img/plot.webp",
+      "width": 640,
+      "height": 433
+    }
+  },
+  {
+    "id": "spiral",
+    "name": "Spiral",
+    "url": "https://spiral.computer/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/spiral.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/spiral.webp"
+  },
+  {
+    "id": "documentation",
+    "name": "Documentation",
+    "url": "https://web.archive.org/web/20240930015442/https://docs.anthropic.com/en/home",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-09-29"
+  },
+  {
+    "id": "taurin-io",
+    "name": "taurin.io",
+    "url": "https://taurin.io/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16"
+  },
+  {
+    "id": "pine-ai",
+    "name": "Pine AI",
+    "url": "https://www.19pine.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/pine-ai.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/pine-ai.webp"
+  },
+  {
+    "id": "quso-ai",
+    "name": "quso.ai",
+    "url": "https://quso.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/quso-ai.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/quso-ai.webp"
+  },
+  {
+    "id": "luma",
+    "name": "Luma",
+    "url": "https://lumalabs.ai/dream-machine",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-15",
+    "image": {
+      "src": "img/luma.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "the-process-platform",
+    "name": "The Process Platform",
+    "url": "https://web.archive.org/web/20240926142328/https://getfluency.com.au/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-09-29",
+    "image": {
+      "src": "img/the-process-platform.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "blitzit",
+    "name": "Blitzit",
+    "url": "https://www.blitzit.app/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/blitzit.webp",
+      "width": 640,
+      "height": 383
+    },
+    "icon": "icons/blitzit.webp"
+  },
+  {
+    "id": "voila-ai-assistant-chat-and-writer-for-m",
+    "name": "Voilà AI Assistant, Chat and Writer for maximum pr",
+    "url": "https://www.getvoila.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/voila-ai-assistant-chat-and-writer-for-m.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/voila-ai-assistant-chat-and-writer-for-m.webp"
+  },
+  {
+    "id": "ai-desk",
+    "name": "AI Desk",
+    "url": "https://web.archive.org/web/20241207184311/https://aidesk.pro/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16"
+  },
+  {
+    "id": "altnado",
+    "name": "Altnado",
+    "url": "https://web.archive.org/web/20250119032127/https://www.altnado.com/blog",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16"
+  },
+  {
+    "id": "highlight-ai",
+    "name": "Highlight AI",
+    "url": "https://highlightai.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/highlight-ai.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "tollbit-com",
+    "name": "tollbit.com",
+    "url": "https://tollbit.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/tollbit-com.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/tollbit-com.webp"
+  },
+  {
+    "id": "fixify",
+    "name": "Fixify",
+    "url": "https://www.fixify.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/fixify.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "ebay-facebook",
+    "name": "eBay & Facebook",
+    "url": "https://www.herostuff.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/ebay-facebook.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/ebay-facebook.webp"
+  },
+  {
+    "id": "highlight-ai-2",
+    "name": "Highlight AI",
+    "url": "https://docs.highlightai.com/learn/developers/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16"
+  },
+  {
+    "id": "reactive-network",
+    "name": "Reactive Network",
+    "url": "https://web.archive.org/web/20241007161222/https://reactive.network/hackathon",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-09-29",
+    "image": {
+      "src": "img/reactive-network.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "overlap",
+    "name": "Overlap",
+    "url": "https://web.archive.org/web/20241222234806/https://www.joinoverlap.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16"
+  },
+  {
+    "id": "arcade-ai-design-unique-products-with-ai",
+    "name": "Arcade AI: Design Unique Products with AI and Arti",
+    "url": "https://www.arcade.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "icon": "icons/arcade-ai-design-unique-products-with-ai.webp"
+  },
+  {
+    "id": "agentic-work-management-de-asana",
+    "name": "Agentic Work Management de Asana",
+    "url": "https://asana.com/es/product/ai",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/agentic-work-management-de-asana.webp",
+      "width": 640,
+      "height": 274
+    },
+    "icon": "icons/agentic-work-management-de-asana.webp"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "url": "https://authologic.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/vercel.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/vercel.webp"
+  },
+  {
+    "id": "cerebras-ai-blog",
+    "name": "Cerebras AI Blog",
+    "url": "https://cerebras.ai/blog",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/cerebras-ai-blog.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "upsolve-ai",
+    "name": "Upsolve AI",
+    "url": "https://upsolve.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/upsolve-ai.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "prelude",
+    "name": "Prelude",
+    "url": "https://prelude.so/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/prelude.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "measure-and-improve-real-world-voice-ai-",
+    "name": "Measure and improve real-world voice AI performanc",
+    "url": "https://www.hume.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "sub": "Animaciones",
+    "image": {
+      "src": "img/measure-and-improve-real-world-voice-ai-.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/measure-and-improve-real-world-voice-ai-.webp"
+  },
+  {
+    "id": "daytona",
+    "name": "Daytona",
+    "url": "https://openhands.daytona.io/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/daytona.webp",
+      "width": 640,
+      "height": 322
+    },
+    "icon": "icons/daytona.webp"
+  },
+  {
+    "id": "phidata",
+    "name": "Phidata",
+    "url": "https://docs.phidata.com/introduction",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16"
+  },
+  {
+    "id": "sana",
+    "name": "Sana",
+    "url": "https://sanalabs.com/sana-reaches-130m-in-total-funding",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/sana.webp",
+      "width": 640,
+      "height": 334
+    },
+    "icon": "icons/sana.webp"
+  },
+  {
+    "id": "11x",
+    "name": "11x",
+    "url": "https://www.11x.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/11x.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "epoch-ai",
+    "name": "epoch.ai",
+    "url": "https://epoch.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/epoch-ai.webp",
+      "width": 640,
+      "height": 361
+    }
+  },
+  {
+    "id": "lamatic",
+    "name": "Lamatic",
+    "url": "https://lamatic.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/lamatic.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "what-will-you-ship",
+    "name": "What will you ship?",
+    "url": "https://rauno.me/craft/vercel",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/what-will-you-ship.webp",
+      "width": 640,
+      "height": 335
+    }
+  },
+  {
+    "id": "krea",
+    "name": "Krea",
+    "url": "https://www.krea.ai/home",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-29",
+    "image": {
+      "src": "img/krea.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/krea.webp"
+  },
+  {
+    "id": "professional-class-ai",
+    "name": "Professional Class AI",
+    "url": "https://www.harvey.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-01-09",
+    "image": {
+      "src": "img/professional-class-ai.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "koncile",
+    "name": "Koncile",
+    "url": "https://www.koncile.ai/en",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/koncile.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "trellis-ai",
+    "name": "Trellis AI",
+    "url": "https://runtrellis.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-01-10",
+    "image": {
+      "src": "img/trellis-ai.webp",
+      "width": 640,
+      "height": 383
+    }
+  },
+  {
+    "id": "api-parrot",
+    "name": "API Parrot",
+    "url": "https://docs.apiparrot.com/docs/getting-started/download-and-install-apiparrot/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2025-01-11"
+  },
+  {
+    "id": "the-agentic-cloud-for-healthcare",
+    "name": "The Agentic Cloud for Healthcare",
+    "url": "https://innovaccer.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-01-10",
+    "image": {
+      "src": "img/the-agentic-cloud-for-healthcare.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/the-agentic-cloud-for-healthcare.webp"
+  },
+  {
+    "id": "scrapeless-agent-browser-ai-scraper-web-",
+    "name": "Scrapeless: Agent Browser, AI Scraper & Web Scrapi",
+    "url": "https://www.scrapeless.com/en",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-01-18",
+    "icon": "icons/scrapeless-agent-browser-ai-scraper-web-.webp"
+  },
+  {
+    "id": "halliday-g2",
+    "name": "Halliday G2",
+    "url": "https://hallidayglobal.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-01-10",
+    "image": {
+      "src": "img/halliday-g2.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/halliday-g2.webp"
+  },
+  {
+    "id": "phidata-2",
+    "name": "Phidata",
+    "url": "https://web.archive.org/web/20241219225052/https://www.phidata.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/phidata-2.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "aptitude-ai",
+    "name": "Aptitude AI",
+    "url": "https://web.archive.org/web/20241209061347/https://tryaptitude.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/aptitude-ai.webp",
+      "width": 640,
+      "height": 330
+    }
+  },
+  {
+    "id": "jakelazaroff-com",
+    "name": "jakelazaroff.com",
+    "url": "https://mayank.co/blog/css-reset-layer/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-03-17",
+    "icon": "icons/jakelazaroff-com.webp"
+  },
+  {
+    "id": "model-context-protocol",
+    "name": "Model Context Protocol",
+    "url": "https://github.com/modelcontextprotocol",
+    "category": "herramientas",
+    "note": "",
+    "added": "2025-03-17",
+    "image": {
+      "src": "img/model-context-protocol.webp",
+      "width": 280,
+      "height": 280
+    },
+    "icon": "icons/model-context-protocol.webp"
+  },
+  {
+    "id": "u-s-chamber-tariffs-are-not-the-answer",
+    "name": "U.S. Chamber: Tariffs Are Not the Answer",
+    "url": "https://www.uschamber.com/international/u-s-chamber-tariffs-are-not-the-answer",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-03-12"
+  },
+  {
+    "id": "speechmatics",
+    "name": "Speechmatics",
+    "url": "https://www.speechmatics.com/product/real-time",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-03-22",
+    "image": {
+      "src": "img/speechmatics.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/speechmatics.webp"
+  },
+  {
+    "id": "changelog-simplified",
+    "name": "Changelog simplified.",
+    "url": "https://changes.page/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-02-09",
+    "image": {
+      "src": "img/changelog-simplified.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/changelog-simplified.webp"
+  },
+  {
+    "id": "artificial-analysis",
+    "name": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/text-to-image/arena?tab=Leaderboard&style=General+%26+Photorealistic",
+    "category": "ia",
+    "note": "",
+    "added": "2025-03-29",
+    "image": {
+      "src": "img/artificial-analysis.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/artificial-analysis.webp"
+  },
+  {
+    "id": "take-your-notes-with-you",
+    "name": "Take your notes with you",
+    "url": "https://get.mem.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-05-14",
+    "image": {
+      "src": "img/take-your-notes-with-you.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "ghost-the-independent-substack-alternati",
+    "name": "Ghost: The independent Substack alternative with 0",
+    "url": "https://ghost.org/vs/substack/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-03-22",
+    "image": {
+      "src": "img/ghost-the-independent-substack-alternati.webp",
+      "width": 640,
+      "height": 321
+    },
+    "icon": "icons/ghost-the-independent-substack-alternati.webp"
+  },
+  {
+    "id": "gatesnotes-com",
+    "name": "gatesnotes.com",
+    "url": "https://www.gatesnotes.com/meet-bill/source-code/reader/microsoft-original-source-code",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-05-20",
+    "icon": "icons/gatesnotes-com.webp"
+  },
+  {
+    "id": "penname-co",
+    "name": "penname.co",
+    "url": "https://penname.co/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-05-20",
+    "image": {
+      "src": "img/penname-co.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/penname-co.webp"
+  },
+  {
+    "id": "san-francisco-ca",
+    "name": "San Francisco, CA",
+    "url": "https://interrupt.langchain.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-05-23",
+    "image": {
+      "src": "img/san-francisco-ca.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "accrual-automation-software",
+    "name": "Accrual Automation Software",
+    "url": "https://www.usemesh.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-05-18",
+    "image": {
+      "src": "img/accrual-automation-software.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "speechmatics-2",
+    "name": "Speechmatics",
+    "url": "https://www.pinecone.io/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-03-22",
+    "image": {
+      "src": "img/speechmatics-2.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/speechmatics-2.webp"
+  },
+  {
+    "id": "ethos-network",
+    "name": "ethos.network",
+    "url": "https://app.ethos.network/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-03-30",
+    "image": {
+      "src": "img/ethos-network.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/ethos-network.webp"
+  },
+  {
+    "id": "deepwiki",
+    "name": "DeepWiki",
+    "url": "https://deepwiki.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-05-19",
+    "image": {
+      "src": "img/deepwiki.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/deepwiki.webp"
+  },
+  {
+    "id": "protocol-development-planning",
+    "name": "Protocol Development Planning",
+    "url": "https://www.youtube.com/watch?v=pgeBYBmXmRE",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-05-28",
+    "icon": "icons/protocol-development-planning.webp"
+  },
+  {
+    "id": "endless-tools",
+    "name": "Endless Tools",
+    "url": "https://endlesstools.io/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-05-23",
+    "image": {
+      "src": "img/endless-tools.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "superai-global-2027",
+    "name": "SuperAI Global 2027",
+    "url": "https://www.superai.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-05-23",
+    "image": {
+      "src": "img/superai-global-2027.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "massiveonlinemarketing-nl",
+    "name": "massiveonlinemarketing.nl",
+    "url": "https://www.massiveonlinemarketing.nl/en",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-05-24",
+    "icon": "icons/massiveonlinemarketing-nl.webp"
+  },
+  {
+    "id": "the-html-review-04",
+    "name": "the html review 04",
+    "url": "https://thehtml.review/04/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-05-21",
+    "image": {
+      "src": "img/the-html-review-04.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/the-html-review-04.webp"
+  },
+  {
+    "id": "mistral",
+    "name": "Mistral",
+    "url": "https://web.archive.org/web/20250524162808/https://mistral.ai/solutions/document-ai",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-05-27"
+  },
+  {
+    "id": "ai-powered-newsletter-reader",
+    "name": "AI-powered Newsletter Reader",
+    "url": "https://web.archive.org/web/20250405114929/https://www.pikr.io/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-05-18"
+  },
+  {
+    "id": "yutori-com",
+    "name": "yutori.com",
+    "url": "https://web.archive.org/web/20250715223005/https://yutori.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-07-03"
+  },
+  {
+    "id": "letter-to-arc-members-2025",
+    "name": "Letter to Arc members 2025",
+    "url": "https://browsercompany.substack.com/p/letter-to-arc-members-2025",
+    "category": "herramientas",
+    "note": "",
+    "added": "2025-05-28",
+    "image": {
+      "src": "img/letter-to-arc-members-2025.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/letter-to-arc-members-2025.webp"
+  },
+  {
+    "id": "higgsfield-soul",
+    "name": "Higgsfield Soul",
+    "url": "https://higgsfield.ai/soul",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-06-27",
+    "image": {
+      "src": "img/higgsfield-soul.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/higgsfield-soul.webp"
+  },
+  {
+    "id": "the-openai-files",
+    "name": "The OpenAI Files",
+    "url": "https://www.openaifiles.org/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-07-01",
+    "image": {
+      "src": "img/the-openai-files.webp",
+      "width": 640,
+      "height": 334
+    }
+  },
+  {
+    "id": "making-software",
+    "name": "Making Software",
+    "url": "https://www.makingsoftware.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-07-01",
+    "image": {
+      "src": "img/making-software.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/making-software.webp"
+  },
+  {
+    "id": "b-s",
+    "name": "B&S",
+    "url": "https://web.archive.org/web/20250710031826/https://www.bs-group-sa.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-07-06"
+  },
+  {
+    "id": "unbreaking-org",
+    "name": "unbreaking.org",
+    "url": "https://unbreaking.org/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-07-01",
+    "image": {
+      "src": "img/unbreaking-org.webp",
+      "width": 640,
+      "height": 312
+    },
+    "icon": "icons/unbreaking-org.webp"
+  },
+  {
+    "id": "sudowrite",
+    "name": "Sudowrite",
+    "url": "https://sudowrite.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-07-03",
+    "image": {
+      "src": "img/sudowrite.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "poliigon",
+    "name": "Poliigon",
+    "url": "https://www.poliigon.com/polydex",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-06-20",
+    "image": {
+      "src": "img/poliigon.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/poliigon.webp"
+  },
+  {
+    "id": "chroniclehq-com",
+    "name": "chroniclehq.com",
+    "url": "https://chroniclehq.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-07-03",
+    "image": {
+      "src": "img/chroniclehq-com.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/chroniclehq-com.webp"
+  },
+  {
+    "id": "edu-au",
+    "name": "edu.au",
+    "url": "https://www.sydney.edu.au/news-opinion/news/2025/05/22/emergence-quantum--a-commercial--special-ops--team-for-research-.html",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-06-20",
+    "image": {
+      "src": "img/edu-au.webp",
+      "width": 640,
+      "height": 360
+    }
+  },
+  {
+    "id": "royal-society",
+    "name": "Royal Society",
+    "url": "https://royalsociety.org/science-events-and-lectures/summer-science-exhibition/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-06-20",
+    "image": {
+      "src": "img/royal-society.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/royal-society.webp"
+  },
+  {
+    "id": "your-favorite-crypto-wallet",
+    "name": "Your favorite crypto wallet.",
+    "url": "https://family.co/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-07-08",
+    "image": {
+      "src": "img/your-favorite-crypto-wallet.webp",
+      "width": 640,
+      "height": 338
+    }
+  },
+  {
+    "id": "livestreams",
+    "name": "Livestreams",
+    "url": "https://openai.com/live/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-07-19",
+    "icon": "icons/livestreams.webp"
+  },
+  {
+    "id": "sixteen-life",
+    "name": "sixteen.life",
+    "url": "https://sixteen.life/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-08-11",
+    "image": {
+      "src": "img/sixteen-life.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/sixteen-life.webp"
+  },
+  {
+    "id": "crtve-hub",
+    "name": "CRTVE HUB",
+    "url": "https://web.archive.org/web/20240718221132/https://www.crtvehub.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-09-30"
+  },
+  {
+    "id": "hellojames",
+    "name": "hellojames",
+    "url": "https://hellojames.co.uk/writing/better-feedback/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-09-30"
+  },
+  {
+    "id": "select26",
+    "name": "Select26",
+    "url": "https://select.supabase.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-09-19",
+    "image": {
+      "src": "img/select26.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/select26.webp"
+  },
+  {
+    "id": "reboot-studio",
+    "name": "reboot.studio",
+    "url": "https://reboot.studio/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-08-27",
+    "image": {
+      "src": "img/reboot-studio.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/reboot-studio.webp"
+  },
+  {
+    "id": "bullish-europe",
+    "name": "Bullish Europe",
+    "url": "https://www.bullish.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-10",
+    "image": {
+      "src": "img/bullish-europe.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "markup-ai",
+    "name": "Markup AI",
+    "url": "https://markup.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-10",
+    "image": {
+      "src": "img/markup-ai.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "data-gov-sg",
+    "name": "data.gov.sg",
+    "url": "https://data.gov.sg/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-08-17",
+    "image": {
+      "src": "img/data-gov-sg.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/data-gov-sg.webp"
+  },
+  {
+    "id": "b-s-2",
+    "name": "B&S",
+    "url": "https://web.archive.org/web/20250801025912/https://careers.bs-group-sa.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-07-06"
+  },
+  {
+    "id": "radical-numerics",
+    "name": "Radical Numerics",
+    "url": "https://www.radicalnumerics.ai/blog",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-11",
+    "image": {
+      "src": "img/radical-numerics.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/radical-numerics.webp"
+  },
+  {
+    "id": "pioneer-by-fin",
+    "name": "Pioneer by Fin",
+    "url": "https://pioneer.fin.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-11",
+    "image": {
+      "src": "img/pioneer-by-fin.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "interactive-presentations",
+    "name": "Interactive Presentations",
+    "url": "https://animant.co/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-10",
+    "image": {
+      "src": "img/interactive-presentations.webp",
+      "width": 640,
+      "height": 376
+    },
+    "icon": "icons/interactive-presentations.webp"
+  },
+  {
+    "id": "24-7-support",
+    "name": "24/7 Support",
+    "url": "https://www.mavenagi.com/demo",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-11",
+    "image": {
+      "src": "img/24-7-support.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/24-7-support.webp"
+  },
+  {
+    "id": "ai-for-mental-health",
+    "name": "AI for Mental Health",
+    "url": "https://www.talktoash.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-12",
+    "image": {
+      "src": "img/ai-for-mental-health.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "roundhillinvestments-com",
+    "name": "roundhillinvestments.com",
+    "url": "https://www.roundhillinvestments.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-10",
+    "image": {
+      "src": "img/roundhillinvestments-com.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "quant-by-sourcetable-2",
+    "name": "Quant, by Sourcetable",
+    "url": "https://www.intryc.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-14",
+    "image": {
+      "src": "img/quant-by-sourcetable-2.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/quant-by-sourcetable-2.webp"
+  },
+  {
+    "id": "quant-by-sourcetable",
+    "name": "Quant, by Sourcetable",
+    "url": "https://sourcetable.com/quant",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-14",
+    "image": {
+      "src": "img/quant-by-sourcetable.webp",
+      "width": 640,
+      "height": 373
+    },
+    "icon": "icons/quant-by-sourcetable.webp"
+  },
+  {
+    "id": "advanced-framer",
+    "name": "advanced_framer",
+    "url": "https://www.advancedframer.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-15",
+    "image": {
+      "src": "img/advanced-framer.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "firecrawl",
+    "name": "Firecrawl",
+    "url": "https://www.firecrawl.dev/changelog",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-14",
+    "image": {
+      "src": "img/firecrawl.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/firecrawl.webp"
+  },
+  {
+    "id": "twinmind-ai-second-brain-for-meeting-not",
+    "name": "TwinMind: AI second brain for meeting notes and me",
+    "url": "https://twinmind.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-14",
+    "image": {
+      "src": "img/twinmind-ai-second-brain-for-meeting-not.webp",
+      "width": 640,
+      "height": 428
+    },
+    "icon": "icons/twinmind-ai-second-brain-for-meeting-not.webp"
+  },
+  {
+    "id": "hex-the-analytics-platform-for-humans-an",
+    "name": "Hex: The Analytics platform for humans and agents",
+    "url": "https://lyra.so/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-14",
+    "image": {
+      "src": "img/hex-the-analytics-platform-for-humans-an.webp",
+      "width": 640,
+      "height": 361
+    },
+    "icon": "icons/hex-the-analytics-platform-for-humans-an.webp"
+  },
+  {
+    "id": "twinmind-ai-second-brain-for-meeting-not-2",
+    "name": "TwinMind: AI second brain for meeting notes and me",
+    "url": "https://latitude.so/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-14",
+    "image": {
+      "src": "img/twinmind-ai-second-brain-for-meeting-not-2.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/twinmind-ai-second-brain-for-meeting-not-2.webp"
+  },
+  {
+    "id": "sketch-animate-share",
+    "name": "Sketch. Animate. Share",
+    "url": "https://www.framezero.app/",
+    "category": "herramientas",
+    "note": "",
+    "added": "2025-10-14",
+    "image": {
+      "src": "img/sketch-animate-share.webp",
+      "width": 640,
+      "height": 360
+    }
+  },
+  {
+    "id": "expo",
+    "name": "Expo",
+    "url": "https://expo.dev/awards",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-15",
+    "image": {
+      "src": "img/expo.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "new-jersey-s-rising-coastal-risk",
+    "name": "New Jersey’s Rising Coastal Risk",
+    "url": "https://njcoastalrisk.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-15",
+    "image": {
+      "src": "img/new-jersey-s-rising-coastal-risk.webp",
+      "width": 640,
+      "height": 335
+    }
+  },
+  {
+    "id": "axios-com",
+    "name": "axios.com",
+    "url": "https://www.axios.com/2025/07/30/trump-harvard-settlement-dei-lawsuit",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-16",
+    "image": {
+      "src": "img/axios-com.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/axios-com.webp"
+  },
+  {
+    "id": "supercut",
+    "name": "Supercut",
+    "url": "https://supercut.ai/team",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-16",
+    "image": {
+      "src": "img/supercut.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/supercut.webp"
+  },
+  {
+    "id": "first-article",
+    "name": "First Article",
+    "url": "https://www.lumafield.com/first-article",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-16",
+    "image": {
+      "src": "img/first-article.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "recovery-com-find-addiction-mental-healt",
+    "name": "Recovery.com: Find Addiction & Mental Health Treat",
+    "url": "https://recovery.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-09-30",
+    "image": {
+      "src": "img/recovery-com-find-addiction-mental-healt.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "flint",
+    "name": "Flint",
+    "url": "https://web.archive.org/web/20251014201213/https://www.tryflint.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-15"
+  },
+  {
+    "id": "tech",
+    "name": "Tech",
+    "url": "https://terriblesoftware.org/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-18",
+    "icon": "icons/tech.webp"
+  },
+  {
+    "id": "dedalus-labs-2",
+    "name": "Dedalus Labs",
+    "url": "https://www.generalintuition.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-18",
+    "image": {
+      "src": "img/dedalus-labs-2.webp",
+      "width": 640,
+      "height": 360
+    }
+  },
+  {
+    "id": "dedalus-labs",
+    "name": "Dedalus Labs",
+    "url": "https://www.dedaluslabs.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-18",
+    "image": {
+      "src": "img/dedalus-labs.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/dedalus-labs.webp"
+  },
+  {
+    "id": "agentic-equities",
+    "name": "Agentic Equities",
+    "url": "https://web.archive.org/web/20251007110206/https://www.agenticequities.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-16"
+  },
+  {
+    "id": "luzia-your-intelligent-assistant-at-a-cl",
+    "name": "Luzia: Your intelligent assistant at a click",
+    "url": "https://www.luzia.com/en",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-20",
+    "image": {
+      "src": "img/luzia-your-intelligent-assistant-at-a-cl.webp",
+      "width": 640,
+      "height": 640
+    }
+  },
+  {
+    "id": "luzia-your-intelligent-assistant-at-a-cl-5",
+    "name": "Luzia: Your intelligent assistant at a click",
+    "url": "https://theorg.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-20",
+    "icon": "icons/luzia-your-intelligent-assistant-at-a-cl-5.webp"
+  },
+  {
+    "id": "luzia-your-intelligent-assistant-at-a-cl-3",
+    "name": "Luzia: Your intelligent assistant at a click",
+    "url": "https://www.counselhealth.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-20",
+    "image": {
+      "src": "img/luzia-your-intelligent-assistant-at-a-cl-3.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "details-so",
+    "name": "Details.so",
+    "url": "https://www.inspo.page/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-18",
+    "sub": "Animaciones",
+    "image": {
+      "src": "img/details-so.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "luzia-your-intelligent-assistant-at-a-cl-2",
+    "name": "Luzia: Your intelligent assistant at a click",
+    "url": "https://snap.getversive.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-20",
+    "image": {
+      "src": "img/luzia-your-intelligent-assistant-at-a-cl-2.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/luzia-your-intelligent-assistant-at-a-cl-2.webp"
+  },
+  {
+    "id": "luzia-your-intelligent-assistant-at-a-cl-4",
+    "name": "Luzia: Your intelligent assistant at a click",
+    "url": "https://www.cercli.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-20",
+    "image": {
+      "src": "img/luzia-your-intelligent-assistant-at-a-cl-4.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "better-insights-faster",
+    "name": "Better Insights. Faster.",
+    "url": "https://www.heap.io/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-23",
+    "icon": "icons/better-insights-faster.webp"
+  },
+  {
+    "id": "pricing-2",
+    "name": "codemod.com",
+    "url": "https://codemod.com/pricing",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-24",
+    "image": {
+      "src": "img/pricing-2.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/pricing-2.webp"
+  },
+  {
+    "id": "tobiasfried-com",
+    "name": "tobiasfried.com",
+    "url": "https://tobiasfried.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-24",
+    "image": {
+      "src": "img/tobiasfried-com.webp",
+      "width": 640,
+      "height": 341
+    },
+    "icon": "icons/tobiasfried-com.webp"
+  },
+  {
+    "id": "helenazhang-com",
+    "name": "helenazhang.com",
+    "url": "https://www.helenazhang.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-24",
+    "image": {
+      "src": "img/helenazhang-com.webp",
+      "width": 488,
+      "height": 488
+    },
+    "icon": "icons/helenazhang-com.webp"
+  },
+  {
+    "id": "momentic",
+    "name": "Momentic",
+    "url": "https://momentic.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-30",
+    "image": {
+      "src": "img/momentic.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/momentic.webp"
+  },
+  {
+    "id": "modular-cloud",
+    "name": "Modular Cloud",
+    "url": "https://docs.modular.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-06",
+    "icon": "icons/modular-cloud.webp"
+  },
+  {
+    "id": "design-tools",
+    "name": "Design Tools",
+    "url": "https://www.cloudcb.me/pattern-composition.html",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-25"
+  },
+  {
+    "id": "momentic-3",
+    "name": "Momentic",
+    "url": "https://www.modelml.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-30"
+  },
+  {
+    "id": "momentic-2",
+    "name": "Momentic",
+    "url": "https://www.opti.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-30",
+    "image": {
+      "src": "img/momentic-2.webp",
+      "width": 640,
+      "height": 337
+    }
+  },
+  {
+    "id": "momentic-5",
+    "name": "Momentic",
+    "url": "https://trustgraph.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-30",
+    "image": {
+      "src": "img/momentic-5.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/momentic-5.webp"
+  },
+  {
+    "id": "people-at-the-quantum-field-theory-centr",
+    "name": "People at the Quantum Field Theory Centre",
+    "url": "https://www.sdu.dk/en/forskning/quantum-field-theory-center/people",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-22",
+    "image": {
+      "src": "img/people-at-the-quantum-field-theory-centr.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "keeper-the-ai-matchmaker-that-finds-the--2",
+    "name": "Keeper: The AI Matchmaker That Finds the One You’l",
+    "url": "https://www.profluent.bio/team",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-30",
+    "image": {
+      "src": "img/keeper-the-ai-matchmaker-that-finds-the--2.webp",
+      "width": 640,
+      "height": 337
+    }
+  },
+  {
+    "id": "festival-dell",
+    "name": "Festival dell",
+    "url": "https://www.innova7.it/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-22",
+    "image": {
+      "src": "img/festival-dell.webp",
+      "width": 600,
+      "height": 600
+    },
+    "icon": "icons/festival-dell.webp"
+  },
+  {
+    "id": "democrats-regain-advantage-in-party-affi",
+    "name": "Democrats Regain Advantage in Party Affiliation",
+    "url": "https://web.archive.org/web/20251017025525/https://news.gallup.com/poll/692978/democrats-regain-advantage-party-affiliation.aspx",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-16",
+    "image": {
+      "src": "img/democrats-regain-advantage-in-party-affi.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "momentic-4",
+    "name": "Momentic",
+    "url": "https://www.karumi.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-30",
+    "image": {
+      "src": "img/momentic-4.webp",
+      "width": 640,
+      "height": 335
+    },
+    "icon": "icons/momentic-4.webp"
+  },
+  {
+    "id": "keeper-the-ai-matchmaker-that-finds-the--4",
+    "name": "Keeper: The AI Matchmaker That Finds the One You’l",
+    "url": "https://www.modernlife.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-30",
+    "image": {
+      "src": "img/keeper-the-ai-matchmaker-that-finds-the--4.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "keeper-the-ai-matchmaker-that-finds-the-",
+    "name": "Keeper: The AI Matchmaker That Finds the One You’l",
+    "url": "https://www.keeper.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-30",
+    "image": {
+      "src": "img/keeper-the-ai-matchmaker-that-finds-the-.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "keeper-the-ai-matchmaker-that-finds-the--3",
+    "name": "Keeper: The AI Matchmaker That Finds the One You’l",
+    "url": "https://amperesand.io/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-30",
+    "image": {
+      "src": "img/keeper-the-ai-matchmaker-that-finds-the--3.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "x402-org",
+    "name": "x402.org",
+    "url": "https://www.x402.org/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-01-08",
+    "image": {
+      "src": "img/x402-org.webp",
+      "width": 640,
+      "height": 335
+    },
+    "icon": "icons/x402-org.webp"
+  },
+  {
+    "id": "the-pragmatic-summit",
+    "name": "The Pragmatic Summit",
+    "url": "https://www.pragmaticsummit.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-02-28",
+    "image": {
+      "src": "img/the-pragmatic-summit.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/the-pragmatic-summit.webp"
+  },
+  {
+    "id": "javascript-for-everyone-2",
+    "name": "JavaScript for Everyone",
+    "url": "https://web.archive.org/web/20251022002448/https://multipa.ge/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-18",
+    "image": {
+      "src": "img/javascript-for-everyone-2.webp",
+      "width": 640,
+      "height": 335
+    }
+  },
+  {
+    "id": "creative-web-development-team-for-agenci",
+    "name": "Creative web development team for agencies",
+    "url": "https://incredibles.dev/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-12-06",
+    "image": {
+      "src": "img/creative-web-development-team-for-agenci.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/creative-web-development-team-for-agenci.webp"
+  },
+  {
+    "id": "keeper-the-ai-matchmaker-that-finds-the--5",
+    "name": "Keeper: The AI Matchmaker That Finds the One You’l",
+    "url": "https://poly.app/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-30",
+    "image": {
+      "src": "img/keeper-the-ai-matchmaker-that-finds-the--5.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/keeper-the-ai-matchmaker-that-finds-the--5.webp"
+  },
+  {
+    "id": "get-better-at-getting-better",
+    "name": "Get Better at Getting Better",
+    "url": "https://dora.dev/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-03-01",
+    "image": {
+      "src": "img/get-better-at-getting-better.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/get-better-at-getting-better.webp"
+  },
+  {
+    "id": "universidad-100-online",
+    "name": "Universidad 100% Online",
+    "url": "https://www.dromerouniversity.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-03-06"
+  },
+  {
+    "id": "domain-maps",
+    "name": "Domain Maps",
+    "url": "https://domainmaps.co/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-03-06"
+  },
+  {
+    "id": "self-hosted",
+    "name": "Self Hosted",
+    "url": "https://retool.com/self-hosted",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-02-19",
+    "image": {
+      "src": "img/self-hosted.webp",
+      "width": 640,
+      "height": 361
+    },
+    "icon": "icons/self-hosted.webp"
+  },
+  {
+    "id": "withrefresh-com",
+    "name": "withrefresh.com",
+    "url": "https://web.archive.org/web/20251204051811/https://www.withrefresh.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-30"
+  },
+  {
+    "id": "ghost-explore",
+    "name": "Ghost Explore",
+    "url": "https://explore.ghost.org/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-03-24"
+  },
+  {
+    "id": "get-better-at-getting-better-2",
+    "name": "Get Better at Getting Better",
+    "url": "https://www.thoughtworks.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-03-01",
+    "image": {
+      "src": "img/get-better-at-getting-better-2.webp",
+      "width": 640,
+      "height": 360
+    }
+  },
+  {
+    "id": "josh-farrant",
+    "name": "Josh Farrant",
+    "url": "https://farrant.me/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-04-05"
+  },
+  {
+    "id": "introducing-once",
+    "name": "Introducing ONCE",
+    "url": "https://once.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-03-18",
+    "image": {
+      "src": "img/introducing-once.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "dodo-payments",
+    "name": "Dodo Payments",
+    "url": "https://dodopayments.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-04-06",
+    "image": {
+      "src": "img/dodo-payments.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/dodo-payments.webp"
+  },
+  {
+    "id": "summer-program-2026",
+    "name": "Summer Program 2026",
+    "url": "https://www.thewiser.org/summer-program-2026",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-05-15",
+    "icon": "icons/summer-program-2026.webp"
+  },
+  {
+    "id": "vantor-forging-the-new-frontier-of-spati",
+    "name": "Vantor: Forging the new frontier of spatial intell",
+    "url": "https://vantor.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-04-16",
+    "image": {
+      "src": "img/vantor-forging-the-new-frontier-of-spati.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/vantor-forging-the-new-frontier-of-spati.webp"
+  },
+  {
+    "id": "zellify",
+    "name": "Zellify",
+    "url": "https://zellify.app/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-05-15",
+    "icon": "icons/zellify.webp"
+  },
+  {
+    "id": "ndstudio-gov",
+    "name": "ndstudio.gov",
+    "url": "https://ndstudio.gov/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-04-16",
+    "image": {
+      "src": "img/ndstudio-gov.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/ndstudio-gov.webp"
+  },
+  {
+    "id": "josh-farrant-2",
+    "name": "Josh Farrant",
+    "url": "https://matthiasott.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-04-05",
+    "image": {
+      "src": "img/josh-farrant-2.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/josh-farrant-2.webp"
+  },
+  {
+    "id": "flowith-3-0",
+    "name": "Flowith 3.0",
+    "url": "https://flowith.io/home/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-04-06",
+    "image": {
+      "src": "img/flowith-3-0.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/flowith-3-0.webp"
+  },
+  {
+    "id": "dedalus-labs-3",
+    "name": "Dedalus Labs",
+    "url": "https://web.archive.org/web/20251017095145/https://www.liberateinc.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-10-18",
+    "image": {
+      "src": "img/dedalus-labs-3.webp",
+      "width": 640,
+      "height": 337
+    }
+  },
+  {
+    "id": "sunnie-kapar",
+    "name": "Sunnie Kapar",
+    "url": "https://www.sunniekapar.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-05-19",
+    "image": {
+      "src": "img/sunnie-kapar.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/sunnie-kapar.webp"
+  },
+  {
+    "id": "your-own-cloud-coding-agent",
+    "name": "Your own cloud coding agent.",
+    "url": "https://roomote.dev/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-05-19",
+    "image": {
+      "src": "img/your-own-cloud-coding-agent.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/your-own-cloud-coding-agent.webp"
+  },
+  {
+    "id": "wellfound",
+    "name": "Wellfound",
+    "url": "https://wellfound.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-04-05",
+    "image": {
+      "src": "img/wellfound.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/wellfound.webp"
+  },
+  {
+    "id": "open-innovation-ai",
+    "name": "Open Innovation AI",
+    "url": "https://openinnovation.ai/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-05-23"
+  },
+  {
+    "id": "sunnie-kapar-2",
+    "name": "Sunnie Kapar",
+    "url": "https://www.ttiago.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-05-19",
+    "image": {
+      "src": "img/sunnie-kapar-2.webp",
+      "width": 512,
+      "height": 512
+    },
+    "icon": "icons/sunnie-kapar-2.webp"
+  },
+  {
+    "id": "pricing-3",
+    "name": "blacksmith.sh",
+    "url": "https://www.blacksmith.sh/pricing",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-05-24",
+    "image": {
+      "src": "img/pricing-3.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/pricing-3.webp"
+  },
+  {
+    "id": "driver",
+    "name": "Driver",
+    "url": "https://driver.dev/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-06-05",
+    "image": {
+      "src": "img/driver.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/driver.webp"
+  },
+  {
+    "id": "on-formtec-la-sujecion-que-te-libera",
+    "name": "On FormTec  La sujeción que te libera",
+    "url": "https://www.on.com/es-us/explore/technology/on-formtec",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-09-04",
+    "icon": "icons/on-formtec-la-sujecion-que-te-libera.webp"
+  },
+  {
+    "id": "creative-studio-shaping-brands-visuals-a",
+    "name": "Creative studio shaping brands, visuals, and exper",
+    "url": "https://www.moraleja.co/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-07-02",
+    "image": {
+      "src": "img/creative-studio-shaping-brands-visuals-a.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/creative-studio-shaping-brands-visuals-a.webp"
+  },
+  {
+    "id": "ai-events-and-hackathons",
+    "name": "AI Events and Hackathons",
+    "url": "https://cerebralvalley.ai/about",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-07-08",
+    "image": {
+      "src": "img/ai-events-and-hackathons.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/ai-events-and-hackathons.webp"
+  },
+  {
+    "id": "v7-go",
+    "name": "V7 Go",
+    "url": "https://www.v7labs.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-06-12",
+    "image": {
+      "src": "img/v7-go.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "runey",
+    "name": "Runey",
+    "url": "https://runey.app/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-09-04",
+    "image": {
+      "src": "img/runey.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/runey.webp"
+  },
+  {
+    "id": "design-inspiration",
+    "name": "Design Inspiration",
+    "url": "https://recent.design/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-07-16",
+    "image": {
+      "src": "img/design-inspiration.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "instinct-ai-personal-assistant-you-can-t",
+    "name": "Instinct: AI Personal Assistant You Can Text or Ca",
+    "url": "https://instinct.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-10-13",
+    "image": {
+      "src": "img/instinct-ai-personal-assistant-you-can-t.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/instinct-ai-personal-assistant-you-can-t.webp"
+  },
+  {
+    "id": "carter-ogunsola-creative-developer-brand",
+    "name": "Carter Ogunsola :: Creative Developer & Brand Engi",
+    "url": "https://carterogunsola.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-10-23",
+    "image": {
+      "src": "img/carter-ogunsola-creative-developer-brand.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/carter-ogunsola-creative-developer-brand.webp"
+  },
+  {
+    "id": "winter-26",
+    "name": "Winter '26",
+    "url": "https://www.shopify.com/editions/winter2026",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-10-20",
+    "image": {
+      "src": "img/winter-26.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/winter-26.webp"
+  },
+  {
+    "id": "openbase",
+    "name": "Openbase",
+    "url": "https://openbase.cloud/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-08-28",
+    "image": {
+      "src": "img/openbase.webp",
+      "width": 640,
+      "height": 640
+    }
+  },
+  {
+    "id": "carter-ogunsola-creative-developer-brand-4",
+    "name": "Carter Ogunsola :: Creative Developer & Brand Engi",
+    "url": "https://signal-a.studio/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-10-23",
+    "image": {
+      "src": "img/carter-ogunsola-creative-developer-brand-4.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "carter-ogunsola-creative-developer-brand-3",
+    "name": "Carter Ogunsola :: Creative Developer & Brand Engi",
+    "url": "https://ingrassiadaniel.it/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-10-23",
+    "image": {
+      "src": "img/carter-ogunsola-creative-developer-brand-3.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/carter-ogunsola-creative-developer-brand-3.webp"
+  },
+  {
+    "id": "carter-ogunsola-creative-developer-brand-2",
+    "name": "Carter Ogunsola :: Creative Developer & Brand Engi",
+    "url": "https://onlines.com.ar/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-10-23",
+    "image": {
+      "src": "img/carter-ogunsola-creative-developer-brand-2.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/carter-ogunsola-creative-developer-brand-2.webp"
+  },
+  {
+    "id": "access-for-the-agentic-era",
+    "name": "Access for the agentic era",
+    "url": "https://web.archive.org/web/20260402224224/https://www.conductorone.com/",
+    "category": "diseno",
+    "note": "",
+    "added": "2026-04-06",
+    "image": {
+      "src": "img/access-for-the-agentic-era.webp",
+      "width": 640,
+      "height": 356
+    }
+  },
+  {
+    "id": "momentic-6",
+    "name": "Momentic",
+    "url": "https://web.archive.org/web/20251201175048/https://ampcode.com/free",
+    "category": "diseno",
+    "note": "",
+    "added": "2025-11-30",
+    "image": {
+      "src": "img/momentic-6.webp",
+      "width": 640,
+      "height": 336
+    }
+  }
+]

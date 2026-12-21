@@ -1,4 +1,5 @@
 import type { Entry } from "../types.ts";
-import raw from "./entries.json";
+import curated from "./entries.json";
+import imported from "./entries-import.json";
 
-export const entries = raw as Entry[];
+export const entries = [...curated, ...imported] as Entry[];
