@@ -104,6 +104,12 @@
       "reason": "El dominio no responde"
     },
     {
+      "id": "downmagaz-668f",
+      "url": "https://downmagaz.com/",
+      "state": "doubtful",
+      "reason": "No respondió a tiempo"
+    },
+    {
       "id": "dynamic-drive-64da",
       "url": "https://tools.dynamicdrive.com",
       "state": "dead",
@@ -144,6 +150,12 @@
       "url": "https://filepursuit.com/",
       "state": "dead",
       "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "flag-cn-lemon-pic-4636",
+      "url": "https://www.lmmpic.com/%e6%9f%a0%e6%aa%ac%e5%9b%be%e5%ba%93.html",
+      "state": "doubtful",
+      "reason": "Lleva a otro sitio (www.emonl.com)"
     },
     {
       "id": "flag-cn-mm131-40eb",
@@ -206,6 +218,12 @@
       "reason": "Certificado no válido"
     },
     {
+      "id": "hosting24-e908",
+      "url": "https://www.hosting24.com/free_domain.php",
+      "state": "doubtful",
+      "reason": "Lleva a otro sitio (www.hostinger.com)"
+    },
+    {
       "id": "ikoula-40cb",
       "url": "https://order.ikoula.com/sign_in.php",
       "state": "doubtful",
@@ -246,6 +264,12 @@
       "url": "https://music-for-video.com/blog/free-sound-effects-for-videomakers",
       "state": "dead",
       "reason": "La página no existe (404)"
+    },
+    {
+      "id": "musicbrainz-3db7",
+      "url": "https://musicbrainz.org/",
+      "state": "doubtful",
+      "reason": "No respondió a tiempo"
     },
     {
       "id": "nmhdds-832f",
@@ -296,6 +320,12 @@
       "reason": "Error del servidor (520)"
     },
     {
+      "id": "picuki-7835",
+      "url": "https://www.picuki.com/",
+      "state": "doubtful",
+      "reason": "Lleva a otro sitio (www.tikvib.com)"
+    },
+    {
       "id": "potion-templates-ff5f",
       "url": "https://potion.so/templates",
       "state": "doubtful",
@@ -322,14 +352,20 @@
     {
       "id": "python-curriculum",
       "url": "https://app.learney.me/maps/PythonCurriculum",
-      "state": "dead",
-      "reason": "El dominio está en venta"
+      "state": "doubtful",
+      "reason": "No respondió a tiempo"
     },
     {
       "id": "retrowave-radio-d738",
       "url": "https://retrowave.ru/",
       "state": "doubtful",
       "reason": "No respondió a tiempo"
+    },
+    {
+      "id": "rss-como-un-peri-dico-del-siglo-xx-837a",
+      "url": "https://news.russellsaw.io/",
+      "state": "doubtful",
+      "reason": "Lleva a otro sitio (rs.engineering)"
     },
     {
       "id": "sci122-lab-kinematics-22b9",
@@ -354,6 +390,12 @@
       "url": "http://sandbox.shinobi.jp/manage/",
       "state": "dead",
       "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "slide-bfd0",
+      "url": "https://slider.kz/",
+      "state": "doubtful",
+      "reason": "Lleva a otro sitio (x.com)"
     },
     {
       "id": "slideshare-downloader-0afb",
@@ -437,13 +479,19 @@
       "id": "tumangaonline-dcdd",
       "url": "https://tmofans.com/",
       "state": "doubtful",
-      "reason": "El dominio ya no existe"
+      "reason": "El dominio no responde"
     },
     {
       "id": "uget-b12c",
       "url": "https://ugetdm.com/",
       "state": "doubtful",
       "reason": "El dominio no responde"
+    },
+    {
+      "id": "uphysicsc-0121",
+      "url": "http://www.uphysicsc.com/home.html",
+      "state": "doubtful",
+      "reason": "No respondió a tiempo"
     },
     {
       "id": "ust-digital-library-b8d7",
@@ -456,6 +504,12 @@
       "url": "http://www.uutu.me/",
       "state": "dead",
       "reason": "El dominio ya no existe"
+    },
+    {
+      "id": "videvo-22f1",
+      "url": "https://www.videvo.net/",
+      "state": "doubtful",
+      "reason": "Lleva a otro sitio (www.freepik.com)"
     },
     {
       "id": "watch-all-you-want-2c68",

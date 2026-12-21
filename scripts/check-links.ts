@@ -25,6 +25,18 @@ const links = entries.filter(({ url }) => {
 const forSale =
   /domain (?:name )?(?:is|may be) for sale|is parked free|buy this domain|location\.href="\/lander"/i;
 
+/** Compares the last two labels, so a move between subdomains is the same site. */
+const site = (url: string) =>
+  new URL(url).hostname.split(".").slice(-2).join(".");
+
+const signIn = /log-?in|sign-?in|oauth/i;
+
+/** A closed or taken-over domain often sends its visitors to another site. */
+function fromRedirect(from: string, to: string): Finding | null {
+  if (site(from) === site(to) || signIn.test(to)) return null;
+  return doubtful(`Lleva a otro sitio (${new URL(to).hostname})`);
+}
+
 /** A live site can offer its domain too; a parked page holds little else. */
 function isParked(html: string) {
   const text = html
@@ -76,7 +88,8 @@ async function probe(url: string): Promise<Finding | null> {
       headers,
       signal: AbortSignal.timeout(timeout),
     });
-    const finding = fromStatus(response.status);
+    const finding =
+      fromStatus(response.status) ?? fromRedirect(url, response.url);
     const isHtml = response.headers.get("content-type")?.includes("html");
     if (finding || !isHtml) {
       await response.body?.cancel();

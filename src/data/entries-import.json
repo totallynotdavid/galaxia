@@ -347,7 +347,7 @@
   {
     "id": "bitsearch",
     "name": "Bitsearch",
-    "url": "https://bitsearch.to/",
+    "url": "https://bitsearch.eu/",
     "category": "busqueda",
     "note": "",
     "added": "2022-06-13",
@@ -1055,7 +1055,7 @@
   {
     "id": "aprende-haciendo",
     "name": "Coderhouse",
-    "url": "https://www.coderhouse.com.pe/",
+    "url": "https://www.coderhouse.com/pe/",
     "category": "diseno",
     "note": "",
     "added": "2023-01-10",
@@ -1654,7 +1654,7 @@
   {
     "id": "ai-powered",
     "name": "Riverside",
-    "url": "https://riverside.fm/transcription",
+    "url": "https://riverside.com/transcription",
     "category": "herramientas",
     "note": "",
     "added": "2023-06-26",
@@ -1732,7 +1732,7 @@
   {
     "id": "vlt-volt",
     "name": "vlt /vōlt/",
-    "url": "https://blog.vlt.sh/blog",
+    "url": "https://www.vlt.io/blog",
     "category": "diseno",
     "note": "",
     "added": "2023-07-26",
@@ -1929,7 +1929,7 @@
   {
     "id": "build-backends-fast",
     "name": "Shuttle",
-    "url": "https://www.shuttle.rs/",
+    "url": "https://www.shuttle.dev/",
     "category": "diseno",
     "note": "",
     "added": "2023-10-06",
@@ -1970,7 +1970,7 @@
   {
     "id": "the-prompt-landscape",
     "name": "The Prompt Landscape",
-    "url": "https://blog.langchain.dev/the-prompt-landscape/",
+    "url": "https://www.langchain.com/blog/the-prompt-landscape",
     "category": "ia",
     "note": "",
     "added": "2023-10-26",
@@ -2042,7 +2042,7 @@
   {
     "id": "youtu-be",
     "name": "What We Watched: A Netflix Engagement Report",
-    "url": "https://youtu.be/2iu_I72HjeM?si=wHVXOpAw9eZVRFkE",
+    "url": "https://www.youtube.com/watch?v=2iu_I72HjeM",
     "category": "diseno",
     "note": "",
     "added": "2024-01-09",
@@ -2536,7 +2536,7 @@
   {
     "id": "notion",
     "name": "Notion",
-    "url": "https://www.notion.so/es-la/blog/topic/first-block",
+    "url": "https://www.notion.com/es/blog/topic/first-block",
     "category": "diseno",
     "note": "",
     "added": "2024-04-10",
@@ -2747,7 +2747,7 @@
   {
     "id": "world-leader-in-artificial-intelligence-",
     "name": "OctoAI",
-    "url": "https://octo.ai/",
+    "url": "https://web.archive.org/web/20240604032029/https://octo.ai/",
     "category": "diseno",
     "note": "",
     "added": "2024-05-30",
@@ -2803,7 +2803,7 @@
   {
     "id": "air-street-events-events-calendar",
     "name": "Air Street events · Events Calendar",
-    "url": "https://lu.ma/airstreet",
+    "url": "https://luma.com/airstreet",
     "category": "diseno",
     "note": "",
     "added": "2024-06-29",
@@ -3153,7 +3153,7 @@
   {
     "id": "spiral",
     "name": "Spiral",
-    "url": "https://spiral.computer/",
+    "url": "https://writewithspiral.com/",
     "category": "diseno",
     "note": "",
     "added": "2024-12-16",
@@ -3635,7 +3635,7 @@
   {
     "id": "the-agentic-cloud-for-healthcare",
     "name": "Innovaccer",
-    "url": "https://innovaccer.com/",
+    "url": "https://innovaccer.ai/",
     "category": "diseno",
     "note": "",
     "added": "2025-01-10",
@@ -4309,7 +4309,7 @@
   {
     "id": "interactive-presentations",
     "name": "Animant",
-    "url": "https://animant.co/",
+    "url": "https://animantlabs.com/animant",
     "category": "diseno",
     "note": "",
     "added": "2025-10-10",
@@ -4654,7 +4654,7 @@
   {
     "id": "details-so",
     "name": "Inspo",
-    "url": "https://www.inspo.page/",
+    "url": "https://www.details.so/inspo",
     "category": "diseno",
     "note": "",
     "added": "2025-10-18",
