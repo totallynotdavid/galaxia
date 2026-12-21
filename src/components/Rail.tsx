@@ -1,18 +1,26 @@
 import { useState } from "react";
-import { categories } from "../categories.ts";
+import { sections } from "../data/sections.ts";
+import { followLink } from "../location.ts";
 import "./Rail.css";
+
+const base = import.meta.env.BASE_URL;
 
 const groups = [
   { id: "explorar", label: "Explorar" },
   { id: "recursos", label: "Recursos" },
 ] as const;
 
-export function Rail({ current, base }: { current: string; base: string }) {
+export function Rail({ current }: { current: string }) {
   const [open, setOpen] = useState(false);
   return (
     <aside className="rail">
       <div className="rail-top">
-        <a className="rail-logo" href={base} aria-label="Galaxia">
+        <a
+          className="rail-logo"
+          href={base}
+          aria-label="Galaxia"
+          onClick={followLink}
+        >
           <svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true">
             <circle cx="14" cy="14" r="14" fill="currentColor" />
             <circle cx="14" cy="14" r="5" fill="#fff" />
@@ -41,7 +49,7 @@ export function Rail({ current, base }: { current: string; base: string }) {
         {groups.map((group) => (
           <section key={group.id} className="rail-group">
             <div className="rail-label">{group.label}</div>
-            {categories
+            {sections
               .filter((category) => category.group === group.id)
               .map((category) => (
                 <a
@@ -49,7 +57,11 @@ export function Rail({ current, base }: { current: string; base: string }) {
                   className={
                     category.slug === current ? "rail-link active" : "rail-link"
                   }
-                  href={`${base}${category.slug}`}
+                  href={`${base}${category.slug}/`}
+                  onClick={(event) => {
+                    setOpen(false);
+                    followLink(event);
+                  }}
                   aria-current={category.slug === current ? "page" : undefined}
                 >
                   {category.title}

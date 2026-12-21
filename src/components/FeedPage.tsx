@@ -1,64 +1,62 @@
-import { useMemo, useState } from "react";
-import { listed } from "../data/review.ts";
-import type { Category, Entry, Sort } from "../types.ts";
+import { useDeferredValue, useMemo, useRef } from "react";
+import { find } from "../data/search.ts";
+import type { Category } from "../types.ts";
 import "./FeedPage.css";
-import { Latest } from "./Latest.tsx";
-import { Masonry } from "./Masonry.tsx";
 import { Pills } from "./Pills.tsx";
 import { Rail } from "./Rail.tsx";
+import { Results } from "./Results.tsx";
 import { Search } from "./Search.tsx";
 import { SortMenu } from "./SortMenu.tsx";
-
-const base = import.meta.env.BASE_URL;
-
-const sorters: Record<Sort, (a: Entry, b: Entry) => number> = {
-  recent: (a, b) => b.added.localeCompare(a.added),
-  oldest: (a, b) => a.added.localeCompare(b.added),
-  name: (a, b) => a.name.localeCompare(b.name, "es"),
-};
-
-function normalize(text: string) {
-  return text
-    .normalize("NFD")
-    .replace(/\p{Diacritic}/gu, "")
-    .toLowerCase();
-}
-
-function haystack(entry: Entry) {
-  return normalize(`${entry.name} ${entry.note} ${entry.url}`);
-}
+import { useFilters } from "./useFilters.ts";
 
 export function FeedPage({ category }: { category: Category }) {
-  const [sub, setSub] = useState<string | null>(null);
-  const [sort, setSort] = useState<Sort>("recent");
-  const [query, setQuery] = useState("");
-  const items = useMemo(() => {
-    const needle = normalize(query.trim());
-    return listed
-      .filter((entry) => entry.category === category.slug)
-      .filter((entry) => !sub || entry.sub === sub)
-      .filter((entry) => !needle || haystack(entry).includes(needle))
-      .toSorted(sorters[sort]);
-  }, [category.slug, sub, sort, query]);
+  const { sub, sort, query, setSub, setSort, setQuery } = useFilters(category);
+  const settled = useDeferredValue(query.trim());
+  const { here, elsewhere } = useMemo(
+    () => find({ category: category.slug, sub, sort, query: settled }),
+    [category.slug, sub, sort, settled],
+  );
+  const header = useRef<HTMLElement>(null);
+
+  /** New results start at their top, under the sticky bar. */
+  function showFirst() {
+    const bottom = header.current?.getBoundingClientRect().bottom ?? 0;
+    if (bottom < 0) window.scrollBy(0, bottom);
+  }
 
   return (
     <div className="shell">
-      <Rail current={category.slug} base={base} />
+      <Rail current={category.slug} />
       <main className="main">
-        <header className="title-row">
+        <header className="title-row" ref={header}>
           <h1 className="title">{category.title}</h1>
           <p className="subtitle">{category.subtitle}</p>
           <Search value={query} onChange={setQuery} />
         </header>
         <div className="filter-bar">
-          <Pills subs={category.subs} active={sub} onSelect={setSub} />
-          <SortMenu value={sort} onChange={setSort} />
+          <Pills
+            subs={category.subs}
+            active={sub}
+            onSelect={(value) => {
+              setSub(value);
+              showFirst();
+            }}
+          />
+          <SortMenu
+            value={sort}
+            onChange={(value) => {
+              setSort(value);
+              showFirst();
+            }}
+          />
         </div>
-        {items.length === 0 ? (
-          <p className="empty">Sin resultados para «{query.trim()}».</p>
-        ) : (
-          <Masonry entries={items} lead={<Latest />} />
-        )}
+        <Results
+          query={settled}
+          place={sub ?? category.title}
+          here={here}
+          elsewhere={elsewhere}
+          onClear={() => setQuery("")}
+        />
       </main>
     </div>
   );
