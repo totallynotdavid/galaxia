@@ -6,6 +6,7 @@ import { Latest } from "./Latest.tsx";
 import { Masonry } from "./Masonry.tsx";
 import { Pills } from "./Pills.tsx";
 import { Rail } from "./Rail.tsx";
+import { Search } from "./Search.tsx";
 
 const base = import.meta.env.BASE_URL;
 
@@ -23,17 +24,29 @@ const sortLabels: Record<Sort, string> = {
 
 type Entry = (typeof entries)[number];
 
+function normalize(text: string) {
+  return text
+    .normalize("NFD")
+    .replace(/\p{Diacritic}/gu, "")
+    .toLowerCase();
+}
+
+function haystack(entry: Entry) {
+  return normalize(`${entry.name} ${entry.note} ${entry.url}`);
+}
+
 export function FeedPage({ category }: { category: Category }) {
   const [sub, setSub] = useState<string | null>(null);
   const [sort, setSort] = useState<Sort>("recent");
-  const items = useMemo(
-    () =>
-      entries
-        .filter((entry) => entry.category === category.slug)
-        .filter((entry) => !sub || entry.sub === sub)
-        .toSorted(sorters[sort]),
-    [category.slug, sub, sort],
-  );
+  const [query, setQuery] = useState("");
+  const items = useMemo(() => {
+    const needle = normalize(query.trim());
+    return entries
+      .filter((entry) => entry.category === category.slug)
+      .filter((entry) => !sub || entry.sub === sub)
+      .filter((entry) => !needle || haystack(entry).includes(needle))
+      .toSorted(sorters[sort]);
+  }, [category.slug, sub, sort, query]);
 
   return (
     <div className="shell">
@@ -42,6 +55,7 @@ export function FeedPage({ category }: { category: Category }) {
         <header className="title-row">
           <h1 className="title">{category.title}</h1>
           <p className="subtitle">{category.subtitle}</p>
+          <Search value={query} onChange={setQuery} />
         </header>
         <div className="filter-bar">
           <Pills subs={category.subs} active={sub} onSelect={setSub} />
@@ -59,7 +73,11 @@ export function FeedPage({ category }: { category: Category }) {
             </select>
           </label>
         </div>
-        <Masonry entries={items} lead={<Latest />} />
+        {items.length === 0 ? (
+          <p className="empty">Sin resultados para «{query.trim()}».</p>
+        ) : (
+          <Masonry entries={items} lead={<Latest />} />
+        )}
       </main>
     </div>
   );
