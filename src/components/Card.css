@@ -1,6 +1,5 @@
 @layer components {
   .card {
-    position: relative;
     margin-bottom: 12px;
     animation: fade-in 0.5s var(--ease) backwards;
   }
@@ -16,49 +15,46 @@
     border-radius: 8px;
     background: var(--surface);
     overflow: clip;
+    transition: transform 0.15s var(--ease);
   }
-  .media img {
+  .media-image {
     width: 100%;
-    height: auto;
-    outline: 1px solid oklch(0 0 0 / 0.1);
-    outline-offset: -1px;
+    height: 100%;
+    object-fit: cover;
   }
-  .media-link {
+  /* Above the image, so the edge shows on white screenshots. */
+  .media::after {
+    content: "";
     position: absolute;
     inset: 0;
-    z-index: 1;
+    border-radius: inherit;
+    box-shadow: inset 0 0 0 1px oklch(0 0 0 / 0.1);
+    pointer-events: none;
   }
   .media-label {
     position: absolute;
-    left: 12px;
-    right: 52px;
+    inset-inline-start: 12px;
     bottom: 12px;
     display: flex;
     align-items: center;
     gap: 8px;
     height: 28px;
-    padding-right: 12px;
-    width: fit-content;
     max-width: calc(100% - 64px);
-    border-radius: 9999px;
+    padding-inline-end: 12px;
+    border-radius: 14px;
     color: oklch(1 0 0);
-    background: oklch(0 0 0 / 0.447);
-    backdrop-filter: saturate(1.5);
+    background: oklch(0.2 0 0 / 0.72);
+    transition: clip-path 0.25s var(--ease);
   }
   .media-icon {
     flex: none;
-    width: 28px;
-    height: 28px;
-    border-radius: 9999px;
-    overflow: clip;
     display: grid;
     place-items: center;
-  }
-  .media-icon .icon,
-  .media-icon .icon-letter {
     width: 28px;
     height: 28px;
-    border-radius: 9999px;
+    border-radius: 14px;
+    background: var(--paper);
+    box-shadow: inset 0 0 0 1px oklch(0 0 0 / 0.1);
   }
   .media-name {
     min-width: 0;
@@ -66,49 +62,50 @@
     text-overflow: ellipsis;
     white-space: nowrap;
   }
-  .media-overlay {
+  .media-mark {
     position: absolute;
-    inset: 0;
-    opacity: 0;
-    pointer-events: none;
-    transition-property: opacity;
-    transition-duration: 0.18s;
-    transition-timing-function: var(--ease);
-  }
-  .media-arrow {
-    position: absolute;
-    right: 12px;
+    inset-inline-end: 12px;
     bottom: 12px;
     display: grid;
     place-items: center;
     width: 28px;
     height: 28px;
-    border-radius: 9999px;
+    border-radius: 14px;
     color: oklch(1 0 0);
-    background: oklch(0 0 0 / 0.447);
-    box-shadow: inset 0 0 0 1px oklch(1 0 0 / 0.16);
-    backdrop-filter: saturate(1.5);
+    background: oklch(0.2 0 0 / 0.72);
+    transition: background-color 0.15s ease;
   }
-  .media:focus-within .media-overlay {
-    opacity: 1;
-  }
+
+  /* A pointer or the keyboard opens the label from its icon. Touch has no
+     hover, so there the name stays open. */
   @media (hover: hover) and (pointer: fine) {
-    .media:hover .media-overlay {
-      opacity: 1;
+    .media-label {
+      clip-path: inset(0 calc(100% - 28px) 0 0 round 14px);
+    }
+    .media:hover .media-label,
+    .media:focus-visible .media-label {
+      clip-path: inset(0 round 14px);
+    }
+    .media:hover .media-mark {
+      background: oklch(0.2 0 0);
+    }
+    .text-card:hover {
+      background: var(--surface-hover);
+    }
+    .text-card:hover .text-card-mark {
+      color: var(--ink);
     }
   }
 
   .text-card {
-    position: relative;
     display: flex;
     flex-direction: column;
     gap: 6px;
     padding: 12px;
     border-radius: 8px;
     background: var(--surface);
-    transition-property: transform;
-    transition-duration: 0.12s;
-    transition-timing-function: var(--ease);
+    transition: 0.15s ease;
+    transition-property: transform, background-color;
   }
   .text-card-head {
     display: flex;
@@ -121,34 +118,37 @@
     min-width: 0;
     overflow-wrap: anywhere;
   }
-  .text-card-arrow {
-    margin-left: auto;
+  .text-card-mark {
+    flex: none;
+    margin-inline-start: auto;
     color: var(--ink-faint);
+    transition: color 0.15s ease;
   }
   .text-card-note {
     color: var(--ink-muted);
     text-wrap: pretty;
+    overflow-wrap: anywhere;
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
     line-clamp: 2;
     overflow: clip;
   }
-  @media (hover: hover) and (pointer: fine) {
-    .text-card:hover {
-      transform: scale(1.01);
-    }
+
+  .media:active,
+  .text-card:active {
+    transform: scale(0.98);
   }
 
   @media (prefers-reduced-motion: reduce) {
     .card {
       animation: none;
     }
-    .media,
-    .text-card {
-      transition-property: opacity, color, background-color;
+    .media-label {
+      transition: none;
     }
-    .text-card:hover {
+    .media:active,
+    .text-card:active {
       transform: none;
     }
   }

@@ -28,7 +28,7 @@
     margin-top: 20px;
   }
   .rail-label {
-    color: var(--ink-faint);
+    color: var(--ink-muted);
   }
   .rail-link {
     position: relative;
@@ -42,10 +42,6 @@
     transition-property: color;
     transition-duration: 0.12s;
     transition-timing-function: var(--ease);
-  }
-  .rail-link .count {
-    color: var(--ink-faint);
-    font-variant-numeric: tabular-nums;
   }
   .rail-link.active {
     color: var(--ink);
@@ -78,7 +74,7 @@
     text-wrap: balance;
   }
   .rail-footer {
-    color: var(--ink-faint);
+    color: var(--ink-muted);
   }
   .rail-footer a:hover {
     color: var(--ink);

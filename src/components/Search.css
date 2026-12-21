@@ -17,7 +17,7 @@
     transition: background-color 0.12s var(--ease);
   }
   .search input::placeholder {
-    color: var(--ink-faint);
+    color: var(--ink-muted);
   }
   .search input::-webkit-search-cancel-button {
     appearance: none;
