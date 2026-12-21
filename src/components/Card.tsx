@@ -1,3 +1,4 @@
+import { describe } from "../describe.ts";
 import type { Entry } from "../types.ts";
 import "./Card.css";
 
@@ -85,7 +86,7 @@ export function Card({ entry }: { entry: Entry }) {
             <Arrow />
           </span>
         </span>
-        <span className="text-card-note">{entry.note}</span>
+        <span className="text-card-note">{describe(entry)}</span>
       </a>
     </article>
   );
