@@ -1050,7 +1050,12 @@
     "url": "https://web.archive.org/web/20221021212854/https://www.polywork.com/kingabzpro",
     "category": "diseno",
     "note": "",
-    "added": "2022-10-28"
+    "added": "2022-10-28",
+    "image": {
+      "src": "img/data-science-copywriter.avif",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "aprende-haciendo",
@@ -2238,7 +2243,12 @@
     "url": "https://web.archive.org/web/20230226160559/https://www.philodigest.com/",
     "category": "diseno",
     "note": "",
-    "added": "2023-02-26"
+    "added": "2023-02-26",
+    "image": {
+      "src": "img/philos-digest.avif",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "archive-org",
@@ -2531,7 +2541,12 @@
     "url": "https://web.archive.org/web/20240412181409/https://fonsmans.com/resources",
     "category": "diseno",
     "note": "",
-    "added": "2024-04-07"
+    "added": "2024-04-07",
+    "image": {
+      "src": "img/fons-mans.avif",
+      "width": 640,
+      "height": 400
+    }
   },
   {
     "id": "notion",
