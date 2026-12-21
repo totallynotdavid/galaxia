@@ -1,0 +1,177 @@
+@layer components {
+  .card {
+    position: relative;
+    margin-bottom: 12px;
+    animation: fade-in 0.5s var(--ease) backwards;
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+  }
+
+  .media {
+    position: relative;
+    display: block;
+    border-radius: 8px;
+    background: var(--surface);
+    overflow: clip;
+  }
+  .media img {
+    width: 100%;
+    height: auto;
+    outline: 1px solid oklch(0 0 0 / 0.1);
+    outline-offset: -1px;
+  }
+  .media-link {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+  .media-label {
+    position: absolute;
+    left: 12px;
+    right: 52px;
+    bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 28px;
+    padding-right: 12px;
+    width: fit-content;
+    max-width: calc(100% - 64px);
+    border-radius: 9999px;
+    color: oklch(1 0 0);
+    background: oklch(0 0 0 / 0.447);
+    backdrop-filter: saturate(1.5);
+  }
+  .media-icon {
+    flex: none;
+    width: 28px;
+    height: 28px;
+    border-radius: 9999px;
+    overflow: clip;
+    display: grid;
+    place-items: center;
+  }
+  .media-icon .icon,
+  .media-icon .icon-letter {
+    width: 28px;
+    height: 28px;
+    border-radius: 9999px;
+  }
+  .media-name {
+    min-width: 0;
+    overflow: clip;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .media-overlay {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+    transition-property: opacity;
+    transition-duration: 0.18s;
+    transition-timing-function: var(--ease);
+  }
+  .media-arrow {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 9999px;
+    color: oklch(1 0 0);
+    background: oklch(0 0 0 / 0.447);
+    box-shadow: inset 0 0 0 1px oklch(1 0 0 / 0.16);
+    backdrop-filter: saturate(1.5);
+  }
+  .media:focus-within .media-overlay {
+    opacity: 1;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .media:hover .media-overlay {
+      opacity: 1;
+    }
+  }
+
+  .caption {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 8px;
+    min-width: 0;
+  }
+  .icon,
+  .icon-letter {
+    flex: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+  }
+  .icon-letter {
+    display: grid;
+    place-items: center;
+    background: var(--pill);
+    color: var(--ink-muted);
+    font-size: 10px;
+  }
+
+  .text-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px;
+    border-radius: 8px;
+    background: var(--surface);
+    transition-property: transform;
+    transition-duration: 0.12s;
+    transition-timing-function: var(--ease);
+  }
+  .text-card-head {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    min-width: 0;
+  }
+  .text-card-name {
+    font-weight: 500;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .text-card-arrow {
+    margin-left: auto;
+    color: var(--ink-faint);
+  }
+  .text-card-note {
+    color: var(--ink-muted);
+    text-wrap: pretty;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: clip;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .text-card:hover {
+      transform: scale(1.01);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card {
+      animation: none;
+    }
+    .media,
+    .text-card {
+      transition-property: opacity, color, background-color;
+    }
+    .text-card:hover {
+      transform: none;
+    }
+  }
+}

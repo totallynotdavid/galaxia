@@ -1,0 +1,44 @@
+@layer components {
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    min-width: 0;
+  }
+  .pill {
+    height: 28px;
+    padding: 0 12px;
+    border-radius: 9999px;
+    background: var(--pill);
+    color: var(--ink-muted);
+    transition-property: color, background-color, transform;
+    transition-duration: 0.12s;
+    transition-timing-function: var(--ease);
+  }
+  .pill[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .pill:active {
+    transform: scale(0.97);
+  }
+
+  @media (max-width: 759px) {
+    .pills {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .pill {
+      flex: none;
+      min-height: 36px;
+      white-space: nowrap;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .pill {
+      transition-property: opacity, color, background-color;
+    }
+  }
+}

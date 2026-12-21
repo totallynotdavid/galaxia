@@ -1,0 +1,24 @@
+export type Entry = {
+  id: string;
+  name: string;
+  url: string;
+  category: string;
+  sub?: string;
+  note: string;
+  /** ISO date the link was added. */
+  added: string;
+  /** Thumbnail under public/, 640px wide webp. Its absence makes a text card. */
+  image?: { src: string; width: number; height: number };
+  /** Favicon under public/, 64px webp. */
+  icon?: string;
+};
+
+export type Category = {
+  slug: string;
+  title: string;
+  group: "explorar" | "recursos";
+  subtitle: string;
+  subs: string[];
+};
+
+export type Sort = "recent" | "oldest" | "name";

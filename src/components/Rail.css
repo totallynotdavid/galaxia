@@ -1,0 +1,121 @@
+@layer components {
+  .rail {
+    position: fixed;
+    inset: 0 auto 0 16px;
+    width: 220px;
+    padding: 16px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    z-index: var(--z-rail);
+  }
+  .rail-logo {
+    display: block;
+    width: 28px;
+    height: 28px;
+  }
+  .rail-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .rail-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .rail-group + .rail-group {
+    margin-top: 20px;
+  }
+  .rail-label {
+    color: var(--ink-faint);
+  }
+  .rail-link {
+    position: relative;
+    display: flex;
+    gap: 8px;
+    min-height: 24px;
+    padding: 2px 14px 2px 0;
+    margin: -2px 0;
+    align-items: center;
+    color: var(--ink-muted);
+    transition-property: color;
+    transition-duration: 0.12s;
+    transition-timing-function: var(--ease);
+  }
+  .rail-link .count {
+    color: var(--ink-faint);
+    font-variant-numeric: tabular-nums;
+  }
+  .rail-link.active {
+    color: var(--ink);
+  }
+  .rail-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .rail-menu {
+    display: none;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-right: -10px;
+  }
+  .rail-link.active::before {
+    content: "";
+    position: absolute;
+    left: -10px;
+    width: 4px;
+    height: 4px;
+    border-radius: 9999px;
+    background: var(--ink);
+  }
+  .rail-blurb {
+    margin-top: auto;
+    color: var(--ink);
+    font-weight: 500;
+    text-wrap: balance;
+  }
+  .rail-footer {
+    color: var(--ink-faint);
+  }
+  .rail-footer a:hover {
+    color: var(--ink);
+  }
+
+  @media (max-width: 759px) {
+    .rail {
+      position: static;
+      width: auto;
+      padding: 8px 16px 0;
+      gap: 12px;
+    }
+    .rail-menu {
+      display: grid;
+    }
+    .rail-nav {
+      display: none;
+      flex-direction: row;
+      gap: 32px;
+      padding-bottom: 8px;
+    }
+    .rail-nav[data-open="true"] {
+      display: flex;
+    }
+    .rail-link {
+      min-height: 44px;
+      margin: 0;
+    }
+    .rail-link.active::before {
+      left: -12px;
+    }
+    .rail-blurb {
+      margin-top: 0;
+      max-width: 22ch;
+    }
+    .rail-footer {
+      display: none;
+    }
+  }
+}

@@ -1,0 +1,118 @@
+import type { Category } from "./types.ts";
+
+export const categories: Category[] = [
+  {
+    slug: "diseno",
+    title: "Diseño",
+    group: "explorar",
+    subtitle: "Sitios, interfaces y recursos de diseño",
+    subs: ["Animaciones", "Ilustraciones", "Tipografías"],
+  },
+  {
+    slug: "herramientas",
+    title: "Herramientas",
+    group: "explorar",
+    subtitle: "Utilidades para trabajar mejor",
+    subs: [
+      "Herramientas de Imagen",
+      "Hosting web",
+      "Mejora personal",
+      "Organización del tiempo",
+    ],
+  },
+  {
+    slug: "ia",
+    title: "IA",
+    group: "explorar",
+    subtitle: "Modelos, asistentes y herramientas de IA",
+    subs: [],
+  },
+  {
+    slug: "aprender",
+    title: "Aprender",
+    group: "explorar",
+    subtitle: "Cursos, guías y lectura",
+    subs: [],
+  },
+  {
+    slug: "busqueda",
+    title: "Búsqueda",
+    group: "explorar",
+    subtitle: "Buscadores e indexadores",
+    subs: [],
+  },
+  {
+    slug: "desarrollo",
+    title: "Desarrollo",
+    group: "explorar",
+    subtitle: "Programación y herramientas para desarrollar",
+    subs: [],
+  },
+  {
+    slug: "biblioteca",
+    title: "Biblioteca",
+    group: "recursos",
+    subtitle: "Libros, cómics y revistas",
+    subs: [
+      "Academia",
+      "Ciencia",
+      "Cinemática",
+      "Ecuaciones diferenciales y Series de Fourier",
+      "Estándar",
+      "Informática",
+      "Manga",
+      "Producción china",
+      "Programación",
+      "Religión y Esoterismo",
+    ],
+  },
+  {
+    slug: "mediateca",
+    title: "Mediateca",
+    group: "recursos",
+    subtitle: "Imágenes, video y cine",
+    subs: [],
+  },
+  {
+    slug: "canales",
+    title: "Canales",
+    group: "recursos",
+    subtitle: "Canales de YouTube por disciplina",
+    subs: ["Español", "Inglés"],
+  },
+  {
+    slug: "discoteca",
+    title: "Discoteca",
+    group: "recursos",
+    subtitle: "Música y audiolibros",
+    subs: [],
+  },
+  {
+    slug: "basededatos",
+    title: "Base de datos",
+    group: "recursos",
+    subtitle: "Catálogos de cine, libros y más",
+    subs: [],
+  },
+  {
+    slug: "software",
+    title: "Software",
+    group: "recursos",
+    subtitle: "Programas y aplicaciones",
+    subs: [],
+  },
+  {
+    slug: "utilidades",
+    title: "Utilidades",
+    group: "recursos",
+    subtitle: "Utilidades sueltas",
+    subs: [
+      "Camisetas y Merchandising",
+      "Mensajes de Texto",
+      "Multimedia",
+      "Noticias",
+    ],
+  },
+];
+
+export const home = categories[0];

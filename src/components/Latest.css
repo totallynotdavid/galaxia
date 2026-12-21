@@ -1,0 +1,36 @@
+@layer components {
+  .latest {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    margin-bottom: 12px;
+    border: 1px solid var(--pill);
+    border-radius: 8px;
+  }
+  .latest-title {
+    font-size: inherit;
+    font-weight: 500;
+    margin-bottom: 8px;
+  }
+  .latest-item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+    padding: 10px 0;
+    border-top: 1px solid var(--pill);
+    transition: opacity 0.12s var(--ease);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .latest:has(.latest-item:hover) .latest-item:not(:hover) {
+      opacity: 0.6;
+    }
+  }
+  .latest-name {
+    font-weight: 500;
+  }
+  .latest-note {
+    color: var(--ink-muted);
+    text-wrap: pretty;
+  }
+}

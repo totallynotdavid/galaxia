@@ -8,7 +8,7 @@ on:
       - ".github/budget.json"
       - ".github/workflows/audit-lighthouse.yml"
   workflow_run:
-    workflows: ["Deploy VitePress site to Pages"]
+    workflows: ["Deploy site to Pages"]
     types: [completed]
     branches: [master]
 

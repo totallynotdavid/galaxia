@@ -1,9 +1,9 @@
 # Galaxia
 
-Galaxia es una colección de enlaces de Internet organizados por categoría, con
-anotaciones sobre su uso práctico. Es para quien busca una herramienta, una
-biblioteca digital o un recurso concreto y prefiere una lista curada a un
-buscador.
+Galaxia es un feed de enlaces de Internet: diseño, herramientas, IA, bibliotecas
+y recursos. Cada entrada es una tarjeta con una nota breve sobre su uso
+práctico. Es para quien busca una herramienta o un recurso concreto y prefiere
+una lista curada a un buscador.
 
 El sitio solo enlaza: no aloja archivos. Se publica en
 <https://totallynotdavid.github.io/urls/>.
@@ -23,23 +23,19 @@ El sitio queda en <http://localhost:5173/urls/>.
 
 ## Una entrada
 
-Cada categoría es una página Markdown de [`docs/`](docs/). Una entrada típica es
-una fila de tabla (de [`docs/diseno.md`](docs/diseno.md)):
+Las entradas viven en [`src/data/entries.json`](src/data/entries.json). Las
+categorías y sus filtros viven en [`src/categories.ts`](src/categories.ts).
 
-```md
-| Nombre              | Características                  | Enlace                                          |
-| ------------------- | -------------------------------- | ----------------------------------------------- |
-| Finsweet LottieFlow | Animaciones gratuitas y simples. | [Visitar](https://www.finsweet.com/lottieflow/) |
+```json
+{
+  "id": "the-movie-database-tmdb-a44f",
+  "name": "The Movie Database (TMDb)",
+  "url": "https://www.themoviedb.org/",
+  "category": "basededatos",
+  "note": "Información general sobre películas y series.",
+  "added": "2026-10-17"
+}
 ```
-
-## Qué incluye
-
-- Una página por categoría. El
-  [índice del sitio](https://totallynotdavid.github.io/urls/) las lista y define
-  los términos que usan las notas.
-- Búsqueda local en todas las páginas.
-- Banderas de país con el atajo `:flag-xx:`, descrito en
-  [CONTRIBUTING.md](.github/CONTRIBUTING.md#idioma-y-etiquetas).
 
 ## Más información
 
