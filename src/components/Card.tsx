@@ -4,7 +4,8 @@ import { Icon } from "./Icon.tsx";
 import { LinkMark } from "./LinkMark.tsx";
 import "./Card.css";
 
-export function Card({ entry }: { entry: Entry }) {
+/** `order` is the position in the feed, which lanes alone do not show. */
+export function Card({ entry, order }: { entry: Entry; order: number }) {
   const archived = isArchived(entry);
   const link = {
     href: entry.url,
@@ -14,7 +15,7 @@ export function Card({ entry }: { entry: Entry }) {
 
   if (entry.image) {
     return (
-      <article className="card">
+      <article className="card" style={{ order }}>
         <a
           className="media"
           {...link}
@@ -29,7 +30,8 @@ export function Card({ entry }: { entry: Entry }) {
             width={entry.image.width}
             height={entry.image.height}
             alt=""
-            loading="lazy"
+            loading={order === 0 ? "eager" : "lazy"}
+            fetchPriority={order === 0 ? "high" : undefined}
           />
           <span className="media-label">
             <span className="media-icon">
@@ -46,7 +48,7 @@ export function Card({ entry }: { entry: Entry }) {
   }
 
   return (
-    <article className="card">
+    <article className="card" style={{ order }}>
       <a className="text-card" {...link}>
         <span className="text-card-head">
           <Icon entry={entry} />

@@ -8,6 +8,38 @@
     flex: 1 1 0;
     min-width: 0;
   }
+
+  /* The prerendered page always has four lanes. Until the script regroups
+     them, narrower screens lay the cards out in feed order. Otherwise every
+     card is a sliver near the top and all the images load at once. */
+  @media (max-width: 1099px) {
+    .masonry:has(> .lane:nth-child(4)) {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0 12px;
+
+      > .lane {
+        display: contents;
+      }
+      > .lane > :not(.card) {
+        grid-area: 1 / -2;
+      }
+    }
+  }
+  @media (max-width: 759px) {
+    .masonry:has(> .lane:nth-child(4)) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 479px) {
+    .masonry:has(> .lane:nth-child(4)) {
+      grid-template-columns: minmax(0, 1fr);
+
+      > .lane > :not(.card) {
+        display: none;
+      }
+    }
+  }
   .sentinel {
     height: 1px;
   }
