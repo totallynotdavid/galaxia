@@ -95,6 +95,7 @@
     color: var(--ink-faint);
   }
   .rail-link {
+    position: relative;
     display: flex;
     gap: 8px;
     min-height: 24px;
@@ -113,9 +114,38 @@
   .rail-link.active {
     color: var(--ink);
   }
-  .rail-footer {
+  .rail-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .rail-menu {
+    display: none;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-right: -10px;
+  }
+  .rail-link.active::before {
+    content: "";
+    position: absolute;
+    left: -10px;
+    width: 4px;
+    height: 4px;
+    border-radius: 9999px;
+    background: var(--ink);
+  }
+  .rail-blurb {
     margin-top: auto;
+    color: var(--ink);
+    font-weight: 500;
+    text-wrap: balance;
+  }
+  .rail-footer {
     color: var(--ink-faint);
+  }
+  .rail-footer a:hover {
+    color: var(--ink);
   }
 
   .main {
@@ -197,6 +227,17 @@
   .card {
     position: relative;
     margin-bottom: 12px;
+    animation: fade-in 0.5s var(--ease) backwards;
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .card {
+      animation: none;
+    }
   }
   .media {
     position: relative;
@@ -216,14 +257,43 @@
     inset: 0;
     z-index: 1;
   }
-  .media-icon {
+  .media-label {
     position: absolute;
     left: 12px;
+    right: 52px;
     bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 28px;
+    padding-right: 12px;
+    width: fit-content;
+    max-width: calc(100% - 64px);
+    border-radius: 9999px;
+    color: oklch(1 0 0);
+    background: oklch(0 0 0 / 0.447);
+    backdrop-filter: saturate(1.5);
+  }
+  .media-icon {
+    flex: none;
     width: 28px;
     height: 28px;
     border-radius: 9999px;
     overflow: clip;
+    display: grid;
+    place-items: center;
+  }
+  .media-icon .icon,
+  .media-icon .icon-letter {
+    width: 28px;
+    height: 28px;
+    border-radius: 9999px;
+  }
+  .media-name {
+    min-width: 0;
+    overflow: clip;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
   .media-overlay {
     position: absolute;
@@ -324,17 +394,29 @@
   .latest {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    padding: 16px;
     margin-bottom: 12px;
+    border: 1px solid var(--pill);
+    border-radius: 8px;
   }
   .latest-title {
-    color: var(--ink-muted);
+    font-size: inherit;
+    font-weight: 500;
+    margin-bottom: 8px;
   }
   .latest-item {
     display: flex;
     flex-direction: column;
     gap: 2px;
     min-width: 0;
+    padding: 10px 0;
+    border-top: 1px solid var(--pill);
+    transition: opacity 0.12s var(--ease);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .latest:has(.latest-item:hover) .latest-item:not(:hover) {
+      opacity: 0.6;
+    }
   }
   .latest-name {
     font-weight: 500;
@@ -348,48 +430,67 @@
     .rail {
       position: static;
       width: auto;
-      padding: 16px;
-      flex-direction: row;
-      align-items: center;
-      gap: 16px;
+      padding: 8px 16px 0;
+      gap: 12px;
+    }
+    .rail-menu {
+      display: grid;
     }
     .rail-nav {
-      flex-direction: row;
-      overflow-x: auto;
-      gap: 16px;
-    }
-    .rail-group + .rail-group {
-      margin-top: 0;
-    }
-    .rail-footer {
       display: none;
+      flex-direction: row;
+      gap: 32px;
+      padding-bottom: 8px;
+    }
+    .rail-nav[data-open="true"] {
+      display: flex;
     }
     .rail-link {
       min-height: 44px;
       margin: 0;
-      white-space: nowrap;
+    }
+    .rail-link.active::before {
+      left: -12px;
+    }
+    .rail-blurb {
+      margin-top: 0;
+      max-width: 22ch;
+    }
+    .rail-footer {
+      display: none;
     }
     .main {
       margin-left: 0;
-      padding: 0 16px 96px;
+      padding: 8px 16px 64px;
+    }
+    .title-row {
+      padding-top: 32px;
+      flex-direction: column;
     }
     .filter-bar {
-      position: fixed;
-      inset: auto 0 0 0;
-      z-index: var(--z-bar);
-      padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
-      border-top: 1px solid var(--pill);
+      margin-inline: -16px;
+      padding: 12px 16px;
     }
     .pills {
       flex-wrap: nowrap;
       overflow-x: auto;
+      scrollbar-width: none;
     }
     .pill,
     .sort {
-      min-height: 44px;
+      min-height: 36px;
       white-space: nowrap;
     }
+    .pill {
+      flex: none;
+    }
     .sort {
+      flex: none;
+      padding: 0 12px;
+      background: var(--paper);
+      box-shadow: 0 0 0 1px var(--pill);
+    }
+    .sort select {
       font-size: 16px;
     }
   }

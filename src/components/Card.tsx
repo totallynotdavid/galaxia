@@ -59,15 +59,17 @@ export function Card({ entry }: { entry: Entry }) {
           />
           <a className="media-link" {...link} aria-label={entry.name} />
           <div className="media-overlay">
-            <span className="media-icon">
-              <Icon entry={entry} />
+            <span className="media-label">
+              <span className="media-icon">
+                <Icon entry={entry} />
+              </span>
+              <span className="media-name">{entry.name}</span>
             </span>
             <span className="media-arrow">
               <Arrow />
             </span>
           </div>
         </div>
-        <p className="caption">{entry.name}</p>
       </article>
     );
   }
