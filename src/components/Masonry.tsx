@@ -16,12 +16,15 @@ function distribute(
   columns: number,
   lead: React.ReactNode | null,
 ) {
-  const lanes: Entry[][] = Array.from({ length: columns }, () => []);
+  const lanes: { entry: Entry; order: number }[][] = Array.from(
+    { length: columns },
+    () => [],
+  );
   const heights = Array.from({ length: columns }, () => 0);
   if (lead) heights[columns - 1] += 1.2;
-  for (const entry of entries) {
+  for (const [order, entry] of entries.entries()) {
     const lane = heights.indexOf(Math.min(...heights));
-    lanes[lane].push(entry);
+    lanes[lane].push({ entry, order });
     heights[lane] += weight(entry) + 0.12;
   }
   return lanes;
@@ -65,8 +68,8 @@ export function Masonry({
         {lanes.map((lane, index) => (
           <div className="lane" key={index}>
             {index === columns - 1 && columns > 1 ? lead : null}
-            {lane.map((entry) => (
-              <Card key={entry.id} entry={entry} />
+            {lane.map(({ entry, order }) => (
+              <Card key={entry.id} entry={entry} order={order} />
             ))}
           </div>
         ))}
