@@ -5055,5 +5055,93 @@
     "category": "utilidades",
     "note": "Consulta de códigos bancarios y CCI",
     "added": "2026-10-17"
+  },
+  {
+    "id": "vimified",
+    "name": "Vimified",
+    "url": "https://www.vimified.com/",
+    "category": "aprender",
+    "note": "Curso corto para aprender Vim paso a paso, con ejercicios.",
+    "added": "2022-07-04"
+  },
+  {
+    "id": "css-diner",
+    "name": "CSS Diner",
+    "url": "https://github.com/flukeout/css-diner",
+    "category": "aprender",
+    "note": "Juego para aprender selectores CSS señalando platos en una mesa.",
+    "added": "2022-07-04"
+  },
+  {
+    "id": "web-dev-for-beginners",
+    "name": "Web Dev for Beginners",
+    "url": "https://microsoft.github.io/Web-Dev-For-Beginners/#/",
+    "category": "aprender",
+    "note": "Currículo de Microsoft de 12 semanas: HTML, CSS y JavaScript con proyectos.",
+    "added": "2022-12-22"
+  },
+  {
+    "id": "practice-linux",
+    "name": "Practice Linux Commands",
+    "url": "https://www.practicelinux.com/",
+    "category": "aprender",
+    "note": "Terminal en el navegador para practicar comandos de Linux con retos.",
+    "added": "2023-10-28"
+  },
+  {
+    "id": "learn-morse",
+    "name": "Learn Morse Code",
+    "url": "https://morse-learn.acecentre.net/",
+    "category": "aprender",
+    "note": "Aprende código morse con práctica guiada, del Ace Centre.",
+    "added": "2023-10-28"
+  },
+  {
+    "id": "cornell-compilers",
+    "name": "Advanced Compilers",
+    "url": "https://www.cs.cornell.edu/courses/cs6120/2020fa/self-guided/",
+    "category": "aprender",
+    "note": "Curso de compiladores de Cornell con versión de estudio autoguiado.",
+    "added": "2023-03-14"
+  },
+  {
+    "id": "python-curriculum",
+    "name": "Python Curriculum Map",
+    "url": "https://app.learney.me/maps/PythonCurriculum",
+    "category": "aprender",
+    "note": "Mapa visual con el orden de temas para aprender Python desde cero.",
+    "added": "2022-08-03"
+  },
+  {
+    "id": "invidious",
+    "name": "Invidious",
+    "url": "https://github.com/iv-org/invidious",
+    "category": "utilidades",
+    "note": "Interfaz alternativa de YouTube sin anuncios ni rastreo, con instancias públicas.",
+    "added": "2021-03-19"
+  },
+  {
+    "id": "nitter",
+    "name": "Nitter",
+    "url": "https://github.com/zedeus/nitter",
+    "category": "utilidades",
+    "note": "Interfaz alternativa de Twitter, sin cuenta ni JavaScript.",
+    "added": "2021-03-19"
+  },
+  {
+    "id": "libreddit",
+    "name": "Libreddit",
+    "url": "https://github.com/spikecodes/libreddit",
+    "category": "utilidades",
+    "note": "Interfaz alternativa de Reddit, rápida y sin rastreo.",
+    "added": "2021-03-19"
+  },
+  {
+    "id": "whoogle",
+    "name": "Whoogle Search",
+    "url": "https://github.com/benbusby/whoogle-search",
+    "category": "busqueda",
+    "note": "Resultados de Google sin anuncios, JavaScript ni rastreo. Se aloja uno mismo.",
+    "added": "2021-03-19"
   }
 ]
