@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { categories } from "../categories.ts";
+import "./Rail.css";
 
 const groups = [
   { id: "explorar", label: "Explorar" },

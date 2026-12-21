@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { entries } from "../data/entries.ts";
 import type { Category, Sort } from "../types.ts";
+import "./FeedPage.css";
 import { Latest } from "./Latest.tsx";
 import { Masonry } from "./Masonry.tsx";
 import { Pills } from "./Pills.tsx";

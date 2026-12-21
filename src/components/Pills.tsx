@@ -1,3 +1,5 @@
+import "./Pills.css";
+
 export function Pills({
   subs,
   active,

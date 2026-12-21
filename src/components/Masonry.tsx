@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Entry } from "../types.ts";
 import { Card } from "./Card.tsx";
 import { useColumns } from "./useColumns.ts";
+import "./Masonry.css";
 
 const pageSize = 40;
 

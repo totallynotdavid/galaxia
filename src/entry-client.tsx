@@ -1,6 +1,6 @@
+import "./styles/global.css";
 import { hydrateRoot, createRoot } from "react-dom/client";
 import { App } from "./App.tsx";
-import "./styles.css";
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, "");
 const pathname = window.location.pathname.slice(base.length) || "/";

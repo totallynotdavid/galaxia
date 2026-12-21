@@ -1,4 +1,5 @@
 import { entries } from "../data/entries.ts";
+import "./Latest.css";
 
 const newest = entries
   .toSorted((a, b) => b.added.localeCompare(a.added))

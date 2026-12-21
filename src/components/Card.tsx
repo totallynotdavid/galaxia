@@ -1,4 +1,5 @@
 import type { Entry } from "../types.ts";
+import "./Card.css";
 
 function Arrow() {
   return (
