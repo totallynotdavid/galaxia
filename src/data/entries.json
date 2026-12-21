@@ -1,0 +1,5059 @@
+[
+  {
+    "id": "lost-in-translation",
+    "name": "Lost in Translation",
+    "url": "https://noti.st/matuzo/lJEDAs/slides",
+    "category": "aprender",
+    "note": "Charla de Manuel Matuzovic sobre cómo traducir un diseño a código sin perder la intención.",
+    "added": "2022-09-27",
+    "image": {
+      "src": "img/lost-in-translation.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/lost-in-translation.webp"
+  },
+  {
+    "id": "layout-breakouts-con-css-grid",
+    "name": "Layout breakouts con CSS Grid",
+    "url": "https://ryanmulligan.dev/blog/layout-breakouts/",
+    "category": "desarrollo",
+    "note": "Cómo sacar elementos del ancho del contenido con grid y líneas con nombre.",
+    "added": "2022-10-24",
+    "image": {
+      "src": "img/layout-breakouts-con-css-grid.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/layout-breakouts-con-css-grid.webp"
+  },
+  {
+    "id": "html-to-design",
+    "name": "html.to.design",
+    "url": "https://www.figma.com/community/plugin/1159123024924461424/html.to.design",
+    "category": "diseno",
+    "note": "Plugin de Figma que convierte cualquier sitio web en un diseño editable.",
+    "added": "2022-11-10"
+  },
+  {
+    "id": "computer-science-roadmap",
+    "name": "Computer Science Roadmap",
+    "url": "https://roadmap.sh/computer-science",
+    "category": "aprender",
+    "note": "Ruta de estudio de ciencias de la computación para autodidactas, con recursos gratuitos.",
+    "added": "2022-11-11",
+    "image": {
+      "src": "img/computer-science-roadmap.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/computer-science-roadmap.webp"
+  },
+  {
+    "id": "matem-tica-de-las-esquinas-redondeadas-anidadas",
+    "name": "Matemática de las esquinas redondeadas anidadas",
+    "url": "https://cloudfour.com/thinks/the-math-behind-nesting-rounded-corners/",
+    "category": "diseno",
+    "note": "Cuánto radio dar a una esquina dentro de otra para que se vea bien.",
+    "added": "2022-11-19",
+    "image": {
+      "src": "img/matem-tica-de-las-esquinas-redondeadas-anidadas.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/matem-tica-de-las-esquinas-redondeadas-anidadas.webp"
+  },
+  {
+    "id": "css-grid-y-formas-personalizadas",
+    "name": "CSS Grid y formas personalizadas",
+    "url": "https://css-tricks.com/css-grid-and-custom-shapes-part-3/",
+    "category": "desarrollo",
+    "note": "Tercera parte de la serie de CSS-Tricks sobre formas hechas con grid.",
+    "added": "2022-11-19",
+    "image": {
+      "src": "img/css-grid-y-formas-personalizadas.webp",
+      "width": 640,
+      "height": 398
+    },
+    "icon": "icons/css-grid-y-formas-personalizadas.webp"
+  },
+  {
+    "id": "screen-studio",
+    "name": "Screen Studio",
+    "url": "https://www.screen.studio/",
+    "category": "herramientas",
+    "note": "Grabador de pantalla para macOS que produce demos y tutoriales con zoom y movimiento suaves.",
+    "added": "2023-01-10",
+    "sub": "Herramientas de Imagen",
+    "image": {
+      "src": "img/screen-studio.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/screen-studio.webp"
+  },
+  {
+    "id": "landings",
+    "name": "Landings",
+    "url": "https://landings.dev/",
+    "category": "diseno",
+    "note": "Ejemplos de landing pages para inspirarse, filtrados por sección.",
+    "added": "2023-01-10",
+    "image": {
+      "src": "img/landings.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/landings.webp"
+  },
+  {
+    "id": "semi-design",
+    "name": "Semi Design",
+    "url": "https://semi.design/zh-CN",
+    "category": "diseno",
+    "note": "Sistema de diseño y librería de componentes de ByteDance.",
+    "added": "2023-01-18",
+    "icon": "icons/semi-design.webp"
+  },
+  {
+    "id": "typescale",
+    "name": "Typescale",
+    "url": "https://typescale.com/",
+    "category": "diseno",
+    "note": "Genera una escala tipográfica y su CSS.",
+    "added": "2023-02-19",
+    "sub": "Tipografías",
+    "image": {
+      "src": "img/typescale.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/typescale.webp"
+  },
+  {
+    "id": "poline",
+    "name": "Poline",
+    "url": "https://meodai.github.io/poline/",
+    "category": "diseno",
+    "note": "Librería de JavaScript para generar paletas de color.",
+    "added": "2023-02-20",
+    "image": {
+      "src": "img/poline.webp",
+      "width": 640,
+      "height": 333
+    }
+  },
+  {
+    "id": "treasite",
+    "name": "Treasite",
+    "url": "https://www.treasite.com/",
+    "category": "diseno",
+    "note": "Colección de landing pages para inspirarse.",
+    "added": "2023-03-03"
+  },
+  {
+    "id": "uizard",
+    "name": "Uizard",
+    "url": "https://uizard.io/",
+    "category": "ia",
+    "note": "Diseña interfaces de apps y sitios web con ayuda de IA.",
+    "added": "2023-03-03",
+    "image": {
+      "src": "img/uizard.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/uizard.webp"
+  },
+  {
+    "id": "gamma",
+    "name": "Gamma",
+    "url": "https://gamma.app/",
+    "category": "ia",
+    "note": "Crea presentaciones y sitios con IA.",
+    "added": "2023-03-29"
+  },
+  {
+    "id": "smooth-shadow-generator",
+    "name": "Smooth shadow generator",
+    "url": "https://smoothshadows.com/",
+    "category": "diseno",
+    "note": "Genera sombras en capas y las copia como CSS o capa de Figma.",
+    "added": "2023-06-25",
+    "image": {
+      "src": "img/smooth-shadow-generator.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/smooth-shadow-generator.webp"
+  },
+  {
+    "id": "laws-of-ux",
+    "name": "Laws of UX",
+    "url": "https://lawsofux.com/",
+    "category": "diseno",
+    "note": "Principios de psicología aplicados al diseño de interfaces.",
+    "added": "2023-07-15",
+    "image": {
+      "src": "img/laws-of-ux.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "one-page-love",
+    "name": "One Page Love",
+    "url": "https://onepagelove.com/",
+    "category": "diseno",
+    "note": "Inspiración de sitios de una sola página, secciones y tipografías desde 2008.",
+    "added": "2023-09-12",
+    "image": {
+      "src": "img/one-page-love.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/one-page-love.webp"
+  },
+  {
+    "id": "footer",
+    "name": "Footer",
+    "url": "https://www.footer.design/",
+    "category": "diseno",
+    "note": "Galería de footers de sitios web.",
+    "added": "2023-10-26",
+    "image": {
+      "src": "img/footer.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/footer.webp"
+  },
+  {
+    "id": "dark-design",
+    "name": "Dark Design",
+    "url": "https://www.dark.design/",
+    "category": "diseno",
+    "note": "Sitios web con tema oscuro.",
+    "added": "2023-11-12",
+    "image": {
+      "src": "img/dark-design.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/dark-design.webp"
+  },
+  {
+    "id": "deck-gallery",
+    "name": "Deck Gallery",
+    "url": "https://deck.gallery/",
+    "category": "diseno",
+    "note": "Presentaciones bien diseñadas, ordenadas por estilo.",
+    "added": "2023-11-19"
+  },
+  {
+    "id": "tailspark",
+    "name": "Tailspark",
+    "url": "https://tailspark.co/",
+    "category": "desarrollo",
+    "note": "Más de 350 componentes y plantillas gratuitas de Tailwind CSS.",
+    "added": "2024-01-13"
+  },
+  {
+    "id": "midlibrary",
+    "name": "Midlibrary",
+    "url": "https://midlibrary.io/styles",
+    "category": "ia",
+    "note": "Biblioteca de estilos para Midjourney y ChatGPT, con ejemplos.",
+    "added": "2024-01-13",
+    "image": {
+      "src": "img/midlibrary.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "float-ui",
+    "name": "Float UI",
+    "url": "https://floatui.com/",
+    "category": "desarrollo",
+    "note": "Componentes y plantillas gratuitas de Tailwind, de código abierto.",
+    "added": "2024-01-15",
+    "image": {
+      "src": "img/float-ui.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/float-ui.webp"
+  },
+  {
+    "id": "shots",
+    "name": "Shots",
+    "url": "https://shots.so/",
+    "category": "herramientas",
+    "note": "Generador de mockups en el navegador: pon tu captura en un dispositivo.",
+    "added": "2024-01-20",
+    "sub": "Herramientas de Imagen",
+    "image": {
+      "src": "img/shots.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/shots.webp"
+  },
+  {
+    "id": "tamanos-de-objetivo-t-ctil",
+    "name": "Tamaños de objetivo táctil",
+    "url": "https://ishadeed.com/article/target-size/",
+    "category": "diseno",
+    "note": "Guía interactiva de Ahmad Shadeed sobre el tamaño de los botones.",
+    "added": "2024-01-24",
+    "image": {
+      "src": "img/tamanos-de-objetivo-t-ctil.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/tamanos-de-objetivo-t-ctil.webp"
+  },
+  {
+    "id": "diapositivas-bonitas-para-charlas",
+    "name": "Diapositivas bonitas para charlas",
+    "url": "https://ines.io/blog/beginners-guide-beautiful-slides-talks/",
+    "category": "aprender",
+    "note": "Guía de Ines Montani para diseñar slides sin ser diseñador.",
+    "added": "2024-02-20",
+    "image": {
+      "src": "img/diapositivas-bonitas-para-charlas.webp",
+      "width": 640,
+      "height": 240
+    },
+    "icon": "icons/diapositivas-bonitas-para-charlas.webp"
+  },
+  {
+    "id": "10x-hub",
+    "name": "10X Hub",
+    "url": "https://10xdesigners.co/",
+    "category": "diseno",
+    "note": "Recursos de diseño para trabajar más rápido.",
+    "added": "2024-04-07",
+    "image": {
+      "src": "img/10x-hub.webp",
+      "width": 640,
+      "height": 800
+    },
+    "icon": "icons/10x-hub.webp"
+  },
+  {
+    "id": "great-animations",
+    "name": "Great animations",
+    "url": "https://emilkowal.ski/ui/great-animations",
+    "category": "diseno",
+    "note": "Ensayo de Emil Kowalski sobre qué hace buena una animación.",
+    "added": "2024-07-03",
+    "sub": "Animaciones",
+    "image": {
+      "src": "img/great-animations.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/great-animations.webp"
+  },
+  {
+    "id": "a-n-necesitas-framer-motion",
+    "name": "¿Aún necesitas Framer Motion?",
+    "url": "https://motion.dev/blog/do-you-still-need-framer-motion",
+    "category": "desarrollo",
+    "note": "Qué parte de Framer Motion ya cubre CSS.",
+    "added": "2024-07-03",
+    "image": {
+      "src": "img/a-n-necesitas-framer-motion.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "border-image-para-bordes-y-degradados",
+    "name": "border-image para bordes y degradados",
+    "url": "https://frontendmasters.com/blog/quick-trick-using-border-image-to-apply-and-overlay-gradient/",
+    "category": "desarrollo",
+    "note": "Truco de CSS con border-image explicado en Frontend Masters.",
+    "added": "2024-07-03",
+    "image": {
+      "src": "img/border-image-para-bordes-y-degradados.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/border-image-para-bordes-y-degradados.webp"
+  },
+  {
+    "id": "raycast",
+    "name": "Raycast",
+    "url": "https://www.raycast.com/",
+    "category": "herramientas",
+    "note": "Lanzador de macOS con atajos para casi todo.",
+    "added": "2024-07-08",
+    "image": {
+      "src": "img/raycast.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/raycast.webp"
+  },
+  {
+    "id": "css-property",
+    "name": "CSS @property",
+    "url": "https://ryanmulligan.dev/blog/css-property-new-style/",
+    "category": "desarrollo",
+    "note": "La regla @property y lo que permite en estilos.",
+    "added": "2024-09-29",
+    "image": {
+      "src": "img/css-property.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/css-property.webp"
+  },
+  {
+    "id": "mymind",
+    "name": "mymind",
+    "url": "https://mymind.com/",
+    "category": "herramientas",
+    "note": "Espacio privado para guardar notas, imágenes y enlaces.",
+    "added": "2024-09-29",
+    "image": {
+      "src": "img/mymind.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/mymind.webp"
+  },
+  {
+    "id": "calmness",
+    "name": "Calmness",
+    "url": "https://calmness.mvze.net/",
+    "category": "herramientas",
+    "note": "Ejercicios de respiración en el navegador, minimalistas.",
+    "added": "2024-10-07",
+    "sub": "Mejora personal"
+  },
+  {
+    "id": "monotype-fonts",
+    "name": "Monotype Fonts",
+    "url": "https://www.monotypefonts.com/",
+    "category": "diseno",
+    "note": "Suscripción a la biblioteca de fuentes de Monotype.",
+    "added": "2024-10-18",
+    "sub": "Tipografías",
+    "image": {
+      "src": "img/monotype-fonts.webp",
+      "width": 640,
+      "height": 335
+    },
+    "icon": "icons/monotype-fonts.webp"
+  },
+  {
+    "id": "devin",
+    "name": "Devin",
+    "url": "https://devin.ai/",
+    "category": "ia",
+    "note": "Agente de IA que trabaja como ingeniero de software.",
+    "added": "2024-12-15",
+    "image": {
+      "src": "img/devin.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "runway",
+    "name": "Runway",
+    "url": "https://runwayml.com/",
+    "category": "ia",
+    "note": "Modelos de IA para generar y editar video.",
+    "added": "2024-12-15",
+    "image": {
+      "src": "img/runway.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/runway.webp"
+  },
+  {
+    "id": "machines-of-loving-grace",
+    "name": "Machines of Loving Grace",
+    "url": "https://darioamodei.com/machines-of-loving-grace",
+    "category": "aprender",
+    "note": "Ensayo de Dario Amodei sobre cómo la IA podría mejorar el mundo.",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/machines-of-loving-grace.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/machines-of-loving-grace.webp"
+  },
+  {
+    "id": "granola",
+    "name": "Granola",
+    "url": "https://www.granola.ai/",
+    "category": "ia",
+    "note": "Bloc de notas con IA para reuniones, sin bot en la llamada.",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/granola.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/granola.webp"
+  },
+  {
+    "id": "bolt",
+    "name": "Bolt",
+    "url": "https://bolt.new/",
+    "category": "ia",
+    "note": "Construye sitios y apps describiéndolos.",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/bolt.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "motion",
+    "name": "Motion",
+    "url": "https://motion.dev/",
+    "category": "desarrollo",
+    "note": "Librería de animación para JavaScript y React, antes Framer Motion.",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/motion.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "paco-coursey",
+    "name": "Paco Coursey",
+    "url": "https://paco.me/",
+    "category": "diseno",
+    "note": "Portafolio de un diseñador que trabaja en Linear.",
+    "added": "2025-01-09",
+    "image": {
+      "src": "img/paco-coursey.webp",
+      "width": 640,
+      "height": 640
+    }
+  },
+  {
+    "id": "photogradient",
+    "name": "Photogradient",
+    "url": "https://photogradient.com/",
+    "category": "diseno",
+    "note": "Genera degradados bonitos a partir de colores o imágenes.",
+    "added": "2025-01-10",
+    "image": {
+      "src": "img/photogradient.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/photogradient.webp"
+  },
+  {
+    "id": "gpu-glossary",
+    "name": "GPU Glossary",
+    "url": "https://modal.com/gpu-glossary",
+    "category": "aprender",
+    "note": "Guía de Modal sobre el hardware de GPU de NVIDIA y CUDA.",
+    "added": "2025-03-13",
+    "image": {
+      "src": "img/gpu-glossary.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/gpu-glossary.webp"
+  },
+  {
+    "id": "mi-reset-de-css-moderno",
+    "name": "Mi reset de CSS moderno",
+    "url": "https://jakelazaroff.com/words/my-modern-css-reset/",
+    "category": "desarrollo",
+    "note": "Reset de CSS de Jake Lazaroff para proyectos nuevos.",
+    "added": "2025-03-17",
+    "image": {
+      "src": "img/mi-reset-de-css-moderno.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/mi-reset-de-css-moderno.webp"
+  },
+  {
+    "id": "one-million-screenshots",
+    "name": "One Million Screenshots",
+    "url": "https://onemillionscreenshots.com/",
+    "category": "diseno",
+    "note": "Explora la página principal de un millón de sitios.",
+    "added": "2025-03-17",
+    "image": {
+      "src": "img/one-million-screenshots.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/one-million-screenshots.webp"
+  },
+  {
+    "id": "modern-font-stacks",
+    "name": "Modern Font Stacks",
+    "url": "https://modernfontstacks.com/",
+    "category": "diseno",
+    "note": "Pilas de fuentes del sistema, ordenadas por clasificación.",
+    "added": "2025-03-18",
+    "sub": "Tipografías",
+    "image": {
+      "src": "img/modern-font-stacks.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/modern-font-stacks.webp"
+  },
+  {
+    "id": "60fps",
+    "name": "60fps",
+    "url": "https://60fps.design/",
+    "category": "diseno",
+    "note": "Animaciones de interfaz grabadas de las mejores apps de iOS.",
+    "added": "2025-04-30",
+    "sub": "Animaciones",
+    "icon": "icons/60fps.webp"
+  },
+  {
+    "id": "wispr-flow",
+    "name": "Wispr Flow",
+    "url": "https://wisprflow.ai/",
+    "category": "ia",
+    "note": "Dictado por voz que escribe texto limpio en cualquier app.",
+    "added": "2025-05-14",
+    "image": {
+      "src": "img/wispr-flow.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/wispr-flow.webp"
+  },
+  {
+    "id": "which-llm",
+    "name": "Which LLM",
+    "url": "https://whichllm.together.ai/",
+    "category": "ia",
+    "note": "Encuentra el modelo de lenguaje adecuado para tu caso.",
+    "added": "2025-06-25",
+    "image": {
+      "src": "img/which-llm.webp",
+      "width": 640,
+      "height": 338
+    }
+  },
+  {
+    "id": "the-way-of-code",
+    "name": "The Way of Code",
+    "url": "https://www.thewayofcode.com/",
+    "category": "aprender",
+    "note": "Rick Rubin adapta el Tao Te Ching a la programación con IA.",
+    "added": "2025-07-01",
+    "image": {
+      "src": "img/the-way-of-code.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/the-way-of-code.webp"
+  },
+  {
+    "id": "tailscale",
+    "name": "Tailscale",
+    "url": "https://tailscale.com/",
+    "category": "herramientas",
+    "note": "Red privada entre tus dispositivos, sin configurar VPN a mano.",
+    "added": "2025-07-01",
+    "image": {
+      "src": "img/tailscale.webp",
+      "width": 640,
+      "height": 335
+    },
+    "icon": "icons/tailscale.webp"
+  },
+  {
+    "id": "ai-fluency",
+    "name": "AI Fluency",
+    "url": "https://www.anthropic.com/ai-fluency",
+    "category": "aprender",
+    "note": "Curso de Anthropic para colaborar con IA de forma efectiva.",
+    "added": "2025-07-03",
+    "image": {
+      "src": "img/ai-fluency.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "tiptap",
+    "name": "Tiptap",
+    "url": "https://tiptap.dev/",
+    "category": "desarrollo",
+    "note": "Editor de texto enriquecido sin interfaz fija, para la web.",
+    "added": "2025-08-13",
+    "image": {
+      "src": "img/tiptap.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/tiptap.webp"
+  },
+  {
+    "id": "pls-fix",
+    "name": "Pls fix",
+    "url": "https://jam.dev/plsfix",
+    "category": "herramientas",
+    "note": "Extensión de Chrome para editar visualmente un sitio en vivo.",
+    "added": "2025-10-11",
+    "image": {
+      "src": "img/pls-fix.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "movimiento-dibujado-a-mano-con-filtros-svg",
+    "name": "Movimiento dibujado a mano con filtros SVG",
+    "url": "https://camillovisini.com/coding/simulating-hand-drawn-motion-with-svg-filters",
+    "category": "desarrollo",
+    "note": "Cómo lograr el efecto de línea temblorosa con filtros SVG.",
+    "added": "2025-10-16",
+    "image": {
+      "src": "img/movimiento-dibujado-a-mano-con-filtros-svg.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "javascript-for-everyone",
+    "name": "JavaScript for Everyone",
+    "url": "https://piccalil.li/javascript-for-everyone",
+    "category": "aprender",
+    "note": "Curso escrito de Mat Marquis para aprender JavaScript a fondo.",
+    "added": "2025-10-18",
+    "image": {
+      "src": "img/javascript-for-everyone.webp",
+      "width": 640,
+      "height": 329
+    },
+    "icon": "icons/javascript-for-everyone.webp"
+  },
+  {
+    "id": "refero",
+    "name": "Refero",
+    "url": "https://refero.design/",
+    "category": "diseno",
+    "note": "Inspiración de diseño web y de apps con capturas reales.",
+    "added": "2025-10-18",
+    "image": {
+      "src": "img/refero.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/refero.webp"
+  },
+  {
+    "id": "layouts-de-css-el-hero-de-time-com",
+    "name": "Layouts de CSS: el hero de Time.com",
+    "url": "https://ishadeed.com/article/time-layout/",
+    "category": "desarrollo",
+    "note": "Otra mirada al hero de Time.com con CSS moderno.",
+    "added": "2025-10-22",
+    "image": {
+      "src": "img/layouts-de-css-el-hero-de-time-com.webp",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/layouts-de-css-el-hero-de-time-com.webp"
+  },
+  {
+    "id": "commit-mono",
+    "name": "Commit Mono",
+    "url": "https://commitmono.com/",
+    "category": "diseno",
+    "note": "Fuente monoespaciada neutral y anónima.",
+    "added": "2025-11-10",
+    "sub": "Tipografías",
+    "image": {
+      "src": "img/commit-mono.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "phosphor-icons",
+    "name": "Phosphor Icons",
+    "url": "https://phosphoricons.com/",
+    "category": "diseno",
+    "note": "Familia flexible de iconos para interfaces y diagramas.",
+    "added": "2025-11-24",
+    "sub": "Ilustraciones",
+    "image": {
+      "src": "img/phosphor-icons.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/phosphor-icons.webp"
+  },
+  {
+    "id": "build-your-own-database",
+    "name": "Build Your Own Database",
+    "url": "https://www.nan.fyi/database",
+    "category": "aprender",
+    "note": "Guía paso a paso para construir una base de datos clave-valor.",
+    "added": "2026-04-06",
+    "image": {
+      "src": "img/build-your-own-database.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/build-your-own-database.webp"
+  },
+  {
+    "id": "dithering-parte-1",
+    "name": "Dithering, parte 1",
+    "url": "https://visualrambling.space/dithering-part-1/",
+    "category": "aprender",
+    "note": "Explicación visual de cómo funciona el dithering.",
+    "added": "2026-04-06",
+    "image": {
+      "src": "img/dithering-parte-1.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/dithering-parte-1.webp"
+  },
+  {
+    "id": "fal",
+    "name": "fal",
+    "url": "https://fal.ai/",
+    "category": "ia",
+    "note": "API con más de 1500 modelos de IA para imagen, video y audio.",
+    "added": "2026-04-06",
+    "image": {
+      "src": "img/fal.webp",
+      "width": 640,
+      "height": 334
+    },
+    "icon": "icons/fal.webp"
+  },
+  {
+    "id": "craft",
+    "name": "Craft",
+    "url": "https://www.craft.do/",
+    "category": "herramientas",
+    "note": "App de notas y tareas con documentos bien diseñados.",
+    "added": "2026-04-08",
+    "image": {
+      "src": "img/craft.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/craft.webp"
+  },
+  {
+    "id": "openstatus",
+    "name": "OpenStatus",
+    "url": "https://www.openstatus.dev/",
+    "category": "desarrollo",
+    "note": "Página de estado y monitoreo de uptime de código abierto.",
+    "added": "2026-04-18",
+    "image": {
+      "src": "img/openstatus.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/openstatus.webp"
+  },
+  {
+    "id": "paper",
+    "name": "Paper",
+    "url": "https://paper.design/",
+    "category": "diseno",
+    "note": "Herramienta de diseño para crear, compartir y publicar.",
+    "added": "2026-05-08",
+    "image": {
+      "src": "img/paper.webp",
+      "width": 640,
+      "height": 391
+    },
+    "icon": "icons/paper.webp"
+  },
+  {
+    "id": "polar",
+    "name": "Polar",
+    "url": "https://polar.sh/",
+    "category": "desarrollo",
+    "note": "Plataforma de cobros para desarrolladores.",
+    "added": "2026-05-09",
+    "image": {
+      "src": "img/polar.webp",
+      "width": 640,
+      "height": 360
+    },
+    "icon": "icons/polar.webp"
+  },
+  {
+    "id": "the-component-gallery",
+    "name": "The Component Gallery",
+    "url": "https://component.gallery/",
+    "category": "diseno",
+    "note": "Repositorio de componentes de interfaz tomados de sistemas de diseño reales.",
+    "added": "2026-05-22",
+    "image": {
+      "src": "img/the-component-gallery.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/the-component-gallery.webp"
+  },
+  {
+    "id": "inertia-js",
+    "name": "Inertia.js",
+    "url": "https://inertiajs.com/",
+    "category": "desarrollo",
+    "note": "Crea apps de una sola página sin separar el backend.",
+    "added": "2026-05-25",
+    "image": {
+      "src": "img/inertia-js.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "refero-styles",
+    "name": "Refero Styles",
+    "url": "https://styles.refero.design/",
+    "category": "diseno",
+    "note": "Estilos de sitios reales y su DESIGN.md legible por IA.",
+    "added": "2026-06-21",
+    "image": {
+      "src": "img/refero-styles.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/refero-styles.webp"
+  },
+  {
+    "id": "godly",
+    "name": "Godly",
+    "url": "https://godly.design/",
+    "category": "diseno",
+    "note": "Galería de los mejores sitios web, curada.",
+    "added": "2026-07-16",
+    "image": {
+      "src": "img/godly.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "ui-skills",
+    "name": "UI Skills",
+    "url": "https://www.ui-skills.com/",
+    "category": "diseno",
+    "note": "Colección de skills de diseño para ingenieros de interfaz.",
+    "added": "2026-07-16",
+    "image": {
+      "src": "img/ui-skills.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/ui-skills.webp"
+  },
+  {
+    "id": "cosmos",
+    "name": "Cosmos",
+    "url": "https://www.cosmos.so/",
+    "category": "diseno",
+    "note": "Espacio para guardar y descubrir inspiración visual.",
+    "added": "2026-07-16",
+    "image": {
+      "src": "img/cosmos.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/cosmos.webp"
+  },
+  {
+    "id": "pryzm",
+    "name": "Pryzm",
+    "url": "https://pryzm.design/",
+    "category": "diseno",
+    "note": "Estudio visual para crear fondos originales.",
+    "added": "2026-09-04",
+    "image": {
+      "src": "img/pryzm.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/pryzm.webp"
+  },
+  {
+    "id": "fontsight",
+    "name": "Fontsight",
+    "url": "https://fontsight.xyz/font-alternatives/",
+    "category": "diseno",
+    "note": "Alternativas gratuitas a fuentes de pago como Söhne o Gotham.",
+    "added": "2026-10-28",
+    "sub": "Tipografías",
+    "image": {
+      "src": "img/fontsight.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/fontsight.webp"
+  },
+  {
+    "id": "noted",
+    "name": "Noted",
+    "url": "https://noted.lol/",
+    "category": "aprender",
+    "note": "Artículos y guías sobre software autohospedado.",
+    "added": "2022-12-25",
+    "image": {
+      "src": "img/noted.webp",
+      "width": 640,
+      "height": 336
+    }
+  },
+  {
+    "id": "railway",
+    "name": "Railway",
+    "url": "https://railway.app/",
+    "category": "herramientas",
+    "note": "Nube para desplegar apps, servidores y bases de datos.",
+    "added": "2023-01-23",
+    "sub": "Hosting web",
+    "image": {
+      "src": "img/railway.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/railway.webp"
+  },
+  {
+    "id": "langchain",
+    "name": "LangChain",
+    "url": "https://www.langchain.com/",
+    "category": "desarrollo",
+    "note": "Plataforma de código abierto para construir agentes.",
+    "added": "2024-12-16",
+    "image": {
+      "src": "img/langchain.webp",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/langchain.webp"
+  },
+  {
+    "id": "the-movie-database-tmdb-a44f",
+    "name": "The Movie Database (TMDb)",
+    "url": "https://www.themoviedb.org/",
+    "category": "basededatos",
+    "note": "Información general sobre películas y series de televisión: fecha de publicación, director, idioma, reparto, presupuesto, recaudación, etc",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "fechas-de-publicaci-n-de-dvds-y-blu-ray-d3fd",
+    "name": "Fechas de publicación de DVDs y Blu-ray",
+    "url": "https://www.dvdsreleasedates.com/",
+    "category": "basededatos",
+    "note": "Ofrece las fechas de publicación de DVDs y Blu-Ray de producciones europeas y estadounidenses, además de lugares para adquirirlas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "the-internet-movie-script-database-imsdb-cbe1",
+    "name": "The Internet Movie Script Database (IMSDB)",
+    "url": "https://www.imsdb.com/",
+    "category": "basededatos",
+    "note": "Guiones de películas y transcripciones de algunas series de televisión de producciones europeas y estadounidenses",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "korean-movie-database-kmbb-3290",
+    "name": "Korean Movie Database (KMBb)",
+    "url": "http://www.kmdb.or.kr/eng/main",
+    "category": "basededatos",
+    "note": "Información sobre películas y series coreanas: estudio, director, productor, reparto, duración, fecha de publicación, etc",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "anidb-anime-database-6b3b",
+    "name": "AniDB (Anime Database)",
+    "url": "https://anidb.net/",
+    "category": "basededatos",
+    "note": "Información sobre animación japonesa, china y coreana: estudio, director, banda sonora, traducción y subtitulado",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "myanimelist-9231",
+    "name": "MyAnimeList",
+    "url": "https://myanimelist.net/",
+    "category": "basededatos",
+    "note": "Información sobre manga, películas y series de animación japonesas: autor, estudio, director, reparto, banda sonora",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "anilist-anichart-bcc9",
+    "name": "AniList, AniChart",
+    "url": "https://anilist.co/home",
+    "category": "basededatos",
+    "note": "Información sobre manga, películas y series de animación japonesas: autor, estudio, director, banda sonora",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "worldcat-32f3",
+    "name": "WorldCat",
+    "url": "https://www.worldcat.org/",
+    "category": "basededatos",
+    "note": "Información relevante: ISBN, descripción, contenido, ediciones. Enlaces de interés y opiniones de Goodreads",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "oclc-classify-28ed",
+    "name": "OCLC Classify",
+    "url": "http://classify.oclc.org/classify2/",
+    "category": "basededatos",
+    "note": "Organiza libros mediante DDC y LLC. Lista las distintas ediciones de cada libro",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "index-translationum-b6b7",
+    "name": "Index Translationum",
+    "url": "http://www.unesco.org/xtrans/",
+    "category": "basededatos",
+    "note": "Base de datos de traducciones disponibles en múltiples idiomas, con estadísticas e información general del libro",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "wtdb-0492",
+    "name": "wtdb",
+    "url": "https://webtoonsdb.com/en/",
+    "category": "basededatos",
+    "note": "Base de datos de Webtoon y manhwa distribuidos en Asia, principalmente Corea del Sur y China. Cuenta con 3,600 entradas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "manualslib-8bda",
+    "name": "ManualsLib",
+    "url": "https://www.manualslib.com/",
+    "category": "basededatos",
+    "note": "Manuales de diversos productos físicos disponibles en directo o para descarga, con más de 2,700,000 productos de 84,595 marcas y 3,908,257 manuales…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "japanese-adult-video-library-935f",
+    "name": "Japanese Adult Video Library",
+    "url": "http://www.javlibrary.com/en/",
+    "category": "basededatos",
+    "note": "Información sobre DVDs: código, director, actriz, estudio, distribuidor, fecha de publicación y duración",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "avdbs-flag-kr-b06c",
+    "name": "AVDbs :flag-kr",
+    "url": "https://www.avdbs.com/",
+    "category": "basededatos",
+    "note": "Información sobre actrices: datos básicos, papeles, fotografías, redes sociales. . Información sobre DVDs: código, director, actriz, estudio…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "xcity-ee6e",
+    "name": "XCity",
+    "url": "https://www.xcity.org/",
+    "category": "basededatos",
+    "note": "Información sobre actrices y DVDs japoneses",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "mibbit-c446",
+    "name": "mibbit",
+    "url": "https://search.mibbit.com/networks",
+    "category": "basededatos",
+    "note": "103 redes, miles de canales",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "ixirc-6005",
+    "name": "ixIRC",
+    "url": "https://ixirc.com/",
+    "category": "basededatos",
+    "note": "16 redes, 22 canales y 192,119 paquetes XDCC",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "xdcc-7176",
+    "name": "XDCC",
+    "url": "https://www.xdcc.eu/",
+    "category": "basededatos",
+    "note": "27 redes, 73 canales y 1,093,523 paquetes XDCC",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "sunxdcc-042d",
+    "name": "SunXDCC",
+    "url": "https://sunxdcc.com/",
+    "category": "basededatos",
+    "note": "10 redes, 18 canales",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "bibliograf-a-de-isaac-asimov-en-orden-po-cb9d",
+    "name": "Bibliografía de Isaac Asimov en orden por categorías, larguísima",
+    "url": "http://stevenac.net/asimov/Bibliography.htm",
+    "category": "basededatos",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "lista-de-sitios-acad-micos-revisar-39d4",
+    "name": "Lista de sitios académicos, revisar",
+    "url": "https://thakursimmichauhan.blogspot.com/",
+    "category": "basededatos",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "steam-database-e768",
+    "name": "Steam Database",
+    "url": "https://steamdb.info/",
+    "category": "basededatos",
+    "note": "Seguimiento sobre las actualizaciones de aplicaciones y paquetes, además de información pública general de videojuegos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "musicbrainz-3db7",
+    "name": "MusicBrainz",
+    "url": "https://musicbrainz.org/",
+    "category": "basededatos",
+    "note": "Información general de canciones publicadas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "biblioteca-digital-hathitrust-514a",
+    "name": "Biblioteca digital HathiTrust",
+    "url": "https://www.hathitrust.org/",
+    "category": "biblioteca",
+    "sub": "Estándar",
+    "note": "Libros escaneados, proyecto de varias universidades estadounidenses",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "cr-nicas-de-estados-unidos-de-am-rica-515e",
+    "name": "Crónicas de Estados Unidos de América",
+    "url": "https://chroniclingamerica.loc.gov/",
+    "category": "biblioteca",
+    "sub": "Estándar",
+    "note": "Periódicos estadounidenses digitalizados",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "biblioteca-digital-hisp-nica-f4b1",
+    "name": "Biblioteca Digital Hispánica",
+    "url": "http://www.bne.es/es/Catalogos/BibliotecaDigitalHispanica/Inicio/index.html",
+    "category": "biblioteca",
+    "sub": "Estándar",
+    "note": "Monografías impresas, manuscritos, fotografías, partituras, material cartográfico, prensa y revistas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "repositorio-de-la-pucp-1c30",
+    "name": "Repositorio de la PUCP",
+    "url": "http://repositorio.pucp.edu.pe",
+    "category": "biblioteca",
+    "sub": "Estándar",
+    "note": "Documentos y fotografías de carácter académico, científico e institucional producidos por la PUCP",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "repositorio-abierto-del-banco-mundial-1f83",
+    "name": "Repositorio abierto del Banco Mundial",
+    "url": "https://openknowledge.worldbank.org/",
+    "category": "biblioteca",
+    "sub": "Estándar",
+    "note": "Investigaciones llevadas a cabo por el Banco Mundial",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "directory-of-open-access-books-bf20",
+    "name": "Directory of Open Access Books",
+    "url": "https://www.doabooks.org/",
+    "category": "biblioteca",
+    "sub": "Estándar",
+    "note": "Libros académicos revisados por pares",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "open-access-publishing-in-european-netwo-ac49",
+    "name": "Open Access Publishing in European Networks",
+    "url": "https://oapen.org/home",
+    "category": "biblioteca",
+    "sub": "Estándar",
+    "note": "Pequeño-mediano (14393)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "biblioteca-digital-abierta-de-la-unesco-dcfe",
+    "name": "Biblioteca Digital Abierta de la UNESCO",
+    "url": "https://unesdoc.unesco.org/search/72a71bb0-74c9-4ef5-a26b-934dd8b90ab8/N-1da12d17-c47d-4977-a307-b02f8106f6f6",
+    "category": "biblioteca",
+    "sub": "Estándar",
+    "note": "Memoria institucional y actividades de la UNESCO",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "intechopen-4403",
+    "name": "IntechOpen",
+    "url": "https://www.intechopen.com/books",
+    "category": "biblioteca",
+    "sub": "Estándar",
+    "note": "Ciencias exactas, biología, ciencias de la salud, ciencias sociales y humanidades",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "biblioteca-abierta-b66c",
+    "name": "Biblioteca Abierta",
+    "url": "https://openlibrary.org",
+    "category": "biblioteca",
+    "note": "Archive; descarga disponible en ocasiones .pdf .epub .txt",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "the-eye-801a",
+    "name": "The Eye",
+    "url": "https://the-eye.eu/",
+    "category": "biblioteca",
+    "note": "Archivado de diversos datos digitales (documentos, software, entre otros)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "biblioteca-z-libros-1-9df7",
+    "name": "Biblioteca Z - Libros 1",
+    "url": "http://bookszlibb74ugqojhzhg2a63w5i2atv5bqarulgczawnbmsb6s6qead.onion/",
+    "category": "biblioteca",
+    "note": ", , entre otros",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "ebiblioteca-c53f",
+    "name": "EBiblioteca",
+    "url": "https://ebiblioteca.org/",
+    "category": "biblioteca",
+    "note": "Terceros (mundofile, entre otros) .epub .doc .pdf",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "proyecto-gutenberg-bd95",
+    "name": "Proyecto Gutenberg",
+    "url": "https://www.gutenberg.org/",
+    "category": "biblioteca",
+    "note": "(Alrededor de 60000) General y variado, disponible en varios idiomas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "elejendr-a-828e",
+    "name": "Elejendría",
+    "url": "https://www.elejandria.com/",
+    "category": "biblioteca",
+    "note": "(863) Libros en dominio público (ficción y no ficción)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "standard-ebooks-a1e0",
+    "name": "Standard Ebooks",
+    "url": "https://standardebooks.org/",
+    "category": "biblioteca",
+    "note": "(335) Libros revisados del Proyecto Gutenberg y otros",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "bookfi-1-duda-c92e",
+    "name": "BookFi 1 Duda",
+    "url": "http://en.bookfi.net/",
+    "category": "biblioteca",
+    "note": "Propio .pdf .djvu .epub",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "semantic-scholar-b220",
+    "name": "Semantic Scholar",
+    "url": "https://www.semanticscholar.org/",
+    "category": "biblioteca",
+    "sub": "Academia",
+    "note": "Artículos científicos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "scihub-1-da09",
+    "name": "SciHub 1",
+    "url": "https://sci-hub.tw/",
+    "category": "biblioteca",
+    "sub": "Academia",
+    "note": "Artículos científicos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "biblioteca-g-nesis-1-2-630d",
+    "name": "Biblioteca Génesis 1 2",
+    "url": "http://libgen.lc/",
+    "category": "biblioteca",
+    "sub": "Academia",
+    "note": "Libros universitarios, artículos científicos, ficción, cómics y revistas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "mit-press-journals-b25b",
+    "name": "MIT Press Journals",
+    "url": "https://www.mitpressjournals.org/action/showPublications",
+    "category": "biblioteca",
+    "sub": "Academia",
+    "note": "Colección completa de publicaciones del MIT",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "mit-press-books-5052",
+    "name": "MIT Press Books",
+    "url": "https://direct.mit.edu/books",
+    "category": "biblioteca",
+    "sub": "Academia",
+    "note": "Libros publicados por MIT Press",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "ust-digital-library-b8d7",
+    "name": "UST Digital Library",
+    "url": "http://digitallibrary.ust.edu.ph/",
+    "category": "biblioteca",
+    "sub": "Academia",
+    "note": "Biblioteca digital universitaria",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "georgia-tech-math-textbooks-51fc",
+    "name": "Georgia Tech Math Textbooks",
+    "url": "https://textbooks.math.gatech.edu/ila/overview.html",
+    "category": "biblioteca",
+    "sub": "Academia",
+    "note": "Libros de texto de matemáticas de Georgia Tech",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "judy-records-2b9c",
+    "name": "Judy Records",
+    "url": "https://www.judyrecords.com/",
+    "category": "biblioteca",
+    "sub": "Academia",
+    "note": "Búsqueda de registros de casos judiciales en Estados Unidos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "biblioteca-z-art-culos-833c",
+    "name": "Biblioteca Z - Artículos",
+    "url": "http://articles24t2d47kb6rbabobokvrnymh2smkleosntcu6qxou6sxewyd.onion/",
+    "category": "biblioteca",
+    "sub": "Academia",
+    "note": ", , entre otros",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "biblioteca-digital-de-la-libertad-8ece",
+    "name": "Biblioteca Digital de la Libertad",
+    "url": "https://oll.libertyfund.org/",
+    "category": "biblioteca",
+    "note": "Obras sobre libertad individual y mercado libre",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "textos-modernos-tempranos-e0e6",
+    "name": "Textos modernos tempranos",
+    "url": "https://earlymoderntexts.com/",
+    "category": "biblioteca",
+    "note": "Obras de filosofía moderna temprana",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "textos-cristianos-tempranos-a743",
+    "name": "Textos cristianos tempranos",
+    "url": "http://earlychristianwritings.com/",
+    "category": "biblioteca",
+    "note": "Escrituras cristianas tempranas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "biblioteca-de-libretas-de-notas-7d43",
+    "name": "Biblioteca de Libretas de Notas",
+    "url": "https://www.exercisebookarchive.org/",
+    "category": "biblioteca",
+    "note": "Libretas de notas de alumnos de distintos lugares y épocas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "coderprog-1d1c",
+    "name": "CoderProg",
+    "url": "https://coderprog.com/",
+    "category": "biblioteca",
+    "sub": "Informática",
+    "note": "Libros de programación (9295) y videos de cursos (4900)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "forcoder-c8e7",
+    "name": "forcoder",
+    "url": "https://forcoder.su/",
+    "category": "biblioteca",
+    "sub": "Informática",
+    "note": "Libros de programación (8590) y videos de cursos (4990)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "all-it-books-7e26",
+    "name": "All IT Books",
+    "url": "https://www.allitebooks.org/",
+    "category": "biblioteca",
+    "sub": "Informática",
+    "note": "Informática (desarrollo web, administración, seguridad, entre otros) (8500)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "openlibra-licencia-libre-b6e4",
+    "name": "OpenLibra Licencia libre",
+    "url": "https://openlibra.com/en/collection",
+    "category": "biblioteca",
+    "sub": "Informática",
+    "note": "Desarrollo web, ciencia y entretenimiento (+3000)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "crafting-interpreters-1e50",
+    "name": "Crafting Interpreters",
+    "url": "http://craftinginterpreters.com/introduction.html",
+    "category": "biblioteca",
+    "sub": "Informática",
+    "note": "Libro sobre creación de lenguajes de programación",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "c-mics-en-l-nea-ru-8807",
+    "name": "Cómics en línea RU",
+    "url": "https://readcomicsonline.ru/",
+    "category": "biblioteca",
+    "note": "Grande",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "c-mic-extra-1c03",
+    "name": "Cómic Extra",
+    "url": "https://www.comicextra.com/",
+    "category": "biblioteca",
+    "note": "Mediano-grande",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "mangadex-636c",
+    "name": "Mangadex",
+    "url": "https://www.mangadex.org/",
+    "category": "biblioteca",
+    "sub": "Manga",
+    "note": "Manga y algunos cómics web",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "tumangaonline-dcdd",
+    "name": "TuMangaOnline",
+    "url": "https://tmofans.com/",
+    "category": "biblioteca",
+    "sub": "Manga",
+    "note": "Manga, manhua y doujinshi",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "comick-5724",
+    "name": "ComicK",
+    "url": "https://comick.fun/",
+    "category": "biblioteca",
+    "sub": "Manga",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "toonily-2d08",
+    "name": "Toonily",
+    "url": "https://toonily.com/",
+    "category": "biblioteca",
+    "sub": "Manga",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "mangazuki-a6d0",
+    "name": "Mangazuki",
+    "url": "https://raws.mangazuki.co/",
+    "category": "biblioteca",
+    "sub": "Manga",
+    "note": "raw",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "pdfmagazinesclub-f8d7",
+    "name": "pdfmagazinesclub",
+    "url": "https://pdfmagazines.club/",
+    "category": "biblioteca",
+    "note": "Noticias, ciencia ,salud, entretenimiento, ocio, entre otros",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "magazinelib-6829",
+    "name": "MagazineLib",
+    "url": "https://magazinelib.com/",
+    "category": "biblioteca",
+    "note": "Noticias, ciencia, salud, entretenimiento, entre otros",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "downmagaz-668f",
+    "name": "DownMagaz",
+    "url": "https://downmagaz.com/",
+    "category": "biblioteca",
+    "note": "Entretenimiento, ciencia, economía, salud, política, ocio, entre otros",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "pdf-giant-varios-idiomas-919c",
+    "name": "PDF Giant varios idiomas",
+    "url": "http://pdf-giant.com/",
+    "category": "biblioteca",
+    "note": "Noticias, ciencia, salud, entretenimiento, ocio, entre otros",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "flag-cn-mntp-174d",
+    "name": "flag-cn: mntp",
+    "url": "https://www.mntp01.com/",
+    "category": "biblioteca",
+    "sub": "Producción china",
+    "note": "Xiuren, UGirl, TuiGirl, TouTiao, Rosi",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "flag-cn-lemon-pic-4636",
+    "name": "flag-cn: Lemon Pic",
+    "url": "https://www.lmmpic.com/%e6%9f%a0%e6%aa%ac%e5%9b%be%e5%ba%93.html",
+    "category": "biblioteca",
+    "sub": "Producción china",
+    "note": "Xiuren, UGirl, PlayboyAsia, Candy, XiaoYu, Mfstar,+",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "nudegirls4u-0376",
+    "name": "NudeGirls4U",
+    "url": "https://nudegirls4u.com/",
+    "category": "biblioteca",
+    "sub": "Producción china",
+    "note": "Xiuren, TuiGirl, MyGirl, MiiTao,+",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "cnsexy-1cb8",
+    "name": "CNSexy",
+    "url": "https://cnsexy.top/",
+    "category": "biblioteca",
+    "sub": "Producción china",
+    "note": "Muchos meses y sin actualizaciones desde diciembre",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "uutu-dc4e",
+    "name": "uutu",
+    "url": "http://www.uutu.me/",
+    "category": "biblioteca",
+    "sub": "Producción china",
+    "note": "Xiuren, IMiss, HuaYang, Youmi, Mfstar, MyGirl,+",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "flag-cn-mm131-40eb",
+    "name": "flag-cn: mm131",
+    "url": "https://www.mm131.net/",
+    "category": "biblioteca",
+    "sub": "Producción china",
+    "note": "XingGan, QingChun, Chemo, Qipao, MingXing, +",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "flag-cn-mziba-pago-1b58",
+    "name": "flag-cn: mziba pago",
+    "url": "https://www.mziba.cc/",
+    "category": "biblioteca",
+    "sub": "Producción china",
+    "note": "Xiuren, uGirl, YouMei, Huayang, PDL, Youmi, MyGirl, +",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "filepursuit-f600",
+    "name": "FilePursuit",
+    "url": "https://filepursuit.com/",
+    "category": "busqueda",
+    "note": "[EN] Motor de búsqueda con su propio indizador web.. Búsqueda por categorías en directorios públicos.. Navegar manualmente directorios públicos.. Filtro…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "filemasta-a002",
+    "name": "FileMasta",
+    "url": "https://ohhsodead.github.io/FileMasta/",
+    "category": "busqueda",
+    "note": "[EN] Búsqueda de enlaces directos gracias a od-database: Video, Música, Libros, Software, Videojuegos, Subtítulos, entre otros",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "what-in-the-world-5a9e",
+    "name": "What in the World",
+    "url": "https://whatintheworld.xyz/",
+    "category": "busqueda",
+    "note": "[EN] Búsqueda de Google Drive, libros y otros contenidos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "watch-all-you-want-2c68",
+    "name": "Watch All You Want",
+    "url": "https://watchallyouwant.com/",
+    "category": "busqueda",
+    "note": "[EN] Búsqueda de video",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "filechef-6cbd",
+    "name": "FileChef",
+    "url": "https://filechef.com/",
+    "category": "busqueda",
+    "sub": "Google",
+    "note": "[EN] Series de televisión, películas y videos.. Libros.. Música.. Software y videojuegos.. Imágenes.. Entre otros",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "abifog-open-directory-search-tool-0fa3",
+    "name": "Abifog Open Directory Search Tool",
+    "url": "https://opendirsearch.abifog.com/",
+    "category": "busqueda",
+    "sub": "Google",
+    "note": "[EN] Videos, audios, libros, imágenes, archivos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "eye-of-justice-747e",
+    "name": "Eye of Justice",
+    "url": "https://www.eyeofjustice.com/od/",
+    "category": "busqueda",
+    "sub": "Google",
+    "note": "[EN] Videos, audios, libros, imágenes, software, videojuegos, comprimidos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "nmhdds-832f",
+    "name": "NMHDDS",
+    "url": "https://doyou.needmorehdd.space/",
+    "category": "busqueda",
+    "sub": "Google",
+    "note": "[EN] Series de televisión, películas y videos.. Libros.. Música.. Software y videojuegos.. Imágenes.. ISO/DMG",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "lumpysoft-e071",
+    "name": "Lumpysoft",
+    "url": "https://lumpysoft.com/",
+    "category": "busqueda",
+    "sub": "Google",
+    "note": "[EN] Videos, audios, libros, imágenes, software, videojuegos, comprimidos.. Código abierto en GitHub",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "lendx-3b0c",
+    "name": "LENDX",
+    "url": "https://lendx.org/",
+    "category": "busqueda",
+    "sub": "Google",
+    "note": "[EN] Libros, videos, audios, software, imágenes, FTP",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "od-search-cb44",
+    "name": "OD-Search",
+    "url": "https://github.com/kevgk/OD-Search",
+    "category": "busqueda",
+    "note": "[EN] Extensión para Firefox.. No servicios de terceros.. No depende de servidores de terceros.. No publicidad.. Filtros por tiempo y exclusión de…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "open-directory-finder-e119",
+    "name": "Open Directory Finder",
+    "url": "https://ewasion.github.io/opendirectory-finder/",
+    "category": "busqueda",
+    "note": "[EN] Aplicación web.. Series de televisión, películas y videos.. Libros.. Música.. Software y videojuegos.. Imágenes.. Entre otros.. Motores: Google…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "libgen-84fb",
+    "name": "LibGen",
+    "url": "https://libgen.me/",
+    "category": "busqueda",
+    "note": "[EN] Metabuscador de libros, artículos científicos y cómics en varios idiomas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "medco-1602",
+    "name": "Medco",
+    "url": "https://medco.io/",
+    "category": "busqueda",
+    "note": "[EN] Metabuscador de contenido médico",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "nasa-technical-reports-server-226b",
+    "name": "NASA Technical Reports Server",
+    "url": "https://ntrs.nasa.gov/search.jsp",
+    "category": "busqueda",
+    "note": "[EN] Búsqueda de documentos en varias colecciones de la NASA",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "course-hunter-83a8",
+    "name": "Course Hunter",
+    "url": "https://coursehunter.org/",
+    "category": "busqueda",
+    "note": "[EN] Cursos y clases de pago y gratuitas de distintos institutos y universidades.. Lista de recursos de aprendizaje en la web",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "indizador-de-napalm-cacc",
+    "name": "Indizador de NAPALM",
+    "url": "https://www.searchftps.net/",
+    "category": "busqueda",
+    "note": "[EN] Búsqueda de servidores FTP a través de Google",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "ndice-abierto-de-mamont-fac7",
+    "name": "Índice abierto de Mamont",
+    "url": "https://www.mmnt.net/",
+    "category": "busqueda",
+    "note": "[EN] Búsqueda de servidores FTP a través de Google",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "google-news-archive-a05a",
+    "name": "Google News Archive",
+    "url": "https://news.google.com/newspapers",
+    "category": "busqueda",
+    "note": "[EN] Archivo de periódicos históricos de Google",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "newspapers-com-7e38",
+    "name": "Newspapers.com",
+    "url": "https://newspapers.com/",
+    "category": "busqueda",
+    "note": "[EN] Archivo de periódicos históricos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "newspapers-archives-indexes-90ec",
+    "name": "Newspapers Archives & Indexes",
+    "url": "https://www.loc.gov/rr/news/oltitles.html",
+    "category": "busqueda",
+    "note": "[EN] Índice de archivos de periódicos de la Biblioteca del Congreso",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "arxivist-0f0a",
+    "name": "Arxivist",
+    "url": "https://arxivist.com/",
+    "category": "busqueda",
+    "note": "[EN] Acceso a artículos académicos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "undermind-ai-1e54",
+    "name": "Undermind AI",
+    "url": "https://www.undermind.ai/home/",
+    "category": "busqueda",
+    "note": "[EN] Búsqueda de artículos científicos usando IA",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "wutsearch-5707",
+    "name": "Wutsearch",
+    "url": "https://wutsearch.com/",
+    "category": "busqueda",
+    "note": "[EN] Metabuscador que lanza consultas en múltiples motores",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "oldest-search-bedb",
+    "name": "Oldest Search",
+    "url": "https://www.oldestsearch.com/",
+    "category": "busqueda",
+    "note": "[EN] Busca los resultados más antiguos de Google",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "vampire69-blog-6417",
+    "name": "Vampire69 Blog",
+    "url": "https://www.vampire69blog.com/",
+    "category": "busqueda",
+    "note": "[EN] Lista de modelos posiblemente encontrados mediante búsqueda inversa",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "picuki-7835",
+    "name": "Picuki",
+    "url": "https://www.picuki.com/",
+    "category": "busqueda",
+    "note": "[EN] Visor y RSS para perfiles de Instagram",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "weird-old-book-finder-ff62",
+    "name": "Weird Old Book Finder",
+    "url": "https://weird-old-book-finder.glitch.me/",
+    "category": "busqueda",
+    "note": "[EN] Encuentra libros antiguos y raros",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "get-the-font-b7c5",
+    "name": "Get the Font",
+    "url": "https://www.getthefont.com/",
+    "category": "busqueda",
+    "note": "[EN] Buscador de tipografías en GitHub",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "mit-opencourseware-fb50",
+    "name": "MIT OpenCourseWare",
+    "url": "https://www.youtube.com/user/MIT",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "michel-van-biezen-6c26",
+    "name": "Michel van Biezen",
+    "url": "https://www.youtube.com/c/MichelvanBiezen/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Física (desde Física General hasta relatividad y mecánica cuántica), Astronomía, química, matemática (desde álgebra hasta Cálculo III) e ingeniería",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "yalecourses-3ccf",
+    "name": "YaleCourses",
+    "url": "https://www.youtube.com/user/YaleCourses/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "nptelhrd-8358",
+    "name": "nptelhrd",
+    "url": "https://www.youtube.com/c/iit/playlists",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Medio pesadito, pero tiene temas avanzados o específicos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "blackpenredpen-b8ba",
+    "name": "blackpenredpen",
+    "url": "https://www.youtube.com/user/blackpenredpen",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Cálculo I, II y quizá III",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "professor-leonard-2dcc",
+    "name": "Professor Leonard",
+    "url": "https://www.youtube.com/user/professorleonard57",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Precálculo (álgebra, trigonometría), Cálculo I, II, III, ecuaciones diferenciales, estadística",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "aleph-0-1d6e",
+    "name": "Aleph 0",
+    "url": "https://www.youtube.com/c/Aleph0/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "3b1b-7dcb",
+    "name": "3b1b",
+    "url": "https://www.youtube.com/c/3blue1brown/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "dr-peyam-show-21bf",
+    "name": "Dr Peyam Show",
+    "url": "https://www.youtube.com/c/DrPeyam/about",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Cálculo I, II, III",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "linda-green-1c10",
+    "name": "Linda Green",
+    "url": "https://www.youtube.com/channel/UCkyLJh6hQS1TlhUZxOMjTFw/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Álgebra, Álgebra Lineal, Precálculo, Cálculo I, II, III, Topología",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "bill-kinney-9af6",
+    "name": "Bill Kinney",
+    "url": "https://www.youtube.com/c/billkinneymath/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Análisis real, álgebra abstracta, ecuaciones diferenciales, álgebra lineal, cálculo multivariable, uso de Mathematica",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "mu-prime-math-4107",
+    "name": "Mu Prime Math",
+    "url": "https://www.youtube.com/c/MuPrimeMath/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Teoría de grupos, transformada de Laplace, aritmética modula, relatividad especial, ecuaciones diferenciales, cálculo y álgebra lineal",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "1a-con-berni-cd13",
+    "name": "1a con Berni",
+    "url": "https://www.youtube.com/c/1aconBerni",
+    "category": "canales",
+    "sub": "Español",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "el-traductor-de-ingenier-a-49bd",
+    "name": "El traductor de ingeniería",
+    "url": "https://www.youtube.com/c/ElTraductordeIngenier%C3%ADa/",
+    "category": "canales",
+    "sub": "Español",
+    "note": "Aritmética, Álgebra elemental, geometría analítica, Cálculo I",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "dalpmaths-077a",
+    "name": "DalpMaths",
+    "url": "https://www.youtube.com/c/DalpMaths/playlists",
+    "category": "canales",
+    "sub": "Español",
+    "note": "Matemática Básica, Álgebra Lineal, Ecuaciones diferenciales parciales y ordinarias, análisis vectorial, teoría de grupos, espacios topológicos…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "welch-labs-57d3",
+    "name": "Welch Labs",
+    "url": "https://www.youtube.com/c/WelchLabsVideo/",
+    "category": "canales",
+    "sub": "Español",
+    "note": "Números imaginarios",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "calcucm-c769",
+    "name": "CalcuCM",
+    "url": "https://www.youtube.com/channel/UCFTxCvN0ck8Yy-2X1ioRKzA/playlists",
+    "category": "canales",
+    "sub": "Español",
+    "note": "Problemas resueltos de álgebra y ecuaciones diferenciales. Tómalo a modo de introducción",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "mate-cbc-d388",
+    "name": "Mate & CBC",
+    "url": "https://www.youtube.com/channel/UCwqteIzpGiy1dytN7NJzmUg/",
+    "category": "canales",
+    "sub": "Español",
+    "note": "Álgebra I (vectorial, polinomios, complejos), Análisis Matemático (series, cálculo integral, métodos de integración, polinomio de Taylor, derivada…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "math-rocks-bd9b",
+    "name": "Math Rocks",
+    "url": "https://www.youtube.com/c/MathRocks/",
+    "category": "canales",
+    "sub": "Español",
+    "note": "Álgebra Lineal, Cálculo tensorial, análisis real, fourier, variable compleja, cálculo vectorial y multivariado, ecuaciones diferenciales",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "physics-with-elliot-1298",
+    "name": "Physics with Elliot",
+    "url": "https://www.youtube.com/c/PhysicswithElliot",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Mecánica Clásica",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "tonya-coffey-401b",
+    "name": "Tonya Coffey",
+    "url": "https://www.youtube.com/channel/UC8D8ZAJvULlIVI3kYowlfhw/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Física General, Termodinámica, física moderna I y II, ciencia de materiales",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "adam-beatty-262d",
+    "name": "Adam Beatty",
+    "url": "https://www.youtube.com/user/youspinmerightrounds",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "classical-mechanics-videos-661d",
+    "name": "Classical Mechanics Videos",
+    "url": "https://www.youtube.com/channel/UC3WVcp5UG2YDybF6lKW9Yog/videos",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "real-physics-e9db",
+    "name": "Real Physics",
+    "url": "https://www.youtube.com/user/jg394",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Electrodinámica, Termodinámica, Python",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "f-sica-exactas-uba-0e16",
+    "name": "Física Exactas UBA",
+    "url": "https://www.youtube.com/c/F%C3%ADsicaExactasUBA/",
+    "category": "canales",
+    "sub": "Español",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "cesar-antonio-izquierdo-merlo-b280",
+    "name": "Cesar Antonio Izquierdo Merlo",
+    "url": "https://www.youtube.com/user/IzquierdoCesar/videos",
+    "category": "canales",
+    "sub": "Español",
+    "note": "Física General, Electricidad y Magnetismo",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "rentov-6af7",
+    "name": "rentov",
+    "url": "https://www.youtube.com/c/rentov/",
+    "category": "canales",
+    "sub": "Español",
+    "note": "Álgebra Lineal, Óptica, Mecánica Clásica I, Mecánica Cuántica, Física Matemática II y III, Física de Altas Energías, Métodos matemáticos para físicos…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "javier-garc-a-ab6a",
+    "name": "Javier García",
+    "url": "https://www.youtube.com/c/JavierGarcia110/",
+    "category": "canales",
+    "sub": "Español",
+    "note": "Mecánica teórica, teoría cuántica de campos, relatividad general, mecánica cuántica",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "matharg-f16b",
+    "name": "MathArg",
+    "url": "https://www.youtube.com/c/MathArg/",
+    "category": "canales",
+    "sub": "Español",
+    "note": "Electromagnetismo, Relatividad especial, introducción al cálculo, a la mecánica clásica, cuántica",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "kathy-loves-physics-history-1495",
+    "name": "Kathy Loves Physics & History",
+    "url": "https://www.youtube.com/c/KathyLovesPhysicsHistory/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "eventos históricos alrededor de la física",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "moderndaymath-57e8",
+    "name": "moderndaymath",
+    "url": "https://www.youtube.com/c/moderndaymath/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "historia de matemáticos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "oversimplified-4b05",
+    "name": "OverSimplified",
+    "url": "https://www.youtube.com/user/Webzwithaz",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "historia general",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "usefulcharts-6872",
+    "name": "UsefulCharts",
+    "url": "https://www.youtube.com/c/UsefulCharts/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "historia general",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "smarthistory-827b",
+    "name": "SmartHistory",
+    "url": "https://www.youtube.com/user/smarthistoryvideos",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "historia universal",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "pero-esa-es-otra-historia-2951",
+    "name": "Pero esa es otra historia",
+    "url": "https://www.youtube.com/c/PeroesoesotraHistoria/",
+    "category": "canales",
+    "sub": "Español",
+    "note": "Historia universal",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "blender-guru-ba9f",
+    "name": "Blender Guru",
+    "url": "https://www.youtube.com/user/AndrewPPrice",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "antroporama-e178",
+    "name": "Antroporama",
+    "url": "https://www.youtube.com/c/AntroporamaDivulgacion/",
+    "category": "canales",
+    "sub": "Español",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "studiobinder-a066",
+    "name": "StudioBinder",
+    "url": "https://www.youtube.com/c/StudioBinder/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "flipyourlearning-8a39",
+    "name": "FlipYourLearning",
+    "url": "https://www.youtube.com/c/FlipYourLearning/",
+    "category": "canales",
+    "sub": "Español",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "freecodecamp-org-4384",
+    "name": "freeCodeCamp.org",
+    "url": "https://www.youtube.com/c/Freecodecamp/videos",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "múltiples lenguajes, especialmente enfocado en desarrollo web",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "networkchuck-04e8",
+    "name": "NetworkChuck",
+    "url": "https://www.youtube.com/user/NetworkChuck",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "hacking ético",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "liveoverflow-ca7a",
+    "name": "LiveOverflow",
+    "url": "https://www.youtube.com/c/LiveOverflow/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Exploits",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "python-club-for-physicists-1d14",
+    "name": "Python Club for Physicists",
+    "url": "https://www.youtube.com/channel/UCze8vzQLcplutz0nWDNjFCA/",
+    "category": "canales",
+    "sub": "Español",
+    "note": "Python enfocado a física",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "pelado-nerd-134a",
+    "name": "Pelado Nerd",
+    "url": "https://www.youtube.com/c/PeladoNerd/",
+    "category": "canales",
+    "sub": "Español",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "religionforbreakfast-2206",
+    "name": "ReligionforBreakfast",
+    "url": "https://www.youtube.com/c/ReligionForBreakfast/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "bart-d-ehrman-1a35",
+    "name": "Bart D. Ehrman",
+    "url": "https://www.youtube.com/c/bartdehrman/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Cristianismo",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "darin-mcnabb-3505",
+    "name": "Darin McNabb",
+    "url": "https://www.youtube.com/user/darinmex",
+    "category": "canales",
+    "sub": "Español",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "ernesto-castro-8711",
+    "name": "Ernesto Castro",
+    "url": "https://www.youtube.com/user/holamellamololillo",
+    "category": "canales",
+    "sub": "Español",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "jes-s-g-maestro-209e",
+    "name": "Jesús G. Maestro",
+    "url": "https://www.youtube.com/c/Jes%C3%BAsGMaestro/",
+    "category": "canales",
+    "sub": "Español",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "web-of-stories-288d",
+    "name": "Web of Stories",
+    "url": "https://www.youtube.com/user/webofstories",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "científicos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "lex-fridman-9ce8",
+    "name": "Lex Fridman",
+    "url": "https://www.youtube.com/c/lexfridman",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "matemáticas, inteligencia artificial",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "machine-learning-street-talk-86c6",
+    "name": "Machine Learning Street Talk",
+    "url": "https://www.youtube.com/c/MachineLearningStreetTalk/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Machine learning",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "lemmino-34fe",
+    "name": "LEMMiNO",
+    "url": "https://www.youtube.com/user/Top10Memes",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Documentales bien hechos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "internet-historian-2560",
+    "name": "Internet Historian",
+    "url": "https://www.youtube.com/c/InternetHistorian/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "captain-disillusion-bef8",
+    "name": "Captain Disillusion",
+    "url": "https://www.youtube.com/user/CaptainDisillusion",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "VFX y escepticismo",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "vfx-239e",
+    "name": "VFX",
+    "url": "https://www.youtube.com/c/mrdodobird/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "dogen-3e42",
+    "name": "Dogen",
+    "url": "https://www.youtube.com/user/Dogen",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Lenguaje japonés",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "mattias-pilhede-f065",
+    "name": "Mattias Pilhede",
+    "url": "https://www.youtube.com/user/MattPilh",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "animaciones cortas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "joma-tech-d679",
+    "name": "Joma Tech",
+    "url": "https://www.youtube.com/c/JomaOppa/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Alrededor de programación",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "y-combinator-83b2",
+    "name": "Y Combinator",
+    "url": "https://www.youtube.com/c/ycombinator/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "startups",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "techaltar-feb3",
+    "name": "TechAltar",
+    "url": "https://www.youtube.com/c/TechAltar/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Desde una perspectiva económica",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "wendover-productions-5a39",
+    "name": "Wendover Productions",
+    "url": "https://www.youtube.com/c/Wendoverproductions/",
+    "category": "canales",
+    "sub": "Inglés",
+    "note": "Desde una perspectiva económica",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "tv-per-d755",
+    "name": "TV Perú",
+    "url": "http://www.tvperu.gob.pe/",
+    "category": "canales",
+    "note": "televisión pública peruana",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "radio-nacional-8e88",
+    "name": "Radio Nacional",
+    "url": "http://www.radionacional.com.pe/",
+    "category": "canales",
+    "note": "radio pública peruana",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "canal-ipe-0769",
+    "name": "Canal IPE",
+    "url": "http://www.canalipe.tv/",
+    "category": "canales",
+    "note": "canal educativo peruano",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "funimation-f708",
+    "name": "Funimation",
+    "url": "http://www.funimation.com/",
+    "category": "canales",
+    "note": "streaming de anime y distribución de DVD/Blu-ray",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "visualpolitik-e159",
+    "name": "VisualPolitik",
+    "url": "https://www.youtube.com/c/VisualPolitikTV",
+    "category": "canales",
+    "sub": "Español",
+    "note": "geopolítica",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "slide-bfd0",
+    "name": "slide",
+    "url": "https://slider.kz/",
+    "category": "discoteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "vkmusic-5001",
+    "name": "VKMusic",
+    "url": "https://denr01.com/vkmusic/",
+    "category": "discoteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "audionautix-f747",
+    "name": "Audionautix",
+    "url": "https://audionautix.com/",
+    "category": "discoteca",
+    "note": "Temas musicales libre de uso producida por Jason Shaw",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "ccmixter-0212",
+    "name": "ccMixter",
+    "url": "http://dig.ccmixter.org/",
+    "category": "discoteca",
+    "note": "Música y temas musicales libre de uso",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "musopen-b66e",
+    "name": "Musopen",
+    "url": "https://musopen.org/music/",
+    "category": "discoteca",
+    "note": "Por ambiente, licencia, época, puntuación y duración",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "hikari-no-akari-ost-4468",
+    "name": "Hikari no Akari OST",
+    "url": "https://hikarinoakariost.info/",
+    "category": "discoteca",
+    "note": "Google Drive . Mega . 1fichier",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "video-game-music-fb14",
+    "name": "Video Game Music",
+    "url": "https://downloads.khinsider.com/",
+    "category": "discoteca",
+    "note": "Banda sonora de videojuegos de ordenador y consolas relativamente modernas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "zophar-s-domain-0623",
+    "name": "Zophar's Domain",
+    "url": "https://www.zophar.net/music/popular",
+    "category": "discoteca",
+    "note": "Banda sonora de videojuegos de consolas antiguas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "retrowave-radio-d738",
+    "name": "Retrowave Radio",
+    "url": "https://retrowave.ru/",
+    "category": "discoteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "code-radio-ec4e",
+    "name": "Code Radio",
+    "url": "https://coderadio.freecodecamp.org/",
+    "category": "discoteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "hype-machine-0d64",
+    "name": "Hype Machine",
+    "url": "https://hypem.com/latest",
+    "category": "discoteca",
+    "note": "bandas independientes",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "sfx-cellar-accusonus-4bd0",
+    "name": "SFX Cellar Accusonus",
+    "url": "https://sfxcellar.accusonus.com/free-sound-effects",
+    "category": "discoteca",
+    "sub": "Efectos de sonido",
+    "note": "Efectos de sonido gratuitos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "music-for-video-5085",
+    "name": "Music for Video",
+    "url": "https://music-for-video.com/blog/free-sound-effects-for-videomakers",
+    "category": "discoteca",
+    "sub": "Efectos de sonido",
+    "note": "Efectos de sonido gratuitos para videomakers",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "sweet-sound-effects-9c4a",
+    "name": "Sweet Sound Effects",
+    "url": "http://sweetsoundeffects.com/",
+    "category": "discoteca",
+    "sub": "Efectos de sonido",
+    "note": "Colección completa de SFX gratuitos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "sonniss-game-audio-gdc-1fdd",
+    "name": "Sonniss Game Audio GDC",
+    "url": "https://sonniss.com/gameaudiogdc",
+    "category": "discoteca",
+    "sub": "Efectos de sonido",
+    "note": "Recursos de audio para videojuegos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "soundbible-04ee",
+    "name": "SoundBible",
+    "url": "https://soundbible.com/",
+    "category": "discoteca",
+    "sub": "Efectos de sonido",
+    "note": "Efectos de sonido gratuitos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "listennotes-1744",
+    "name": "ListenNotes",
+    "url": "https://www.listennotes.com/",
+    "category": "discoteca",
+    "note": "Busca y encuentra podcasts",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "pixabay-music-6647",
+    "name": "Pixabay Music",
+    "url": "https://pixabay.com/music/",
+    "category": "discoteca",
+    "note": "Música libre de regalías",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "david-byrne-radio-9613",
+    "name": "David Byrne Radio",
+    "url": "http://davidbyrne.com/radio#filter=all&sortby=date:desc",
+    "category": "discoteca",
+    "note": "Lista de canciones seleccionadas por David Byrne",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "jamps-discograf-as-f2dc",
+    "name": "Jamps Discografías",
+    "url": "http://jamps.com.ar/foro/portal.php",
+    "category": "discoteca",
+    "note": "Foro de discografías",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "finsweet-lottieflow-5434",
+    "name": "Finsweet LottieFlow",
+    "url": "https://www.finsweet.com/lottieflow/",
+    "category": "diseno",
+    "note": "Animaciones gratuitas y simples para iconos",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "lottiefiles-59d1",
+    "name": "LottieFiles",
+    "url": "https://lottiefiles.com/",
+    "category": "diseno",
+    "note": "Animaciones de objetos usando CSS",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "brush-ninja-8566",
+    "name": "Brush.ninja",
+    "url": "https://brush.ninja/",
+    "category": "diseno",
+    "note": "Creación de animaciones frame a frame y GIFs",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "unicons-c819",
+    "name": "Unicons",
+    "url": "https://iconscout.com/unicons",
+    "category": "diseno",
+    "note": "Iconos de línea, versión gratuita disponible",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "storyset-12e6",
+    "name": "Storyset",
+    "url": "https://storyset.com/",
+    "category": "diseno",
+    "note": "Ilustraciones gratuitas",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "icons8-illustrations-64d5",
+    "name": "Icons8 Illustrations",
+    "url": "https://icons8.com/illustrations",
+    "category": "diseno",
+    "note": "Vectores 3D e ilustraciones gratuitas",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "getillustrations-5694",
+    "name": "GetIllustrations",
+    "url": "https://www.getillustrations.com/",
+    "category": "diseno",
+    "note": "Ideas de ilustraciones (premium)",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "visme-templates-a008",
+    "name": "Visme Templates",
+    "url": "https://www.visme.co/templates/videos/",
+    "category": "diseno",
+    "note": "Plantillas para videos, presentaciones, etc",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "fontkey-acab",
+    "name": "Fontkey",
+    "url": "https://www.fontkey.design/",
+    "category": "diseno",
+    "note": "Explorador de tipografías",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "fontspark-3836",
+    "name": "FontSpark",
+    "url": "https://fontspark.app/",
+    "category": "diseno",
+    "note": "Generador de tipografías para proyectos",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "nodesign-bf03",
+    "name": "Nodesign",
+    "url": "https://nodesign.dev/",
+    "category": "diseno",
+    "note": "Recursos de diseño sin necesidad de conocimientos técnicos",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "nippon-colors-4cb5",
+    "name": "Nippon Colors",
+    "url": "https://nipponcolors.com/",
+    "category": "diseno",
+    "note": "Paleta de colores japoneses tradicionales",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "almacenamiento-ilimitado-en-google-drive-56ca",
+    "name": "Almacenamiento ilimitado en Google Drive",
+    "url": "https://github.com/stewartmcgown/uds",
+    "category": "herramientas",
+    "note": "Almacena ilimitadamente en Google Drive a través de Google Docs.. Descarga cualquier archivo almacenado.. Separa archivos binarios en Google Docs con…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "bitwarden-1cb3",
+    "name": "Bitwarden",
+    "url": "https://bitwarden.com/",
+    "category": "herramientas",
+    "note": "Extensiones para navegadores (Chrome, Firefox, Safari, Vivaldi, Opera, Brave, Edge, Tor). Aplicación web. Windows, macOS, Linux",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "filebot-de-pago-06f9",
+    "name": "Filebot De pago",
+    "url": "https://www.filebot.net/",
+    "category": "herramientas",
+    "note": "Organizar y renombrar películas y series de televisión:. Información de TheTVDB, AniDB o TVmaze.. Revertir al nombre original usando historial…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "picard-3e31",
+    "name": "Picard",
+    "url": "https://picard.musicbrainz.org/",
+    "category": "herramientas",
+    "note": "Organizar música incluso sin metadatos: a través de huella digital de audio (AcousticID).. Insertar metadatos.. Complementos disponibles",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "ffsubsync-ce88",
+    "name": "FFsubsync",
+    "url": "https://github.com/smacke/ffsubsync",
+    "category": "herramientas",
+    "note": "Reordenar la sincronización de subtítulos.. Interfaz de líneas de comandos.. Escrito en lenguaje Python.. Requerido: FFmpeg, Python",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "netlimiter-3748",
+    "name": "NetLimiter",
+    "url": "https://netlimiter.com/",
+    "category": "herramientas",
+    "note": "Control de tráfico de internet.. Herramienta de monitoreo de internet.. Bloquear conexión a ciertas aplicaciones.. Establecer cuotas límite para…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "uget-b12c",
+    "name": "uGet",
+    "url": "https://ugetdm.com/",
+    "category": "herramientas",
+    "note": "Descarga multiconexión.. Monitoreo del portapapeles.. Descarga y unión del mismo archivo de varios servidores",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "send-anywhere-fb36",
+    "name": "Send Anywhere",
+    "url": "https://send-anywhere.com/",
+    "category": "herramientas",
+    "note": "Transferencia de archivos entre dispositivos",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "offcloud-1260",
+    "name": "Offcloud",
+    "url": "https://offcloud.com/",
+    "category": "herramientas",
+    "note": "Transfiere archivos entre servidores sin descargar",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "1-1-ionos-26f6",
+    "name": "1&1 IONOS",
+    "url": "https://www.1and1.com/domaincheckresult",
+    "category": "herramientas",
+    "sub": "Hosting web",
+    "note": "Registro y gestión de dominios",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "hosting24-e908",
+    "name": "Hosting24",
+    "url": "https://www.hosting24.com/free_domain.php",
+    "category": "herramientas",
+    "sub": "Hosting web",
+    "note": "Dominio gratuito .com, .net, .org",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "biz-nf-2b34",
+    "name": "Biz.nf",
+    "url": "https://www.biz.nf/free-domain.php",
+    "category": "herramientas",
+    "sub": "Hosting web",
+    "note": "Dominio gratuito .com, .net, .org, .eu, .co.nf",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "one-com-34c0",
+    "name": "One.com",
+    "url": "https://www.one.com/es/",
+    "category": "herramientas",
+    "sub": "Hosting web",
+    "note": "Dominios y alojamiento web",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "2freehosting-31fa",
+    "name": "2FreeHosting",
+    "url": "https://www.2freehosting.com/",
+    "category": "herramientas",
+    "sub": "Hosting web",
+    "note": "Hosting gratuito con cPanel, PHP, SSH y MySQL",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "ikoula-40cb",
+    "name": "Ikoula",
+    "url": "https://order.ikoula.com/sign_in.php",
+    "category": "herramientas",
+    "sub": "Hosting web",
+    "note": "Hosting y servicios de cloud",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "shinobi-sandbox-1b47",
+    "name": "Shinobi Sandbox",
+    "url": "http://sandbox.shinobi.jp/manage/",
+    "category": "herramientas",
+    "sub": "Hosting web",
+    "note": "Sandbox japonés para pruebas web",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "fc2-web-05fd",
+    "name": "FC2 Web",
+    "url": "http://web.fc2.com/en/?lang=en",
+    "category": "herramientas",
+    "sub": "Hosting web",
+    "note": "Alojamiento web gratuito (1 GB)",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "x2hosting-8592",
+    "name": "x2hosting",
+    "url": "http://x2hosting.ga/",
+    "category": "herramientas",
+    "sub": "Hosting web",
+    "note": "Hosting gratuito con PHP y MySQL",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "cocos-y-lucas-bcp-6290",
+    "name": "Cocos y Lucas BCP",
+    "url": "https://www.cocosylucasbcp.com/",
+    "category": "herramientas",
+    "note": "Cambio de divisas dólar-sol",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "cambio-seguro-2cee",
+    "name": "Cambio Seguro",
+    "url": "https://cambioseguro.com/",
+    "category": "herramientas",
+    "note": "Plataforma de cambio seguro",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "jet-peru-9204",
+    "name": "Jet Peru",
+    "url": "https://www.jetperu.com.pe/calcula-tus-cambios",
+    "category": "herramientas",
+    "note": "Calcula tus cambios de moneda",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "roam-research-de-pago-gratuito-f77d",
+    "name": "Roam Research De pago Gratuito",
+    "url": "https://roamresearch.com/",
+    "category": "herramientas",
+    "note": "Simple y práctico.. Sincronización de notas.. Posee diversos atajos de teclado",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "manifest-64ea",
+    "name": "Manifest",
+    "url": "https://www.manifest.app/",
+    "category": "herramientas",
+    "note": "Simple y práctico.. Anónimo y \"seguro\" (se almacena en el navegador de forma local).. Modo oscuro disponible",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "boostnote-5a86",
+    "name": "Boostnote",
+    "url": "https://boostnote.io/",
+    "category": "herramientas",
+    "note": "Cuaderno de notas, software libre",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "write-as-6349",
+    "name": "write.as",
+    "url": "https://write.as/",
+    "category": "herramientas",
+    "note": "Simple y práctico.. Permite publicar en varios sitios a la vez: Tumblr, Ghost, Mastodon, Pleroma",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "deepl-de-pago-gratuito-c680",
+    "name": "DeepL De pago Gratuito",
+    "url": "https://www.deepl.com/es/translator",
+    "category": "herramientas",
+    "note": "Lenguajes disponibles incluyen: Inglés, Español, Alemán, Chino, Francés, Portugués, Italiano, Polaco, Ruso, Neerlandés.. La versión gratuita tiene un…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "asciiflow-4b0b",
+    "name": "ASCIIFlow",
+    "url": "https://asciiflow.com",
+    "category": "herramientas",
+    "note": "Crea tablas o cualquier cosa al estilo ASCII",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "image-operations-828c",
+    "name": "Image Operations",
+    "url": "https://imgops.com/",
+    "category": "herramientas",
+    "note": "Pega o sube una imagen o enlace.. También puedes insertar imgops.com/[] para automatizar la búsqueda.. Edición básica de imágenes: Plataforma nativa…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "iqdb-bd41",
+    "name": "iqdb",
+    "url": "https://iqdb.org",
+    "category": "herramientas",
+    "note": "Búsqueda de imágenes de series y películas de animación japonesas, incluyendo historietas japonesas (de adultos también)",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "regex-info-9451",
+    "name": "Regex Info",
+    "url": "http://exif.regex.info/",
+    "category": "herramientas",
+    "note": "EXIF/XMP/GPS.. Miniaturas ocultas.. Datos sobre la ubicación.. Modelo de la cámara.. Fecha, entre otros",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "meta-pics-7283",
+    "name": "Meta Pics",
+    "url": "http://metapicz.com/",
+    "category": "herramientas",
+    "note": "Miniaturas ocultas.. Datos sobre la ubicación.. Modelo de la cámara.. Fecha, entre otros",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "page-headers-98c0",
+    "name": "Page Headers",
+    "url": "https://pageheaders.com/",
+    "category": "herramientas",
+    "note": "Edad del archivo (imagen).. Tipo de archivo.. Tipo de hospedaje",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "rex-swain-s-http-viewer-1868",
+    "name": "Rex Swain's HTTP Viewer",
+    "url": "http://www.rexswain.com/",
+    "category": "herramientas",
+    "note": "Edad del archivo (imagen).. Tipo de archivo.. Tipo de hospedaje",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "dynamic-drive-64da",
+    "name": "Dynamic Drive",
+    "url": "https://tools.dynamicdrive.com",
+    "category": "herramientas",
+    "note": "Muestra de varias versiones amplificadas de la imagen",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "waifu2x-657e",
+    "name": "Waifu2x",
+    "url": "http://waifu2x.udp.jp/",
+    "category": "herramientas",
+    "note": "Mejora la resolución de imágenes usando redes neuronales convolucionales.. Funciona mejor en imágenes de anime",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "waifu-2x-cafee-gui-6dd5",
+    "name": "[+] waifu-2x-cafee GUI",
+    "url": "https://github.com/lltcggie/waifu2x-caffe",
+    "category": "herramientas",
+    "note": "Requerido: GPU Nvidia.. Disponible en varios idiomas: Inglés, Japonés, Chino simplificado, Chino tradicional, Coreano, Turco, Español, Francés",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "waifu2x-ncnn-vulkan-e794",
+    "name": "waifu2x ncnn vulkan",
+    "url": "https://github.com/nihui/waifu2x-ncnn-vulkan",
+    "category": "herramientas",
+    "note": "El autor recomienda usar GPU de marca Intel, AMD o Nvidia",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "waifu-2x-solo-conversi-n-c0fc",
+    "name": "waifu 2x, solo conversión",
+    "url": "https://github.com/DeadSix27/waifu2x-converter-cpp",
+    "category": "herramientas",
+    "note": "",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "gui-b59f",
+    "name": "GUI",
+    "url": "https://github.com/YukihoAA/waifu2x_snowshell",
+    "category": "herramientas",
+    "note": "Diferentes autores",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "what-the-font-897e",
+    "name": "What the Font",
+    "url": "https://www.myfonts.com/WhatTheFont/",
+    "category": "herramientas",
+    "note": "Reconocimiento de fuentes",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "what-font-is-941a",
+    "name": "What Font Is",
+    "url": "https://www.whatfontis.com/",
+    "category": "herramientas",
+    "note": "Reconocimiento de fuentes",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "remove-background-app-3765",
+    "name": "Remove Background App",
+    "url": "https://removebackground.app/",
+    "category": "herramientas",
+    "sub": "Herramientas de Imagen",
+    "note": "Elimina el fondo de imágenes",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "clipdrop-image-upscaler-5f9a",
+    "name": "ClipDrop Image Upscaler",
+    "url": "https://clipdrop.co/image-upscaler",
+    "category": "herramientas",
+    "sub": "Herramientas de Imagen",
+    "note": "Mejora la resolución de imágenes con IA",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "ray-so-6a3b",
+    "name": "Ray.so",
+    "url": "https://ray.so/",
+    "category": "herramientas",
+    "sub": "Herramientas de Imagen",
+    "note": "Imágenes de código con estilo",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "screenshot-rocks-9642",
+    "name": "Screenshot Rocks",
+    "url": "https://screenshot.rocks/",
+    "category": "herramientas",
+    "sub": "Herramientas de Imagen",
+    "note": "Herramienta de captura de pantalla basada en navegador",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "draw-chat-3c81",
+    "name": "Draw.chat",
+    "url": "https://draw.chat/",
+    "category": "herramientas",
+    "sub": "Herramientas de Imagen",
+    "note": "Dibujo colaborativo con audio y video",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "sendvid-7472",
+    "name": "Sendvid",
+    "url": "https://sendvid.com/",
+    "category": "herramientas",
+    "note": "Subir y compartir videos",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "ffmpeg-78a2",
+    "name": "FFmpeg",
+    "url": "https://ffmpeg.org/",
+    "category": "herramientas",
+    "note": "Grabar, convertir y reproducir audio y video; entre otros",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "handbrake-010c",
+    "name": "HandBrake",
+    "url": "https://handbrake.fr/",
+    "category": "herramientas",
+    "note": "Convierte videos de cualquier formato a casi cualquier formato.. Opciones preconfiguradas.. Formatos disponibles:. Contenedor de archivos: .mp4…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "goldberg-steam-simulator-2722",
+    "name": "Goldberg Steam Simulator",
+    "url": "https://gitlab.com/Mr_Goldberg/goldberg_emulator",
+    "category": "herramientas",
+    "note": "Emulador de las funciones en línea de Steam en LAN",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "cream-api-f39c",
+    "name": "Cream API",
+    "url": "https://cs.rin.ru/forum/viewtopic.php?t=70576",
+    "category": "herramientas",
+    "note": "Desbloquear episodios descargables en Steam.. Funciona con todas las versiones conocidas de SteamApps (2 al 8).. Funciona con todas las versiones…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "ripmeapp-im-genes-b18f",
+    "name": "RipMeApp Imágenes",
+    "url": "https://github.com/RipMeApp/ripme",
+    "category": "herramientas",
+    "note": "Requerido: Java.. Lista completa de sitios soportados.. Descarga imágenes en grupo y videos.. Revisa direcciones en búsqueda de nuevas…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "gallery-dl-im-genes-02b4",
+    "name": "gallery-dl Imágenes",
+    "url": "https://github.com/mikf/gallery-dl",
+    "category": "herramientas",
+    "note": "Requerido: Python 3.4+, Requests, youtube-dl para descarga de videos.. A través de la línea de comando.. Descargar galerías de imágenes y…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "snscrape-redes-sociales-f8d9",
+    "name": "snscrape Redes sociales",
+    "url": "https://github.com/JustAnotherArchivist/snscrape",
+    "category": "herramientas",
+    "note": "Requerido: Python 3.6+, libxml2, libxslt.. Búsqueda de perfiles usuario, hashtags, búsquedas en redes sociales.. Sitios soportados: Facebook, Gab…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "cheveretodownloader-6be0",
+    "name": "CheveretoDownloader",
+    "url": "https://github.com/MandoCoding/CheveretoDownloader",
+    "category": "herramientas",
+    "note": "Descarga contenido de sitios",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "cyberdropdownloader-d3d7",
+    "name": "CyberDropDownloader",
+    "url": "https://github.com/Jules-WinnfieldX/CyberDropDownloader",
+    "category": "herramientas",
+    "note": "Descarga contenido de CyberDrop",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "webrecorder-web-archiving-integration-la-9d2e",
+    "name": "Webrecorder. Web Archiving Integration Layer",
+    "url": "https://webrecorder.io/",
+    "category": "herramientas",
+    "note": "Archivado de sitios web en general.. Herramientas Incluidas: Heritrix 3.2.0, OpenWayback 2.4.0, Apache Tomcat, PyInstaller, MemGator",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "chimera-32ee",
+    "name": "chimera",
+    "url": "https://notabug.org/Aesir/chimera",
+    "category": "herramientas",
+    "note": "Descarga música directamente desde servidores de pago.. Interfaz API disponible",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "crunchyroll-downloader-fd49",
+    "name": "Crunchyroll Downloader",
+    "url": "https://github.com/ThePBone/CrunchyrollDownloader",
+    "category": "herramientas",
+    "note": "Descarga episodios completos en .mp4.. Descarga listas de reproducción de emisión directa .m3u HLS.. Eliminar restricciones regionales (proxy nativo…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "deezloader-remix-deezer-b729",
+    "name": "Deezloader Remix Deezer",
+    "url": "https://notabug.org/RemixDevs/DeezloaderRemix",
+    "category": "herramientas",
+    "note": "Descarga de forma directa de los servidores de Deezer.. Descarga en formato .mp3 y .flac.. Busca y descubre música en la misma aplicación.. Descarga…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "gooboodoo-google-play-books-5dcf",
+    "name": "GooBooDoo Google Play Books",
+    "url": "https://github.com/vaibhavk97/GoBooDo",
+    "category": "herramientas",
+    "note": "Descarga libros con vista previa disponible de Google Libros y proxys.. Compilado en Python, requerido: requests, bs4, Pillow, fpdf, html5lib",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "raccoon-google-play-store-37e8",
+    "name": "Raccoon Google Play Store",
+    "url": "https://raccoon.onyxbits.de/",
+    "category": "herramientas",
+    "note": "Desarrollado en Java.. Descarga .apk de los servidores de Google.. Evita bloqueos regionales.. Instala \"split apk\".. Descarga versiones anteriores…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "megabasterd-mega-73b5",
+    "name": "Megabasterd Mega",
+    "url": "https://github.com/tonikelope/megabasterd",
+    "category": "herramientas",
+    "note": "Compilado en Java.. Evita los límites de los servidores de Mega.nz.. Interfaz de usuario pésimo.. Actualizaciones constantes",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "udeler-gui-udemy-4da7",
+    "name": "Udeler GUI Udemy",
+    "url": "https://github.com/FaisalUmair/udemy-downloader-gui",
+    "category": "herramientas",
+    "note": "Necesario una cuenta de pago de Udemy.. Funciones: Calidad de video, varios cursos a la vez, pausar y continuar la descarga, escoge el directorio de…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "instagram-scraper-fb60",
+    "name": "Instagram Scraper",
+    "url": "https://github.com/dankmemes/instagram-scraper",
+    "category": "herramientas",
+    "note": "Compilado en Python.. Perfiles privados (siempre y cuando tengas acceso) o públicos.. Hashtags",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "instaloader-7bb5",
+    "name": "Instaloader",
+    "url": "https://instaloader.github.io/",
+    "category": "herramientas",
+    "note": "Compilado en Python.. Perfiles privados (siempre y cuando tengas acceso) o públicos.. Historias, noticias, imágenes guardadas, descripción de…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "pyinstalive-7a59",
+    "name": "PyInstaLive",
+    "url": "https://github.com/notcammy/PyInstaLive",
+    "category": "herramientas",
+    "note": "Compilado en Python.. Funciones: Transmisiones en vivo (también detecta transmisiones en vivo donde el usuario específico está de invitado)…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "instalooter-de43",
+    "name": "InstaLooter",
+    "url": "https://github.com/althonos/InstaLooter",
+    "category": "herramientas",
+    "note": "Descargar cualquier video o imagen de un perfil de usuario sin hacer uso del API de Instagram.. Requerido: coloredlogs, dateutil, docopt, fs…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "timesearch-c56a",
+    "name": "timesearch",
+    "url": "https://github.com/voussoir/timesearch",
+    "category": "herramientas",
+    "note": "Archivado de subreddits.. Requerido: markdown, praw, voussoirkit",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "reddit-media-downloader-c3b0",
+    "name": "Reddit Media Downloader",
+    "url": "https://github.com/shadowmoose/RedditDownloader",
+    "category": "herramientas",
+    "note": "Escanear comentarios y entradas de distintos sitios de Reddit en búsqueda de imágenes o videos.. Ejemplos: lista de tus fotos a favor, lista de…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "spotmybackup-f244",
+    "name": "SpotMyBackup",
+    "url": "https://www.spotmybackup.com/",
+    "category": "herramientas",
+    "note": "Exporta e importa tu lista de reproducción y canciones de Spotify, pero tiene un repositorio en Github",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "downloader-la-81cc",
+    "name": "Downloader.la",
+    "url": "https://downloader.la/",
+    "category": "herramientas",
+    "note": "Descarga imágenes sin marca de agua de varios bancos de imágenes",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tomato-c9e6",
+    "name": "Tomato",
+    "url": "https://tomato.to/",
+    "category": "herramientas",
+    "note": "Descarga imágenes sin marca de agua de varios bancos de imágenes",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "docdownloader-64a7",
+    "name": "DocDownloader",
+    "url": "https://docdownloader.com/",
+    "category": "herramientas",
+    "note": "Scribd, Issuu, Slideshare, Academia.edu",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "apkcombo-google-play-store-11d9",
+    "name": "APKCombo Google Play Store",
+    "url": "https://apkcombo.com/es-pe/apk-downloader/",
+    "category": "herramientas",
+    "note": "Descarga desde los servidores de la tienda de Google.. Evita restricciones regionales.. Opciones múltiples:. Tipo de dispositivo (Por defecto…",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "dlscrib-scribd-eb53",
+    "name": "DLScrib Scribd",
+    "url": "https://dlscrib.com/",
+    "category": "herramientas",
+    "note": "Descarga documentos desde los servidores de Scribd",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "slideshare-downloader-0afb",
+    "name": "Slideshare Downloader",
+    "url": "https://www.slidesharedownloader.com/",
+    "category": "herramientas",
+    "note": "Descarga presentaciones de Slideshare",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "vim-cheat-sheet-37b4",
+    "name": "Vim Cheat Sheet",
+    "url": "https://quickref.me/vim",
+    "category": "herramientas",
+    "note": "Guía rápida de Vim",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "entrenamiento-f-sico-bf51",
+    "name": "Entrenamiento Físico",
+    "url": "https://nytimes.com/interactive/projects/well/workouts/",
+    "category": "herramientas",
+    "sub": "Mejora personal",
+    "note": "Ejercicios y ejemplos",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "typing-5f6a",
+    "name": "Typing",
+    "url": "https://typing.com",
+    "category": "herramientas",
+    "sub": "Mejora personal",
+    "note": "Practica mecanografía",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "taskwarrior-36b4",
+    "name": "TaskWarrior",
+    "url": "https://taskwarrior.org",
+    "category": "herramientas",
+    "sub": "Mejora personal",
+    "note": "Gestión de tareas mediante línea de comando",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tweakeze-ae75",
+    "name": "Tweakeze",
+    "url": "https://www.tweakeze.com/",
+    "category": "herramientas",
+    "sub": "Mejora personal",
+    "note": "Monitoreo de cambios en el PC",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "xmeters-8410",
+    "name": "XMeters",
+    "url": "https://entropy6.com/xmeters/",
+    "category": "herramientas",
+    "sub": "Mejora personal",
+    "note": "Herramientas de medición del sistema",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "taskbar-stats-e2d5",
+    "name": "Taskbar Stats",
+    "url": "https://openhoangnc.github.io/taskbar-stats/",
+    "category": "herramientas",
+    "sub": "Mejora personal",
+    "note": "Estadísticas en la barra de tareas",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "pitikapp-e871",
+    "name": "Pitikapp",
+    "url": "https://pitikapp.com/",
+    "category": "herramientas",
+    "sub": "Mejora personal",
+    "note": "Dashboard remoto para PC: monitorea GPU, CPU, RAM, framerate en tiempo real",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "timo-4561",
+    "name": "Timo",
+    "url": "https://hellotimo.co/",
+    "category": "herramientas",
+    "sub": "Organización del tiempo",
+    "note": "Simple y bonita interfaz.. Funciones:. Seguimiento de tareas. Modo oscuro",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "todohq-73c3",
+    "name": "TodoHQ",
+    "url": "https://todohq.co/",
+    "category": "herramientas",
+    "sub": "Organización del tiempo",
+    "note": "Simple y bonita interfaz.. Funciones:. Crea listas de tareas. Sincronización. Modo oscuro",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "notifier-so-bde7",
+    "name": "Notifier.so",
+    "url": "https://notifier.so/",
+    "category": "herramientas",
+    "sub": "Organización del tiempo",
+    "note": "Recibe notificaciones cuando se publique contenido",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "nibbler-bc76",
+    "name": "Nibbler",
+    "url": "https://nibbler.silktide.com/",
+    "category": "herramientas",
+    "sub": "Organización del tiempo",
+    "note": "Prueba de sitios web: accesibilidad, SEO, tracking",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "parsehub-5338",
+    "name": "ParseHub",
+    "url": "https://www.parsehub.com/pricing",
+    "category": "herramientas",
+    "sub": "Organización del tiempo",
+    "note": "Web scraping (versiones de pago y gratuita)",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "browse-ai-4ad3",
+    "name": "Browse AI",
+    "url": "https://dashboard.browse.ai/tasks",
+    "category": "herramientas",
+    "sub": "Organización del tiempo",
+    "note": "Scraping diario con integración Zapier",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "tally-f449",
+    "name": "Tally",
+    "url": "https://tally.so/dashboard",
+    "category": "herramientas",
+    "sub": "Organización del tiempo",
+    "note": "Creador de formularios, similar a Google Forms",
+    "added": "2026-11-07"
+  },
+  {
+    "id": "internet-sacred-text-archive-8295",
+    "name": "Internet Sacred Text Archive",
+    "url": "https://www.sacred-texts.com/index.html",
+    "category": "biblioteca",
+    "sub": "Religión y Esoterismo",
+    "note": "[EN] Archivo de textos sagrados de diversas tradiciones religiosas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "gnostic-society-library-bc8a",
+    "name": "Gnostic Society Library",
+    "url": "http://www.gnosis.org/library.html",
+    "category": "biblioteca",
+    "sub": "Religión y Esoterismo",
+    "note": "[EN] Biblioteca de textos gnósticos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "hermetics-resource-site-daf3",
+    "name": "Hermetics Resource Site",
+    "url": "http://www.hermetics.org/library.html",
+    "category": "biblioteca",
+    "sub": "Religión y Esoterismo",
+    "note": "[EN] Recursos sobre hermetismo y tradiciones esotéricas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "astrum-argentum-4457",
+    "name": "Astrum Argentum",
+    "url": "http://www.astrumargenteum.org/en/library/",
+    "category": "biblioteca",
+    "sub": "Religión y Esoterismo",
+    "note": "[EN] Biblioteca de astrología y esoterismo modernista",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "archives-of-western-esoterica-8af6",
+    "name": "Archives of Western Esoterica",
+    "url": "http://esotericarchives.com/",
+    "category": "biblioteca",
+    "sub": "Religión y Esoterismo",
+    "note": "[EN] Archivo de textos de esoterismo occidental",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "84000-reading-room-9ff7",
+    "name": "84000 Reading Room",
+    "url": "https://read.84000.co/",
+    "category": "biblioteca",
+    "sub": "Religión y Esoterismo",
+    "note": "[EN] Biblioteca de textos budistas y orientales",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "works-of-sankaracharya-14dc",
+    "name": "Works of Sankaracharya",
+    "url": "http://www.sankaracharya.org/index.php",
+    "category": "biblioteca",
+    "sub": "Religión y Esoterismo",
+    "note": "[EN] Obras del filósofo Sankaracharya",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "vedanta-shastras-library-b677",
+    "name": "Vedanta Shastras Library",
+    "url": "https://www.shastras.com/",
+    "category": "biblioteca",
+    "sub": "Religión y Esoterismo",
+    "note": "[EN] Biblioteca de textos de Vedanta",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "babylonian-talmud-9623",
+    "name": "Babylonian Talmud",
+    "url": "https://www.halakhah.com/",
+    "category": "biblioteca",
+    "sub": "Religión y Esoterismo",
+    "note": "[EN] Acceso al Talmud Babilónico",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "the-throve-fb67",
+    "name": "The Throve",
+    "url": "https://thetrove.net/",
+    "category": "biblioteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "audiobooks-review-ece9",
+    "name": "Audiobooks Review",
+    "url": "https://mega.nz/#F!yvoQTKCL!cHzM6YY3JU3b65OzxecnmA",
+    "category": "biblioteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "drm-removal-3a02",
+    "name": "DRM Removal",
+    "url": "https://apprenticealf.wordpress.com/",
+    "category": "biblioteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "computer-drawer-10d1",
+    "name": "Computer Drawer",
+    "url": "https://www.instructables.com/id/Computer-Drawer/",
+    "category": "biblioteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "autism-history-project-cb26",
+    "name": "Autism History Project",
+    "url": "https://www.futurity.org/autism-history-project-2019262-2/",
+    "category": "biblioteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "astronaut-io-14d4",
+    "name": "Astronaut.io",
+    "url": "http://astronaut.io",
+    "category": "biblioteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "explain-xkcd-cebc",
+    "name": "Explain XKCD",
+    "url": "https://www.explainxkcd.com/",
+    "category": "biblioteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "turing-3e6f",
+    "name": "Turing",
+    "url": "https://www.gwern.net/Turing-complete",
+    "category": "biblioteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "50-ideas-that-changed-my-life-2e82",
+    "name": "50 Ideas That Changed My Life",
+    "url": "https://www.perell.com/blog/50-ideas-that-changed-my-life",
+    "category": "biblioteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "play-emulator-2838",
+    "name": "Play Emulator",
+    "url": "https://www.playemulator.com/",
+    "category": "biblioteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "ares-fd79",
+    "name": "Ares",
+    "url": "https://ares.hankstoever.com/",
+    "category": "biblioteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "80-s-arcade-8a8f",
+    "name": "80's Arcade",
+    "url": "http://www.free80sarcade.com/index.php",
+    "category": "biblioteca",
+    "note": "Emulador en línea de juegos de los 80s",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "my-abandonware-d061",
+    "name": "My Abandonware",
+    "url": "https://www.myabandonware.com/",
+    "category": "biblioteca",
+    "note": "Descargas directas y emuladores en línea para juegos abandonados",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "japanese-pc-compendium-2213",
+    "name": "Japanese PC Compendium",
+    "url": "https://japanesepccompendium.blogspot.com/",
+    "category": "biblioteca",
+    "note": "Juegos japoneses con descargas desde Mediafire",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "learn-x-in-y-minutes-738e",
+    "name": "Learn X in Y minutes",
+    "url": "https://learnxinyminutes.com/",
+    "category": "biblioteca",
+    "sub": "Programación",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "learn-git-branching-1e4d",
+    "name": "Learn Git Branching",
+    "url": "https://learngitbranching.js.org/?locale=en_US",
+    "category": "biblioteca",
+    "sub": "Programación",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "web-skills-3ea9",
+    "name": "Web Skills",
+    "url": "https://andreasbm.github.io/web-skills/",
+    "category": "biblioteca",
+    "sub": "Programación",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "dark-mode-with-react-e990",
+    "name": "Dark Mode with React",
+    "url": "https://joshwcomeau.com/gatsby/dark-mode/",
+    "category": "biblioteca",
+    "sub": "Programación",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "learn-at-home-6af3",
+    "name": "Learn at Home",
+    "url": "https://github.com/s0md3v/learn-at-home",
+    "category": "biblioteca",
+    "sub": "Programación",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "bivector-307b",
+    "name": "Bivector",
+    "url": "https://bivector.net/doc.html",
+    "category": "biblioteca",
+    "sub": "Programación",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "levels-fyi-7507",
+    "name": "Levels.fyi",
+    "url": "https://www.levels.fyi/",
+    "category": "biblioteca",
+    "sub": "Programación",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "strike-market-63b6",
+    "name": "Strike Market",
+    "url": "https://strike.market/",
+    "category": "biblioteca",
+    "sub": "Programación",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "web3-is-going-great-95c3",
+    "name": "Web3 Is Going Great",
+    "url": "https://web3isgoinggreat.com/",
+    "category": "biblioteca",
+    "sub": "Programación",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "gu-as-de-video-9705",
+    "name": "Guías de Video",
+    "url": "https://yukisubs.wordpress.com/guides/",
+    "category": "biblioteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "digital-socrates-7872",
+    "name": "Digital Socrates",
+    "url": "https://www.socratesdigital.net/",
+    "category": "biblioteca",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "etoland-co-kr-50d1",
+    "name": "etoland.co.kr",
+    "url": "http://etoland.co.kr",
+    "category": "biblioteca",
+    "note": "Foro popular entre surcoreanos, posiblemente con contenido adulto",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "nvshens-3450",
+    "name": "NVShens",
+    "url": "https://www.nvshens.net/",
+    "category": "biblioteca",
+    "note": "Información sobre modelos y figuras femeninas influyentes, incluye revista y artículos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "scipy-lecture-notes-4216",
+    "name": "Scipy Lecture Notes",
+    "url": "https://scipy-lectures.org/",
+    "category": "biblioteca",
+    "sub": "Ciencia",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "uphysicsc-0121",
+    "name": "UPhysicsC",
+    "url": "http://www.uphysicsc.com/home.html",
+    "category": "biblioteca",
+    "sub": "Ciencia",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "physics-travel-guide-2bf1",
+    "name": "Physics Travel Guide",
+    "url": "https://physicstravelguide.com/",
+    "category": "biblioteca",
+    "sub": "Ciencia",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "ck-12-44cd",
+    "name": "CK-12",
+    "url": "https://www.ck12.org/student/",
+    "category": "biblioteca",
+    "sub": "Ciencia",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "bbc-computer-literacy-project-c15c",
+    "name": "BBC Computer Literacy Project",
+    "url": "https://clp.bbcrewind.co.uk/",
+    "category": "biblioteca",
+    "sub": "Ciencia",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "microsoft-learn-0c34",
+    "name": "Microsoft Learn",
+    "url": "https://docs.microsoft.com/en-gb/learn/",
+    "category": "biblioteca",
+    "sub": "Ciencia",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "pronabec-beca-presidente-7ff6",
+    "name": "Pronabec - Beca Presidente",
+    "url": "https://www.pronabec.gob.pe/beca-presidente/",
+    "category": "biblioteca",
+    "sub": "Ciencia",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "pluralsight-d3ab",
+    "name": "Pluralsight",
+    "url": "https://www.pluralsight.com/",
+    "category": "biblioteca",
+    "sub": "Ciencia",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "sci122-lab-kinematics-22b9",
+    "name": "Sci122 Lab - Kinematics",
+    "url": "https://www.honolulu.hawaii.edu/instruct/natsci/science/brill/sci122/SciLab/L6/kinelab.html",
+    "category": "biblioteca",
+    "sub": "Cinemática",
+    "note": "Laboratorio de cinemática de la Universidad de Honolulu",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "plano-inclinado-218c",
+    "name": "Plano Inclinado",
+    "url": "https://users.exa.unicen.edu.ar/catedras/fisexp1/files/2011%201%20Lopez-Martinez-Viglezzi-Plano%20Inclinado-Inf.pdf",
+    "category": "biblioteca",
+    "sub": "Cinemática",
+    "note": "Informe de laboratorio sobre plano inclinado (UNICEN)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "revista-brasileira-de-ensino-de-f-sica-6d36",
+    "name": "Revista Brasileira de Ensino de Física",
+    "url": "https://www.scielo.br/pdf/rbef/v34n2/v34n2a08.pdf",
+    "category": "biblioteca",
+    "sub": "Cinemática",
+    "note": "Artículo académico sobre enseñanza de física (Scielo)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "kinematics1-5cec",
+    "name": "Kinematics1",
+    "url": "https://web.archive.org/web/20181024172826/groups.physics.northwestern.edu/lab/first/kinematics1.pdf",
+    "category": "biblioteca",
+    "sub": "Cinemática",
+    "note": "Notas de laboratorio sobre cinemática (Northwestern, vía archive.org)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "integral-de-riemann-cf79",
+    "name": "Integral de Riemann",
+    "url": "https://math.stackexchange.com/questions/2910096/how-to-calculate-int-01-ex-dx-using-riemann-sum",
+    "category": "biblioteca",
+    "sub": "Cinemática",
+    "note": "Cálculo de ∫₀¹ eˣ dx mediante suma de Riemann",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "m-todo-de-frobenius-c3aa",
+    "name": "Método de Frobenius",
+    "url": "https://www.math.mcgill.ca/gantumur/math315w14/downloads/frobenius.pdf",
+    "category": "biblioteca",
+    "sub": "Ecuaciones diferenciales y Series de Fourier",
+    "note": "Notas sobre el método de Frobenius para EDO",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "brainly-edo-cfb0",
+    "name": "Brainly - EDO",
+    "url": "https://brainly.in/question/1118579",
+    "category": "biblioteca",
+    "sub": "Ecuaciones diferenciales y Series de Fourier",
+    "note": "Problema de ecuaciones diferenciales resuelto",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "series-de-soluciones-fc93",
+    "name": "Series de soluciones",
+    "url": "http://people.uncw.edu/hermanr/mat361/ODEBook/Series.pdf",
+    "category": "biblioteca",
+    "sub": "Ecuaciones diferenciales y Series de Fourier",
+    "note": "Series de soluciones para ecuaciones diferenciales",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "serie-de-fourier-compleja-0b09",
+    "name": "Serie de Fourier compleja",
+    "url": "https://wiki.math.ntnu.no/_media/tma4120/2017h/lec07.pdf",
+    "category": "biblioteca",
+    "sub": "Ecuaciones diferenciales y Series de Fourier",
+    "note": "Notas de clase sobre series de Fourier",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "serie-de-fourier-compleja-x-sin-x-e0c3",
+    "name": "Serie de Fourier compleja (x²·sin x)",
+    "url": "https://math.stackexchange.com/questions/620967/finding-the-complex-fourier-series-of-the-function-x2-sinx-in-the-interval",
+    "category": "biblioteca",
+    "sub": "Ecuaciones diferenciales y Series de Fourier",
+    "note": "Cómo encontrar la serie de Fourier compleja de x²·sin x",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "notas-de-fourier-mit-0e35",
+    "name": "Notas de Fourier (MIT)",
+    "url": "https://math.mit.edu/~jorloff/18.04/notes/topic4.pdf",
+    "category": "biblioteca",
+    "sub": "Ecuaciones diferenciales y Series de Fourier",
+    "note": "Notas sobre series de Fourier del MIT",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "problema-de-brown-university-adf4",
+    "name": "Problema de Brown University",
+    "url": "https://www.cfm.brown.edu/people/dobrush/am34/s18/hw/s5.pdf",
+    "category": "biblioteca",
+    "sub": "Ecuaciones diferenciales y Series de Fourier",
+    "note": "Tarea sobre integrales trigonométricas y series",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "integral-con-x-sin-x-4b64",
+    "name": "Integral con x²·sin(x)",
+    "url": "https://math.stackexchange.com/questions/2322740/computation-of-int-02-pi-fracx2-sinx1-2a-cosx-a2",
+    "category": "biblioteca",
+    "sub": "Ecuaciones diferenciales y Series de Fourier",
+    "note": "Discusión sobre ∫ x²·sin(x)/(1+2a·cos(x)+a²) dx",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "you-don-t-know-africa-7549",
+    "name": "You Don't Know Africa",
+    "url": "https://www.youdontknowafrica.com/1/",
+    "category": "biblioteca",
+    "note": "[EN] Geografía de África",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "mathematica-keygen-fc6e",
+    "name": "Mathematica Keygen",
+    "url": "https://ibug.io/blog/2019/05/mathematica-keygen/",
+    "category": "software",
+    "note": "Información sobre keygen de Mathematica",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "ublock-origin-why-use-it-b0ca",
+    "name": "uBlock Origin - Why Use It",
+    "url": "https://shouldiblockads.com/",
+    "category": "software",
+    "note": "Tutorial sobre por qué usar uBlock Origin",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "djvu-js-80a1",
+    "name": "Djvu.js",
+    "url": "https://djvu.js.org/",
+    "category": "software",
+    "sub": "PWA",
+    "note": "Abrir archivos .djvu en el navegador",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "epubviewer-a804",
+    "name": "ePubViewer",
+    "url": "https://pgaskin.net/ePubViewer/",
+    "category": "software",
+    "sub": "PWA",
+    "note": "Abrir archivos .epub en el navegador",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "writty-ed0c",
+    "name": "Writty",
+    "url": "https://iamcharlie.design/writty/online/",
+    "category": "software",
+    "sub": "PWA",
+    "note": "Editor de texto en línea, código abierto",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "quicklook-2250",
+    "name": "QuickLook",
+    "url": "http://1218.io/",
+    "category": "software",
+    "sub": "PWA",
+    "note": "Vista previa de archivos como en macOS",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "wp-stash-63a8",
+    "name": "WP Stash",
+    "url": "https://wpstash.io/",
+    "category": "software",
+    "sub": "PWA",
+    "note": "Herramientas para WordPress",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "telegram-react-cf7f",
+    "name": "Telegram React",
+    "url": "https://evgeny-nadymov.github.io/telegram-react/",
+    "category": "software",
+    "sub": "PWA",
+    "note": "Cliente web de Telegram",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "uwp-apps-community-d6a7",
+    "name": "UWP Apps Community",
+    "url": "https://uwpcommunity.com/projects/",
+    "category": "software",
+    "sub": "PWA",
+    "note": "Proyectos de la comunidad UWP",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "privus-reader-294d",
+    "name": "Privus Reader",
+    "url": "https://privusreader.com/explore",
+    "category": "software",
+    "note": "Lector de RSS que requiere Blockstack",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "feeds-pub-a660",
+    "name": "Feeds Pub",
+    "url": "https://feeds.pub/",
+    "category": "software",
+    "note": "Lector de RSS minimalista",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "rss-como-un-peri-dico-del-siglo-xx-837a",
+    "name": "RSS como un periódico del siglo XX",
+    "url": "https://news.russellsaw.io/",
+    "category": "software",
+    "note": "Visualización de RSS estilo periódico",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "gorss-f38a",
+    "name": "gorss",
+    "url": "https://github.com/Lallassu/gorss",
+    "category": "software",
+    "note": "Lector de RSS para la terminal (Go)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "fraidycat-7955",
+    "name": "Fraidycat",
+    "url": "https://addons.mozilla.org/en-US/firefox/addon/fraidycat/",
+    "category": "software",
+    "note": "Extensión y aplicación de escritorio (Electron) para seguir fuentes RSS",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "bibliogram-16bf",
+    "name": "Bibliogram",
+    "url": "https://git.sr.ht/~cadence/bibliogram-docs/tree/master/docs/Instances.md",
+    "category": "utilidades",
+    "note": "Instances",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "front-end-feeds-5b08",
+    "name": "Front-end Feeds",
+    "url": "https://github.com/impressivewebs/frontend-feeds",
+    "category": "utilidades",
+    "note": "Visitar",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "rss-para-redes-sociales-178c",
+    "name": "RSS para Redes Sociales",
+    "url": "https://bootcamp.uxdesign.cc/how-i-set-up-my-social-media-diet-via-rss-4b1e936be09d",
+    "category": "utilidades",
+    "note": "Visitar",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "alternativas-a-front-ends-fea6",
+    "name": "Alternativas a Front-ends",
+    "url": "https://hackmd.io/MCpUlTbLThyF6cw_fywT_g?view#Facebook",
+    "category": "utilidades",
+    "note": "Visitar",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "medicalxpress-c84e",
+    "name": "MedicalXpress",
+    "url": "https://medicalxpress.com/",
+    "category": "utilidades",
+    "sub": "Noticias",
+    "note": "Noticias de salud",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "currentsapi-be76",
+    "name": "CurrentsAPI",
+    "url": "https://currentsapi.services/en",
+    "category": "utilidades",
+    "sub": "Noticias",
+    "note": "API de noticias en JSON",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "newscatcher-d620",
+    "name": "Newscatcher",
+    "url": "https://newscatcherapi.com/news-api",
+    "category": "utilidades",
+    "sub": "Noticias",
+    "note": "API de noticias",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "newsdata-93b0",
+    "name": "Newsdata",
+    "url": "https://newsdata.io/docs",
+    "category": "utilidades",
+    "sub": "Noticias",
+    "note": "API de noticias (200 peticiones/día)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "nordic9-8e30",
+    "name": "Nordic9",
+    "url": "https://nordic9.com/knowledge/content/newsletter/",
+    "category": "utilidades",
+    "sub": "Noticias",
+    "note": "Noticias para inversores",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "hacker-news-articles-4cc2",
+    "name": "Hacker News Articles",
+    "url": "https://hn.lindylearn.io/",
+    "category": "utilidades",
+    "sub": "Noticias",
+    "note": "Mejores artículos de Hacker News",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "kern-type-2ab2",
+    "name": "Kern Type",
+    "url": "https://type.method.ac/",
+    "category": "utilidades",
+    "note": "[EN] Aprende a distribuir correctamente el espacio entre letras en un texto",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "envato-tuts-f587",
+    "name": "Envato Tuts+",
+    "url": "https://design.tutsplus.com/",
+    "category": "utilidades",
+    "note": "[EN] Tutoriales de diseño gráfico e ilustración",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "pixactly-87ef",
+    "name": "Pixactly",
+    "url": "https://pixactly.app/",
+    "category": "utilidades",
+    "note": "[EN] Juego para aprender a dimensionar píxeles correctamente",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "the-b-zier-game-7dff",
+    "name": "The Bézier Game",
+    "url": "http://bezier.method.ac/",
+    "category": "utilidades",
+    "note": "[EN] Videojuego para aprender a usar la pluma de Bezier",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "codedamn-711c",
+    "name": "Codedamn",
+    "url": "https://codedamn.com/dashboard",
+    "category": "utilidades",
+    "note": "[EN] Plataforma de aprendizaje interactivo para desarrolladores",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "computer-vision-by-pj-reddie-0679",
+    "name": "Computer Vision by PJ Reddie",
+    "url": "https://pjreddie.com/courses/computer-vision/",
+    "category": "utilidades",
+    "note": "[EN] Curso completo de visión por computadora",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "qiskit-quantum-tools-7dd8",
+    "name": "Qiskit Quantum Tools",
+    "url": "https://learn.qiskit.org/course/ch-prerequisites/environment-setup-guide-to-work-with-qiskit-textbook",
+    "category": "utilidades",
+    "note": "[EN] Herramientas para simulaciones cuánticas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "free-certifications-for-developers-f40f",
+    "name": "Free Certifications for Developers",
+    "url": "https://markodenic.com/free-certifications-for-developers/",
+    "category": "utilidades",
+    "note": "[EN] Certificaciones gratuitas para desarrolladores",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "bbc-learning-english-d832",
+    "name": "BBC Learning English",
+    "url": "http://www.bbc.co.uk/learningenglish/",
+    "category": "utilidades",
+    "note": "[EN] Visitar",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "british-council-s-learning-english-e05e",
+    "name": "British Council's Learning English",
+    "url": "https://learnenglish.britishcouncil.org/",
+    "category": "utilidades",
+    "note": "[EN] Visitar",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "wikilengua-6f91",
+    "name": "Wikilengua",
+    "url": "http://www.wikilengua.org/index.php/Portada",
+    "category": "utilidades",
+    "note": "Visitar",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "ling-your-language-83ed",
+    "name": "Ling Your Language",
+    "url": "https://lingyourlanguage.com/",
+    "category": "utilidades",
+    "note": "[EN] Visitar",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "duitang-de0e",
+    "name": "Duitang",
+    "url": "https://www.duitang.com/",
+    "category": "utilidades",
+    "sub": "Camisetas y Merchandising",
+    "note": "Plataforma de inspiración e imágenes (china)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "latostadora-9b83",
+    "name": "Latostadora",
+    "url": "http://www.latostadora.com/",
+    "category": "utilidades",
+    "sub": "Camisetas y Merchandising",
+    "note": "Camisetas personalizadas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "opawcreate-e136",
+    "name": "Opawcreate",
+    "url": "https://opawcreate.tumblr.com/",
+    "category": "utilidades",
+    "sub": "Camisetas y Merchandising",
+    "note": "[EN] Diseños de camisetas en tendencia (Tumblr)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "spreadshirt-37bf",
+    "name": "Spreadshirt",
+    "url": "https://www.spreadshirt.com/",
+    "category": "utilidades",
+    "sub": "Camisetas y Merchandising",
+    "note": "[EN] Camisetas personalizadas y merchandising",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "teechip-f967",
+    "name": "Teechip",
+    "url": "https://teechip.com/",
+    "category": "utilidades",
+    "sub": "Camisetas y Merchandising",
+    "note": "[EN] Diseña y vende camisetas en línea",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "pop-chart-lab-04bf",
+    "name": "Pop Chart Lab",
+    "url": "https://www.popchartlab.com/",
+    "category": "utilidades",
+    "sub": "Camisetas y Merchandising",
+    "note": "[EN] Diseño + datos = delicia; pósters y camisetas temáticas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "pexels-ccf2",
+    "name": "Pexels",
+    "url": "https://www.pexels.com/",
+    "category": "utilidades",
+    "note": "Comunidad contribuye imágenes. - Descarga gratuita. - Licencia de uso personal y comercial. - Atribución no requerida",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "bentensound-6783",
+    "name": "BentenSound",
+    "url": "https://bentensound.com/",
+    "category": "utilidades",
+    "note": "Plataforma descentralizada. - Descarga de música de archivo. - Licencia de uso comercial. - Atribución requerida",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "videvo-22f1",
+    "name": "Videvo",
+    "url": "https://www.videvo.net/",
+    "category": "utilidades",
+    "note": "Descarga de videos, música y sonidos. - Licencia gratuita y comercial. - Atribución requerida / versión de pago",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "acceso-abierto-de-smithsonian-6a3f",
+    "name": "Acceso Abierto de Smithsonian",
+    "url": "https://www.si.edu/openaccess",
+    "category": "utilidades",
+    "note": "Contenidos diversos de arte",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "museo-metropolitano-de-arte-ed0f",
+    "name": "Museo Metropolitano de Arte",
+    "url": "https://www.metmuseum.org/art/collection",
+    "category": "utilidades",
+    "note": "Colección en dominio público",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "instituto-de-arte-de-chicago-8f1f",
+    "name": "Instituto de Arte de Chicago",
+    "url": "https://www.artic.edu/collection",
+    "category": "utilidades",
+    "note": "Pinturas y fotografías en dominio público y con licencias",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "colour-our-collections-4eeb",
+    "name": "Colour our Collections",
+    "url": "https://library.nyam.org/colorourcollections/",
+    "category": "utilidades",
+    "note": "Imágenes en dominio público para colorear",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "graphicex-0c45",
+    "name": "Graphicex",
+    "url": "https://graphicex.com/",
+    "category": "utilidades",
+    "note": "Vectores, imágenes, texturas, plantillas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "vestathemes-96c4",
+    "name": "vestathemes",
+    "url": "https://vestathemes.com/",
+    "category": "utilidades",
+    "note": "vestathemes",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "cg-persia-b1bf",
+    "name": "CG Persia",
+    "url": "https://cgpersia.com/",
+    "category": "utilidades",
+    "note": "CG Persia",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "piskel-a074",
+    "name": "Piskel",
+    "url": "https://www.piskelapp.com/",
+    "category": "utilidades",
+    "note": "Editor en línea de sprites, arte de píxeles, exporta en .gif/.png",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "vectr-5437",
+    "name": "Vectr",
+    "url": "https://vectr.com/",
+    "category": "utilidades",
+    "note": "Edición con capas, herramientas de dibujo, exporta en varios formatos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "method-draw-f22f",
+    "name": "Method Draw",
+    "url": "https://editor.method.ac/",
+    "category": "utilidades",
+    "note": "Capas de edición, herramientas de dibujo, exporta en .svg y .png",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "fontsquirrel-87c0",
+    "name": "FontSquirrel",
+    "url": "https://www.fontsquirrel.com/",
+    "category": "utilidades",
+    "note": "Tipografías libres de uso comercial, generador de tipografías web",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "freebies-bypeople-6bf4",
+    "name": "Freebies.ByPeople",
+    "url": "https://www.bypeople.com/category/free-fonts/",
+    "category": "utilidades",
+    "note": "Tipografías libres de uso comercial en varios formatos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "color-hunt-d8c2",
+    "name": "Color Hunt",
+    "url": "https://colorhunt.co",
+    "category": "utilidades",
+    "note": "Color Hunt",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "cohesive-colors-0bb4",
+    "name": "Cohesive Colors",
+    "url": "https://javier.xyz/cohesive-colors/",
+    "category": "utilidades",
+    "note": "Cohesive Colors",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "nice-fucking-graphics-2e2b",
+    "name": "Nice Fucking Graphics",
+    "url": "https://web.archive.org/web/20211020233307/http://nfgraphics.com/",
+    "category": "utilidades",
+    "note": "Blog de diseño y actualidad gráfica (vía archive.org)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "tipograf-a-digital-e93a",
+    "name": "Tipografía Digital",
+    "url": "http://tipografiadigital.net/",
+    "category": "utilidades",
+    "note": "Blog sobre tipografía, tipos de letra y fuentes",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "slidescarnival-e8e5",
+    "name": "SlidesCarnival",
+    "url": "https://www.slidescarnival.com/",
+    "category": "utilidades",
+    "note": "Plantillas para presentaciones, filtro por contenido",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "quetext-1d4b",
+    "name": "Quetext",
+    "url": "https://www.quetext.com/",
+    "category": "utilidades",
+    "note": "Detección de plagio, asistente de citación",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "extractpdf-2e10",
+    "name": "ExtractPDF",
+    "url": "https://www.extractpdf.com/",
+    "category": "utilidades",
+    "note": "Extrae imágenes, textos y tipografías de PDF",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "recordscreen-af4f",
+    "name": "RecordScreen",
+    "url": "https://recordscreen.io/",
+    "category": "utilidades",
+    "note": "Grabación de pantalla en navegador",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "moises-ai-0f09",
+    "name": "Moises.ai",
+    "url": "https://moises.ai/",
+    "category": "utilidades",
+    "note": "Separación de voz e instrumentos, límite de subidas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "workupload-2b30",
+    "name": "Workupload",
+    "url": "https://workupload.com/",
+    "category": "utilidades",
+    "note": "Subir cualquier tipo de archivo. - Límite de 2GB de forma anónima. - Cifrado de extremo a extremo. - Enviar a un correo específico. - Contraseña de…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "firefox-send-4761",
+    "name": "Firefox Send",
+    "url": "https://send.firefox.com/",
+    "category": "utilidades",
+    "note": "Comparte archivos de forma simple y privada. - Límite de 1GB de forma anónima y 2.5GB para usuarios de Firefox. - Cifrado de extremo a extremo",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "smash-198a",
+    "name": "Smash",
+    "url": "https://fromsmash.com/",
+    "category": "utilidades",
+    "note": "Subir archivos sin límite de tamaño. - Disponibilidad de 14 días. - Notificación cuando alguien descarga el archivo. - Personalización del enlace URL",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "wetransfer-e2be",
+    "name": "WeTransfer",
+    "url": "https://wetransfer.com/",
+    "category": "utilidades",
+    "note": "Límite de 2GB de forma anónima. - Disponibilidad de 7 días. - Enviar a un correo específico. - Dejar un mensaje al receptor. - Notificación cuando…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "cryptnote-458c",
+    "name": "CryptNote",
+    "url": "https://cryptonote.me/",
+    "category": "utilidades",
+    "note": "Envía y recibe mensajes cifrados de una sola vista",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "privnote-daea",
+    "name": "Privnote",
+    "url": "https://privnote.com/",
+    "category": "utilidades",
+    "note": "Enviar notas de forma anónima. - Autodestrucción programable (Después de ser leído, Luego de 1 hora, 1 día, 1 semana o 1 mes). - Contraseña manual. -…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "snapdrop-4dda",
+    "name": "Snapdrop",
+    "url": "https://snapdrop.net/",
+    "category": "utilidades",
+    "note": "[EN] Aplicación web. - Transferir archivos a otros dispositivos en la misma red Wi-Fi. - Notificaciones",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "enlace-directo-de-descarga-de-google-dri-0631",
+    "name": "Enlace directo de descarga de Google Drive",
+    "url": "https://maulvi.github.io/",
+    "category": "utilidades",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "freebiebucket-fc25",
+    "name": "Freebiebucket",
+    "url": "http://freebiebucket.com/",
+    "category": "utilidades",
+    "note": "[EN] Lista de productos y recursos. - Categorías:. - Design. - Productivity. - Stock Photos. - Domain & Naming. - Typography. - Social Media. -…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "dplayer-f1cf",
+    "name": "DPlayer",
+    "url": "https://dplayer.js.org/",
+    "category": "utilidades",
+    "sub": "Multimedia",
+    "note": "[EN] Reproductor de video HTML5 \"danmaku\". - Funciones:. - \"Danmaku\" (comentarios durante la reproducción del video). - Captura de pantalla. - Atajos de…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "aplayer-0860",
+    "name": "APlayer",
+    "url": "https://github.com/MoePlayer/APlayer",
+    "category": "utilidades",
+    "sub": "Multimedia",
+    "note": "[EN] Reproductor de música HTML5. - Funciones:. - Lista de reproducción. - Letra de la canción. - Formatos:. - MP4 H.264 (AAC o MP3). - WAVE PCM. - Ogg…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "docusaurus-8dcc",
+    "name": "Docusaurus",
+    "url": "https://docusaurus.io/",
+    "category": "utilidades",
+    "sub": "Multimedia",
+    "note": "[EN] Generador de sitios de documentación, similar a Hugo",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "publii-b816",
+    "name": "Publii",
+    "url": "https://getpublii.com/dev/",
+    "category": "utilidades",
+    "sub": "Multimedia",
+    "note": "[EN] Generador de sitios estáticos, similar a Hugo",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "staticgen-f62b",
+    "name": "StaticGen",
+    "url": "https://www.staticgen.com/",
+    "category": "utilidades",
+    "sub": "Multimedia",
+    "note": "[EN] Directorio de generadores de sitios estáticos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "nicepage-4490",
+    "name": "Nicepage",
+    "url": "https://nicepage.com/download-windows",
+    "category": "utilidades",
+    "sub": "Multimedia",
+    "note": "[EN] Crear sitio web sin código",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "falconmasters-8b6f",
+    "name": "FalconMasters",
+    "url": "http://www.falconmasters.com/tutoriales/como-hacer-slideshow/",
+    "category": "utilidades",
+    "note": "Tutorial: cómo hacer un slideshow para un sitio web",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "esp-desarrolladores-719e",
+    "name": "ESP-Desarrolladores",
+    "url": "http://www.esp-desarrolladores.com/",
+    "category": "utilidades",
+    "note": "Recursos y tutoriales para desarrollo web",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "tradablebits-1428",
+    "name": "Tradablebits",
+    "url": "https://tradablebits.com/",
+    "category": "utilidades",
+    "note": "[EN] Marketing basado en fans y publicidad social integrada para empresas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "makermoon-62dc",
+    "name": "MakerMoon",
+    "url": "https://www.makermoon.com/",
+    "category": "utilidades",
+    "note": "[EN] Colección de generadores para diseño web",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "any-run-813b",
+    "name": "Any.run",
+    "url": "https://any.run/",
+    "category": "utilidades",
+    "note": "[EN] Sandbox interactivo para análisis de malware",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "hybrid-analysis-90fe",
+    "name": "Hybrid Analysis",
+    "url": "https://www.hybrid-analysis.com/",
+    "category": "utilidades",
+    "note": "[EN] Servicio de análisis de software malicioso en línea",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "altmails-3859",
+    "name": "AltMails",
+    "url": "https://altmails.com/",
+    "category": "utilidades",
+    "note": "Correo temporal que redirige los mensajes a tu correo personal. - Puedes dejar de recibir mensajes de ciertos emisores",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "disposable-gmail-4c73",
+    "name": "Disposable Gmail",
+    "url": "https://gmailnator.com/",
+    "category": "utilidades",
+    "note": "Utiliza servicios de Gmail de forma temporal",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "s-mailpro-2bc4",
+    "name": "s.MailPro",
+    "url": "https://smailpro.com/",
+    "category": "utilidades",
+    "note": "Servidores:. - Smailpro. - Gmail. - GoogleMail. - No permite escoger el servidor",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "am-i-unique-c1f4",
+    "name": "Am I Unique",
+    "url": "https://amiunique.org/",
+    "category": "utilidades",
+    "note": "Información sobre la posición del usuario en la red. - Investigación sobre la diversidad de huellas digitales en la web",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "sms-online-94d1",
+    "name": "SMS Online",
+    "url": "https://smstools.online/",
+    "category": "utilidades",
+    "sub": "Mensajes de Texto",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "getfreesmsnumber-e1a9",
+    "name": "GetFreeSMSNumber",
+    "url": "https://getfreesmsnumber.com/",
+    "category": "utilidades",
+    "sub": "Mensajes de Texto",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "receivesms-38d0",
+    "name": "ReceiveSMS",
+    "url": "https://www.receivesms.org/",
+    "category": "utilidades",
+    "sub": "Mensajes de Texto",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "smsfinders-0f1b",
+    "name": "SMSFinders",
+    "url": "https://smsfinders.com/",
+    "category": "utilidades",
+    "sub": "Mensajes de Texto",
+    "note": "",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "recibe-mensajes-de-texto-en-l-nea-3319",
+    "name": "Recibe mensajes de texto en línea",
+    "url": "https://hs3x.com/",
+    "category": "utilidades",
+    "sub": "Mensajes de Texto",
+    "note": "[EN] 4 números telefónicos de Estados Unidos disponibles. - Servicio de pago adicional para obtener un número personal",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "my-trash-mobile-b7ad",
+    "name": "My Trash Mobile",
+    "url": "https://www.mytrashmobile.com/",
+    "category": "utilidades",
+    "sub": "Mensajes de Texto",
+    "note": "[EN] Estados Unidos: 1. - Reino Unido: 1. - Canadá: 1",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "freeonlinephone-abf2",
+    "name": "FreeOnlinePhone",
+    "url": "https://www.freeonlinephone.org/",
+    "category": "utilidades",
+    "sub": "Mensajes de Texto",
+    "note": "[EN] Reino Unido: 2. - Estados Unidos: 3",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "freephonenum-cc00",
+    "name": "FreePhoneNum",
+    "url": "https://freephonenum.com/",
+    "category": "utilidades",
+    "sub": "Mensajes de Texto",
+    "note": "[EN] Estados Unidos: 10. - Canadá: 5",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "skyscanner-espa-ol-8246",
+    "name": "Skyscanner Español",
+    "url": "https://www.espanol.skyscanner.com/",
+    "category": "utilidades",
+    "note": "Búsqueda de vuelos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "privacy-58f7",
+    "name": "Privacy",
+    "url": "https://privacy.com/",
+    "category": "utilidades",
+    "note": "_Solo en Estados Unidos_. - Paga servicios web sin revelar tu tarjeta de crédito. - Recibe una tarjeta de crédito distinta por cada servicio. -…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "ffprofile-6d40",
+    "name": "FFProfile",
+    "url": "https://ffprofile.com/#start",
+    "category": "utilidades",
+    "note": "Crea perfiles de Firefox con configuraciones específicas",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "subdivx-718f",
+    "name": "Subdivx",
+    "url": "https://www.subdivx.com/",
+    "category": "utilidades",
+    "note": "Repositorio de subtítulos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "tusubtitulo-c1eb",
+    "name": "TuSubtitulo",
+    "url": "https://www.tusubtitulo.com/index.php",
+    "category": "utilidades",
+    "note": "Servicios de subtítulos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "subtitulamos-tv-39f5",
+    "name": "Subtitulamos TV",
+    "url": "https://www.subtitulamos.tv/",
+    "category": "utilidades",
+    "note": "Plataforma de subtítulos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "noisli-1567",
+    "name": "Noisli",
+    "url": "https://www.noisli.com/",
+    "category": "utilidades",
+    "note": "[EN] Genera un ambiente sonoro para concentrarte. - Sonidos disponibles: Lluvia, Rayos, Bosque, Viento, Hojas, Corrientes de agua, Río, Gotas, Entre…",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "userinterviews-eb9b",
+    "name": "UserInterviews",
+    "url": "https://www.userinterviews.com/studies/online?sort=-id",
+    "category": "utilidades",
+    "note": "[EN] Participa en entrevistas por webcam",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "teachers-pay-teachers-742a",
+    "name": "Teachers Pay Teachers",
+    "url": "https://www.teacherspayteachers.com/",
+    "category": "utilidades",
+    "note": "[EN] Venta de materiales educativos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "trigonesoft-rsm-864a",
+    "name": "Trigonesoft RSM",
+    "url": "https://play.google.com/store/apps/details?id=com.trigonesoft.rsm&hl=en_US",
+    "category": "utilidades",
+    "note": "[EN] App de gestión de biblioteca personal",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "julius-ai-7746",
+    "name": "Julius AI",
+    "url": "https://julius.ai",
+    "category": "utilidades",
+    "note": "[EN] Computación de datos con IA (uso limitado)",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "hugging-face-autonlp-de9a",
+    "name": "Hugging Face AutoNLP",
+    "url": "https://huggingface.co/autonlp",
+    "category": "utilidades",
+    "note": "[EN] Herramientas de aprendizaje automático de Hugging Face",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "hugging-face-models-41ef",
+    "name": "Hugging Face Models",
+    "url": "https://huggingface.co/models",
+    "category": "utilidades",
+    "note": "[EN] Datasets para entrenamiento de modelos de ML",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "archinstall-2711",
+    "name": "ArchInstall",
+    "url": "https://python-archinstall.readthedocs.io/en/latest/index.html",
+    "category": "utilidades",
+    "note": "[EN] Instalación simplificada de Arch Linux",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "potion-templates-ff5f",
+    "name": "Potion Templates",
+    "url": "https://potion.so/templates",
+    "category": "utilidades",
+    "note": "[EN] Colección de plantillas para Notion",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "notion-company-home-3555",
+    "name": "Notion Company Home",
+    "url": "https://easlo.notion.site/Company-Home-4a2ca7d4d25f48a8996ca3b36038fc97",
+    "category": "utilidades",
+    "note": "[EN] Ejemplo de plantilla de empresa para Notion",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "websiteiq-dbd4",
+    "name": "WebsiteIQ",
+    "url": "https://www.websiteiq.com/explore/",
+    "category": "utilidades",
+    "note": "[EN] Descubre y explora sitios web",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "crwd-92a8",
+    "name": "Crwd",
+    "url": "https://www.crwd.to/discord/",
+    "category": "utilidades",
+    "note": "[EN] Archivado público de servidores Discord para administradores",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "smartlook-1e10",
+    "name": "Smartlook",
+    "url": "https://www.smartlook.com/",
+    "category": "utilidades",
+    "note": "[EN] Analítica de comportamiento de usuarios: grabaciones de sesiones, mapas de calor, embudos",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "manolo-rocks-c8cd",
+    "name": "Manolo Rocks",
+    "url": "https://manolo.rocks/",
+    "category": "utilidades",
+    "note": "Buscador de personas que visitan entidades del Estado peruano",
+    "added": "2026-10-17"
+  },
+  {
+    "id": "c-digos-bancarios-banco-de-la-naci-n-882d",
+    "name": "Códigos Bancarios Banco de la Nación",
+    "url": "https://zonasegura1.bn.com.pe/CCIConsulta/Inicio",
+    "category": "utilidades",
+    "note": "Consulta de códigos bancarios y CCI",
+    "added": "2026-10-17"
+  }
+]

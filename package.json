@@ -4,21 +4,31 @@
   "author": "totallynotdavid",
   "type": "module",
   "scripts": {
-    "build": "vitepress build docs",
-    "check": "bun run lint && bun run build",
-    "dev": "vitepress dev docs",
-    "dev:lan": "vitepress dev docs --host 0.0.0.0",
+    "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist/server && bun scripts/prerender.ts",
+    "check": "bun run lint && bun run typecheck && bun run build",
+    "dev": "vite",
+    "dev:lan": "vite --host 0.0.0.0",
+    "typecheck": "tsc",
     "fix": "oxlint --fix && oxfmt .",
     "lint": "bun run lint:js && bun run lint:format && bun run lint:md",
     "lint:format": "oxfmt --check .",
     "lint:js": "oxlint --deny-warnings",
-    "lint:md": "markdownlint-cli2 '*.md' '.github/*.md' 'docs/**/*.md'",
-    "preview": "vitepress preview docs"
+    "lint:md": "markdownlint-cli2 '*.md' '.github/*.md'",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@types/bun": "^1.5.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "markdownlint-cli2": "^0.24.1",
     "oxfmt": "^0.78.0",
     "oxlint": "^1.93.0",
-    "vitepress": "2.0.0-alpha.21"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
   }
 }
