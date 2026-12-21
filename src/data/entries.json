@@ -379,7 +379,7 @@
   {
     "id": "border-image-para-bordes-y-degradados",
     "name": "border-image para bordes y degradados",
-    "url": "https://frontendmasters.com/blog/quick-trick-using-border-image-to-apply-and-overlay-gradient/",
+    "url": "https://blog.master.dev/quick-trick-using-border-image-to-apply-and-overlay-gradient/",
     "category": "desarrollo",
     "note": "Truco de CSS con border-image explicado en Frontend Masters.",
     "added": "2024-07-03",
@@ -474,7 +474,7 @@
   {
     "id": "runway",
     "name": "Runway",
-    "url": "https://runwayml.com/",
+    "url": "https://runway.com/",
     "category": "ia",
     "note": "Modelos de IA para generar y editar video.",
     "added": "2024-12-15",
@@ -700,7 +700,7 @@
   {
     "id": "ai-fluency",
     "name": "AI Fluency",
-    "url": "https://www.anthropic.com/ai-fluency",
+    "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
     "category": "aprender",
     "note": "Curso de Anthropic para colaborar con IA de forma efectiva.",
     "added": "2025-07-03",
@@ -939,7 +939,7 @@
   {
     "id": "inertia-js",
     "name": "Inertia.js",
-    "url": "https://inertiajs.com/",
+    "url": "https://laravel.com/inertia",
     "category": "desarrollo",
     "note": "Crea apps de una sola página sin separar el backend.",
     "added": "2026-05-25",
@@ -1038,7 +1038,7 @@
   {
     "id": "noted",
     "name": "Noted",
-    "url": "https://noted.lol/",
+    "url": "https://fossfeed.com/noted",
     "category": "aprender",
     "note": "Artículos y guías sobre software autohospedado.",
     "added": "2022-12-25",
@@ -1052,7 +1052,7 @@
   {
     "id": "railway",
     "name": "Railway",
-    "url": "https://railway.app/",
+    "url": "https://railway.com/",
     "category": "herramientas",
     "note": "Nube para desplegar apps, servidores y bases de datos.",
     "added": "2023-01-23",
@@ -1454,7 +1454,7 @@
   {
     "id": "mit-press-journals-b25b",
     "name": "MIT Press Journals",
-    "url": "https://www.mitpressjournals.org/action/showPublications",
+    "url": "https://direct.mit.edu/action/showPublications",
     "category": "biblioteca",
     "sub": "Academia",
     "note": "Colección completa de publicaciones del MIT",
@@ -1553,7 +1553,7 @@
   {
     "id": "forcoder-c8e7",
     "name": "forcoder",
-    "url": "https://forcoder.su/",
+    "url": "https://web.archive.org/web/20230118153117/https://forcoder.su/",
     "category": "biblioteca",
     "sub": "Informática",
     "note": "Libros de programación (8590) y videos de cursos (4990)",
@@ -1971,7 +1971,7 @@
   {
     "id": "weird-old-book-finder-ff62",
     "name": "Weird Old Book Finder",
-    "url": "https://weird-old-book-finder.glitch.me/",
+    "url": "https://www.weirdoldbookfinder.net/",
     "category": "busqueda",
     "note": "[EN] Encuentra libros antiguos y raros",
     "added": "2022-06-01"
@@ -2631,14 +2631,6 @@
     "icon": "icons/canal-ipe-0769.webp"
   },
   {
-    "id": "funimation-f708",
-    "name": "Funimation",
-    "url": "http://www.funimation.com/",
-    "category": "canales",
-    "note": "streaming de anime y distribución de DVD/Blu-ray",
-    "added": "2026-06-17"
-  },
-  {
     "id": "visualpolitik-e159",
     "name": "VisualPolitik",
     "url": "https://www.youtube.com/c/VisualPolitikTV",
@@ -3257,7 +3249,7 @@
   {
     "id": "waifu2x-657e",
     "name": "Waifu2x",
-    "url": "http://waifu2x.udp.jp/",
+    "url": "https://www.waifu2x.net/",
     "category": "herramientas",
     "note": "Mejora la resolución de imágenes usando redes neuronales convolucionales. Funciona mejor en imágenes de anime",
     "added": "2020-03-09"
@@ -4375,7 +4367,7 @@
   {
     "id": "wp-stash-63a8",
     "name": "WP Stash",
-    "url": "https://wpstash.io/",
+    "url": "https://web.archive.org/web/20200918075024/https://wpstash.io/",
     "category": "software",
     "sub": "PWA",
     "note": "Herramientas para WordPress",
@@ -4394,7 +4386,7 @@
   {
     "id": "uwp-apps-community-d6a7",
     "name": "UWP Apps Community",
-    "url": "https://uwpcommunity.com/projects/",
+    "url": "https://windowsappcommunity.com/projects/",
     "category": "software",
     "sub": "PWA",
     "note": "Proyectos de la comunidad UWP",
@@ -4464,7 +4456,7 @@
   {
     "id": "rss-para-redes-sociales-178c",
     "name": "RSS para Redes Sociales",
-    "url": "https://bootcamp.uxdesign.cc/how-i-set-up-my-social-media-diet-via-rss-4b1e936be09d",
+    "url": "https://medium.com/design-bootcamp/how-i-set-up-my-social-media-diet-via-rss-4b1e936be09d",
     "category": "utilidades",
     "note": "Visitar",
     "added": "2022-06-01"
@@ -4595,7 +4587,7 @@
   {
     "id": "qiskit-quantum-tools-7dd8",
     "name": "Qiskit Quantum Tools",
-    "url": "https://learn.qiskit.org/course/ch-prerequisites/environment-setup-guide-to-work-with-qiskit-textbook",
+    "url": "https://github.com/Qiskit/textbook/tree/main/notebooks/ch-prerequisites",
     "category": "utilidades",
     "note": "[EN] Herramientas para simulaciones cuánticas",
     "added": "2022-06-01",
@@ -4695,7 +4687,7 @@
   {
     "id": "pop-chart-lab-04bf",
     "name": "Pop Chart Lab",
-    "url": "https://www.popchartlab.com/",
+    "url": "https://popchart.co/",
     "category": "utilidades",
     "sub": "Camisetas y Merchandising",
     "note": "[EN] Diseño + datos = delicia; pósters y camisetas temáticas",
@@ -4918,15 +4910,6 @@
     "icon": "icons/workupload-2b30.webp"
   },
   {
-    "id": "firefox-send-4761",
-    "name": "Firefox Send",
-    "url": "https://send.firefox.com/",
-    "category": "utilidades",
-    "note": "Comparte archivos de forma simple y privada. - Límite de 1GB de forma anónima y 2.5GB para usuarios de Firefox. - Cifrado de extremo a extremo",
-    "added": "2020-03-09",
-    "icon": "icons/firefox-send-4761.webp"
-  },
-  {
     "id": "smash-198a",
     "name": "Smash",
     "url": "https://fromsmash.com/",
@@ -4983,7 +4966,7 @@
   {
     "id": "freebiebucket-fc25",
     "name": "Freebiebucket",
-    "url": "http://freebiebucket.com/",
+    "url": "https://web.archive.org/web/20210127204223/http://freebiebucket.com/",
     "category": "utilidades",
     "note": "[EN] Lista de productos y recursos. - Categorías:. - Design. - Productivity. - Stock Photos. - Domain & Naming. - Typography. - Social Media. -…",
     "added": "2020-03-09",
@@ -5031,7 +5014,7 @@
   {
     "id": "staticgen-f62b",
     "name": "StaticGen",
-    "url": "https://www.staticgen.com/",
+    "url": "https://jamstack.org/generators/",
     "category": "utilidades",
     "sub": "Multimedia",
     "note": "[EN] Directorio de generadores de sitios estáticos",
