@@ -1,0 +1,38 @@
+@layer components {
+  .rail-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .rail-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .rail-label {
+    color: var(--ink-muted);
+  }
+  .rail-link {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 24px;
+    color: var(--ink-muted);
+    transition: color 0.12s var(--ease);
+  }
+  .rail-link[aria-current] {
+    color: var(--ink);
+  }
+  .rail-link[aria-current]::after {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .rail-link:hover {
+      color: var(--ink);
+    }
+  }
+}

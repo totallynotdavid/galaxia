@@ -1,5 +1,6 @@
 @layer components {
   .main {
+    outline: none;
     margin-left: 268px;
     padding: 16px 16px 64px 0;
   }
@@ -39,7 +40,7 @@
       padding: 8px 16px 64px;
     }
     .title-row {
-      padding-top: 32px;
+      padding-top: 12px;
       flex-direction: column;
     }
     .filter-bar {

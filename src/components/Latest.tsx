@@ -1,5 +1,6 @@
 import { listed } from "../data/review.ts";
 import { describe } from "../describe.ts";
+import { Icon } from "./Icon.tsx";
 import "./Latest.css";
 
 const newest = listed
@@ -19,8 +20,13 @@ export function Latest() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          <span className="latest-name">{entry.name}</span>
-          <span className="latest-note">{describe(entry)}</span>
+          <span className="latest-tile">
+            <Icon entry={entry} />
+          </span>
+          <span className="latest-text">
+            <span className="latest-name">{entry.name}</span>
+            <span className="latest-note">{describe(entry)}</span>
+          </span>
         </a>
       ))}
     </section>
