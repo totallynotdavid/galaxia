@@ -1,3 +1,15 @@
+/* Registered so the fade can animate: an unregistered length would jump. */
+@property --pills-fade-start {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --pills-fade-end {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+
 @layer components {
   .pills {
     display: flex;
@@ -6,6 +18,7 @@
     min-width: 0;
   }
   .pill {
+    position: relative;
     height: 28px;
     padding: 0 12px;
     border-radius: 9999px;
@@ -15,30 +28,79 @@
     transition-duration: 0.12s;
     transition-timing-function: var(--ease);
   }
+  /* Half the gap on each side: neighbouring hit areas meet, never overlap. */
+  .pill::before {
+    content: "";
+    position: absolute;
+    inset: -4px;
+  }
   .pill[aria-pressed="true"] {
     background: var(--ink);
     color: var(--paper);
   }
   .pill:active {
-    transform: scale(0.97);
+    transform: scale(0.96);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .pill[aria-pressed="false"]:hover {
+      color: var(--ink);
+    }
   }
 
   @media (max-width: 759px) {
+    /* The padding keeps focus rings and hit areas inside the scroll box; the
+       margin gives the space back and lets the row reach the screen edge. */
     .pills {
       flex-wrap: nowrap;
+      margin: -4px 0 -4px -16px;
+      padding: 4px 4px 4px 16px;
       overflow-x: auto;
+      overscroll-behavior-x: contain;
       scrollbar-width: none;
     }
     .pill {
       flex: none;
-      min-height: 36px;
+      height: 36px;
       white-space: nowrap;
+    }
+
+    /* A row that does not overflow has an inactive timeline, so no fade. */
+    @supports (animation-timeline: scroll(self inline)) {
+      .pills {
+        mask-image: linear-gradient(
+          to right,
+          transparent,
+          black var(--pills-fade-start),
+          black calc(100% - var(--pills-fade-end)),
+          transparent
+        );
+        animation: pills-fade linear both;
+        animation-timeline: scroll(self inline);
+      }
     }
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .pill {
-      transition-property: opacity, color, background-color;
+    .pill:active {
+      transform: none;
     }
+  }
+}
+
+@keyframes pills-fade {
+  from {
+    --pills-fade-start: 0px;
+    --pills-fade-end: 32px;
+  }
+  15% {
+    --pills-fade-start: 32px;
+  }
+  85% {
+    --pills-fade-end: 32px;
+  }
+  to {
+    --pills-fade-start: 32px;
+    --pills-fade-end: 0px;
   }
 }

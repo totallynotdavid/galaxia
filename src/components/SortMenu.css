@@ -1,0 +1,119 @@
+@layer components {
+  .sort {
+    position: relative;
+    flex: none;
+    margin-inline-start: auto;
+  }
+  .sort svg {
+    flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .sort-trigger {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    height: 28px;
+    padding-inline: 12px 8px;
+    border-radius: 9999px;
+    background: var(--pill);
+    color: var(--ink-muted);
+    white-space: nowrap;
+    transition-property: color, transform;
+    transition-duration: 0.12s;
+    transition-timing-function: var(--ease);
+  }
+  .sort-trigger::before {
+    content: "";
+    position: absolute;
+    inset: -6px 0;
+  }
+  .sort-trigger[aria-expanded="true"] {
+    color: var(--ink);
+  }
+  .sort-trigger:active {
+    transform: scale(0.96);
+  }
+
+  .sort-menu {
+    position: absolute;
+    inset-block-start: calc(100% + 8px);
+    inset-inline-end: 0;
+    min-width: 168px;
+    padding: 4px;
+    border-radius: 14px;
+    background: var(--paper);
+    box-shadow:
+      0 0 0 1px oklch(0 0 0 / 0.06),
+      0 2px 4px oklch(0 0 0 / 0.04),
+      0 12px 24px -8px oklch(0 0 0 / 0.14);
+    transform-origin: top right;
+    transform: scale(0.95);
+    opacity: 0;
+    visibility: hidden;
+    transition-property: opacity, transform, visibility;
+    transition-duration: 0.1s;
+    transition-timing-function: var(--ease);
+  }
+  .sort-menu[data-open="true"] {
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+    transition-duration: 0.16s;
+    /* Visibility switches at once: focus moves into the menu as it opens, and
+       a hidden item refuses it. */
+    transition-property: opacity, transform;
+  }
+
+  .sort-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    height: 40px;
+    padding-inline: 12px;
+    border-radius: 10px;
+    text-align: start;
+    white-space: nowrap;
+  }
+  .sort-option:focus-visible {
+    outline-offset: -2px;
+  }
+  .sort-option[aria-checked="false"] svg {
+    visibility: hidden;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .sort-trigger:hover {
+      color: var(--ink);
+    }
+    .sort-option:hover {
+      background: var(--surface);
+    }
+  }
+
+  @media (max-width: 759px) {
+    .sort-trigger {
+      height: 36px;
+    }
+    .sort-trigger::before {
+      inset: -4px 0;
+    }
+    .sort-option {
+      height: 44px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .sort-trigger:active,
+    .sort-menu {
+      transform: none;
+    }
+  }
+}

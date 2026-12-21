@@ -7,6 +7,7 @@ import { Masonry } from "./Masonry.tsx";
 import { Pills } from "./Pills.tsx";
 import { Rail } from "./Rail.tsx";
 import { Search } from "./Search.tsx";
+import { SortMenu } from "./SortMenu.tsx";
 
 const base = import.meta.env.BASE_URL;
 
@@ -14,12 +15,6 @@ const sorters: Record<Sort, (a: Entry, b: Entry) => number> = {
   recent: (a, b) => b.added.localeCompare(a.added),
   oldest: (a, b) => a.added.localeCompare(b.added),
   name: (a, b) => a.name.localeCompare(b.name, "es"),
-};
-
-const sortLabels: Record<Sort, string> = {
-  recent: "Reciente",
-  oldest: "Antiguo",
-  name: "A–Z",
 };
 
 function normalize(text: string) {
@@ -57,19 +52,7 @@ export function FeedPage({ category }: { category: Category }) {
         </header>
         <div className="filter-bar">
           <Pills subs={category.subs} active={sub} onSelect={setSub} />
-          <label className="sort">
-            <span className="visually-hidden">Orden</span>
-            <select
-              value={sort}
-              onChange={(event) => setSort(event.target.value as Sort)}
-            >
-              {(Object.keys(sortLabels) as Sort[]).map((key) => (
-                <option key={key} value={key}>
-                  {sortLabels[key]}
-                </option>
-              ))}
-            </select>
-          </label>
+          <SortMenu value={sort} onChange={setSort} />
         </div>
         {items.length === 0 ? (
           <p className="empty">Sin resultados para «{query.trim()}».</p>
