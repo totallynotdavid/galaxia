@@ -1756,7 +1756,7 @@
     "name": "FilePursuit",
     "url": "https://filepursuit.com/",
     "category": "busqueda",
-    "note": "[EN] Motor de búsqueda con su propio indizador web.. Búsqueda por categorías en directorios públicos.. Navegar manualmente directorios públicos.. Filtro…",
+    "note": "[EN] Motor de búsqueda con su propio indizador web. Búsqueda por categorías en directorios públicos. Navegar manualmente directorios públicos. Filtro…",
     "added": "2020-03-09"
   },
   {
@@ -1789,7 +1789,7 @@
     "url": "https://filechef.com/",
     "category": "busqueda",
     "sub": "Google",
-    "note": "[EN] Series de televisión, películas y videos.. Libros.. Música.. Software y videojuegos.. Imágenes.. Entre otros",
+    "note": "[EN] Series de televisión, películas y videos. Libros. Música. Software y videojuegos. Imágenes. Entre otros",
     "added": "2020-03-09"
   },
   {
@@ -1817,7 +1817,7 @@
     "url": "https://doyou.needmorehdd.space/",
     "category": "busqueda",
     "sub": "Google",
-    "note": "[EN] Series de televisión, películas y videos.. Libros.. Música.. Software y videojuegos.. Imágenes.. ISO/DMG",
+    "note": "[EN] Series de televisión, películas y videos. Libros. Música. Software y videojuegos. Imágenes. ISO/DMG",
     "added": "2020-03-09"
   },
   {
@@ -1826,7 +1826,7 @@
     "url": "https://lumpysoft.com/",
     "category": "busqueda",
     "sub": "Google",
-    "note": "[EN] Videos, audios, libros, imágenes, software, videojuegos, comprimidos.. Código abierto en GitHub",
+    "note": "[EN] Videos, audios, libros, imágenes, software, videojuegos, comprimidos. Código abierto en GitHub",
     "added": "2020-03-09"
   },
   {
@@ -1843,7 +1843,7 @@
     "name": "OD-Search",
     "url": "https://github.com/kevgk/OD-Search",
     "category": "busqueda",
-    "note": "[EN] Extensión para Firefox.. No servicios de terceros.. No depende de servidores de terceros.. No publicidad.. Filtros por tiempo y exclusión de…",
+    "note": "[EN] Extensión para Firefox. No servicios de terceros. No depende de servidores de terceros. No publicidad. Filtros por tiempo y exclusión de…",
     "added": "2020-03-09"
   },
   {
@@ -1851,7 +1851,7 @@
     "name": "Open Directory Finder",
     "url": "https://ewasion.github.io/opendirectory-finder/",
     "category": "busqueda",
-    "note": "[EN] Aplicación web.. Series de televisión, películas y videos.. Libros.. Música.. Software y videojuegos.. Imágenes.. Entre otros.. Motores: Google…",
+    "note": "[EN] Aplicación web. Series de televisión, películas y videos. Libros. Música. Software y videojuegos. Imágenes. Entre otros. Motores: Google…",
     "added": "2020-03-09"
   },
   {
@@ -1883,7 +1883,7 @@
     "name": "Course Hunter",
     "url": "https://coursehunter.org/",
     "category": "busqueda",
-    "note": "[EN] Cursos y clases de pago y gratuitas de distintos institutos y universidades.. Lista de recursos de aprendizaje en la web",
+    "note": "[EN] Cursos y clases de pago y gratuitas de distintos institutos y universidades. Lista de recursos de aprendizaje en la web",
     "added": "2020-03-09"
   },
   {
@@ -2968,7 +2968,7 @@
     "name": "Almacenamiento ilimitado en Google Drive",
     "url": "https://github.com/stewartmcgown/uds",
     "category": "herramientas",
-    "note": "Almacena ilimitadamente en Google Drive a través de Google Docs.. Descarga cualquier archivo almacenado.. Separa archivos binarios en Google Docs con…",
+    "note": "Almacena ilimitadamente en Google Drive a través de Google Docs. Descarga cualquier archivo almacenado. Separa archivos binarios en Google Docs con…",
     "added": "2020-03-09"
   },
   {
@@ -2985,7 +2985,7 @@
     "name": "Filebot De pago",
     "url": "https://www.filebot.net/",
     "category": "herramientas",
-    "note": "Organizar y renombrar películas y series de televisión:. Información de TheTVDB, AniDB o TVmaze.. Revertir al nombre original usando historial…",
+    "note": "Organizar y renombrar películas y series de televisión:. Información de TheTVDB, AniDB o TVmaze. Revertir al nombre original usando historial…",
     "added": "2020-03-09",
     "icon": "icons/filebot-de-pago-06f9.webp"
   },
@@ -2994,7 +2994,7 @@
     "name": "Picard",
     "url": "https://picard.musicbrainz.org/",
     "category": "herramientas",
-    "note": "Organizar música incluso sin metadatos: a través de huella digital de audio (AcousticID).. Insertar metadatos.. Complementos disponibles",
+    "note": "Organizar música incluso sin metadatos: a través de huella digital de audio (AcousticID). Insertar metadatos. Complementos disponibles",
     "added": "2020-03-09"
   },
   {
@@ -3002,7 +3002,7 @@
     "name": "FFsubsync",
     "url": "https://github.com/smacke/ffsubsync",
     "category": "herramientas",
-    "note": "Reordenar la sincronización de subtítulos.. Interfaz de líneas de comandos.. Escrito en lenguaje Python.. Requerido: FFmpeg, Python",
+    "note": "Reordenar la sincronización de subtítulos. Interfaz de líneas de comandos. Escrito en lenguaje Python. Requerido: FFmpeg, Python",
     "added": "2021-04-05"
   },
   {
@@ -3010,7 +3010,7 @@
     "name": "NetLimiter",
     "url": "https://netlimiter.com/",
     "category": "herramientas",
-    "note": "Control de tráfico de internet.. Herramienta de monitoreo de internet.. Bloquear conexión a ciertas aplicaciones.. Establecer cuotas límite para…",
+    "note": "Control de tráfico de internet. Herramienta de monitoreo de internet. Bloquear conexión a ciertas aplicaciones. Establecer cuotas límite para…",
     "added": "2020-03-09",
     "icon": "icons/netlimiter-3748.webp"
   },
@@ -3019,7 +3019,7 @@
     "name": "uGet",
     "url": "https://ugetdm.com/",
     "category": "herramientas",
-    "note": "Descarga multiconexión.. Monitoreo del portapapeles.. Descarga y unión del mismo archivo de varios servidores",
+    "note": "Descarga multiconexión. Monitoreo del portapapeles. Descarga y unión del mismo archivo de varios servidores",
     "added": "2020-03-09"
   },
   {
@@ -3154,7 +3154,7 @@
     "name": "Roam Research De pago Gratuito",
     "url": "https://roamresearch.com/",
     "category": "herramientas",
-    "note": "Simple y práctico.. Sincronización de notas.. Posee diversos atajos de teclado",
+    "note": "Simple y práctico. Sincronización de notas. Posee diversos atajos de teclado",
     "added": "2020-03-09",
     "icon": "icons/roam-research-de-pago-gratuito-f77d.webp"
   },
@@ -3163,7 +3163,7 @@
     "name": "Manifest",
     "url": "https://www.manifest.app/",
     "category": "herramientas",
-    "note": "Simple y práctico.. Anónimo y \"seguro\" (se almacena en el navegador de forma local).. Modo oscuro disponible",
+    "note": "Simple y práctico. Anónimo y \"seguro\" (se almacena en el navegador de forma local). Modo oscuro disponible",
     "added": "2020-03-09",
     "icon": "icons/manifest-64ea.webp"
   },
@@ -3180,7 +3180,7 @@
     "name": "write.as",
     "url": "https://write.as/",
     "category": "herramientas",
-    "note": "Simple y práctico.. Permite publicar en varios sitios a la vez: Tumblr, Ghost, Mastodon, Pleroma",
+    "note": "Simple y práctico. Permite publicar en varios sitios a la vez: Tumblr, Ghost, Mastodon, Pleroma",
     "added": "2020-03-09",
     "icon": "icons/write-as-6349.webp"
   },
@@ -3189,7 +3189,7 @@
     "name": "DeepL De pago Gratuito",
     "url": "https://www.deepl.com/es/translator",
     "category": "herramientas",
-    "note": "Lenguajes disponibles incluyen: Inglés, Español, Alemán, Chino, Francés, Portugués, Italiano, Polaco, Ruso, Neerlandés.. La versión gratuita tiene un…",
+    "note": "Lenguajes disponibles incluyen: Inglés, Español, Alemán, Chino, Francés, Portugués, Italiano, Polaco, Ruso, Neerlandés. La versión gratuita tiene un…",
     "added": "2020-03-09",
     "icon": "icons/deepl-de-pago-gratuito-c680.webp"
   },
@@ -3207,7 +3207,7 @@
     "name": "Image Operations",
     "url": "https://imgops.com/",
     "category": "herramientas",
-    "note": "Pega o sube una imagen o enlace.. También puedes insertar imgops.com/[] para automatizar la búsqueda.. Edición básica de imágenes: Plataforma nativa…",
+    "note": "Pega o sube una imagen o enlace. También puedes insertar imgops.com/[] para automatizar la búsqueda. Edición básica de imágenes: Plataforma nativa…",
     "added": "2020-03-09",
     "icon": "icons/image-operations-828c.webp"
   },
@@ -3225,7 +3225,7 @@
     "name": "Regex Info",
     "url": "http://exif.regex.info/",
     "category": "herramientas",
-    "note": "EXIF/XMP/GPS.. Miniaturas ocultas.. Datos sobre la ubicación.. Modelo de la cámara.. Fecha, entre otros",
+    "note": "EXIF/XMP/GPS. Miniaturas ocultas. Datos sobre la ubicación. Modelo de la cámara. Fecha, entre otros",
     "added": "2020-03-09"
   },
   {
@@ -3233,7 +3233,7 @@
     "name": "Meta Pics",
     "url": "http://metapicz.com/",
     "category": "herramientas",
-    "note": "Miniaturas ocultas.. Datos sobre la ubicación.. Modelo de la cámara.. Fecha, entre otros",
+    "note": "Miniaturas ocultas. Datos sobre la ubicación. Modelo de la cámara. Fecha, entre otros",
     "added": "2020-03-09"
   },
   {
@@ -3241,7 +3241,7 @@
     "name": "Page Headers",
     "url": "https://pageheaders.com/",
     "category": "herramientas",
-    "note": "Edad del archivo (imagen).. Tipo de archivo.. Tipo de hospedaje",
+    "note": "Edad del archivo (imagen). Tipo de archivo. Tipo de hospedaje",
     "added": "2020-03-09"
   },
   {
@@ -3249,7 +3249,7 @@
     "name": "Rex Swain's HTTP Viewer",
     "url": "http://www.rexswain.com/",
     "category": "herramientas",
-    "note": "Edad del archivo (imagen).. Tipo de archivo.. Tipo de hospedaje",
+    "note": "Edad del archivo (imagen). Tipo de archivo. Tipo de hospedaje",
     "added": "2020-03-09"
   },
   {
@@ -3265,15 +3265,15 @@
     "name": "Waifu2x",
     "url": "http://waifu2x.udp.jp/",
     "category": "herramientas",
-    "note": "Mejora la resolución de imágenes usando redes neuronales convolucionales.. Funciona mejor en imágenes de anime",
+    "note": "Mejora la resolución de imágenes usando redes neuronales convolucionales. Funciona mejor en imágenes de anime",
     "added": "2020-03-09"
   },
   {
     "id": "waifu-2x-cafee-gui-6dd5",
-    "name": "[+] waifu-2x-cafee GUI",
+    "name": "waifu2x-caffe GUI",
     "url": "https://github.com/lltcggie/waifu2x-caffe",
     "category": "herramientas",
-    "note": "Requerido: GPU Nvidia.. Disponible en varios idiomas: Inglés, Japonés, Chino simplificado, Chino tradicional, Coreano, Turco, Español, Francés",
+    "note": "Requerido: GPU Nvidia. Disponible en varios idiomas: Inglés, Japonés, Chino simplificado, Chino tradicional, Coreano, Turco, Español, Francés",
     "added": "2020-03-09",
     "icon": "icons/waifu-2x-cafee-gui-6dd5.webp"
   },
@@ -3395,7 +3395,7 @@
     "name": "HandBrake",
     "url": "https://handbrake.fr/",
     "category": "herramientas",
-    "note": "Convierte videos de cualquier formato a casi cualquier formato.. Opciones preconfiguradas.. Formatos disponibles:. Contenedor de archivos: .mp4…",
+    "note": "Convierte videos de cualquier formato a casi cualquier formato. Opciones preconfiguradas. Formatos disponibles:. Contenedor de archivos: .mp4…",
     "added": "2020-03-09",
     "icon": "icons/handbrake-010c.webp"
   },
@@ -3413,7 +3413,7 @@
     "name": "Cream API",
     "url": "https://cs.rin.ru/forum/viewtopic.php?t=70576",
     "category": "herramientas",
-    "note": "Desbloquear episodios descargables en Steam.. Funciona con todas las versiones conocidas de SteamApps (2 al 8).. Funciona con todas las versiones…",
+    "note": "Desbloquear episodios descargables en Steam. Funciona con todas las versiones conocidas de SteamApps (2 al 8). Funciona con todas las versiones…",
     "added": "2020-03-09",
     "icon": "icons/cream-api-f39c.webp"
   },
@@ -3422,7 +3422,7 @@
     "name": "RipMeApp Imágenes",
     "url": "https://github.com/RipMeApp/ripme",
     "category": "herramientas",
-    "note": "Requerido: Java.. Lista completa de sitios soportados.. Descarga imágenes en grupo y videos.. Revisa direcciones en búsqueda de nuevas…",
+    "note": "Requerido: Java. Lista completa de sitios soportados. Descarga imágenes en grupo y videos. Revisa direcciones en búsqueda de nuevas…",
     "added": "2020-03-09",
     "icon": "icons/ripmeapp-im-genes-b18f.webp"
   },
@@ -3431,7 +3431,7 @@
     "name": "gallery-dl Imágenes",
     "url": "https://github.com/mikf/gallery-dl",
     "category": "herramientas",
-    "note": "Requerido: Python 3.4+, Requests, youtube-dl para descarga de videos.. A través de la línea de comando.. Descargar galerías de imágenes y…",
+    "note": "Requerido: Python 3.4+, Requests, youtube-dl para descarga de videos. A través de la línea de comando. Descargar galerías de imágenes y…",
     "added": "2020-03-09",
     "icon": "icons/gallery-dl-im-genes-02b4.webp"
   },
@@ -3440,7 +3440,7 @@
     "name": "snscrape Redes sociales",
     "url": "https://github.com/JustAnotherArchivist/snscrape",
     "category": "herramientas",
-    "note": "Requerido: Python 3.6+, libxml2, libxslt.. Búsqueda de perfiles usuario, hashtags, búsquedas en redes sociales.. Sitios soportados: Facebook, Gab…",
+    "note": "Requerido: Python 3.6+, libxml2, libxslt. Búsqueda de perfiles usuario, hashtags, búsquedas en redes sociales. Sitios soportados: Facebook, Gab…",
     "added": "2020-03-09",
     "icon": "icons/snscrape-redes-sociales-f8d9.webp"
   },
@@ -3467,7 +3467,7 @@
     "name": "Webrecorder. Web Archiving Integration Layer",
     "url": "https://webrecorder.net/",
     "category": "herramientas",
-    "note": "Archivado de sitios web en general.. Herramientas Incluidas: Heritrix 3.2.0, OpenWayback 2.4.0, Apache Tomcat, PyInstaller, MemGator",
+    "note": "Archivado de sitios web en general. Herramientas Incluidas: Heritrix 3.2.0, OpenWayback 2.4.0, Apache Tomcat, PyInstaller, MemGator",
     "added": "2020-03-09"
   },
   {
@@ -3475,7 +3475,7 @@
     "name": "chimera",
     "url": "https://notabug.org/Aesir/chimera",
     "category": "herramientas",
-    "note": "Descarga música directamente desde servidores de pago.. Interfaz API disponible",
+    "note": "Descarga música directamente desde servidores de pago. Interfaz API disponible",
     "added": "2020-03-09",
     "icon": "icons/chimera-32ee.webp"
   },
@@ -3484,7 +3484,7 @@
     "name": "Crunchyroll Downloader",
     "url": "https://github.com/ThePBone/CrunchyrollDownloader",
     "category": "herramientas",
-    "note": "Descarga episodios completos en .mp4.. Descarga listas de reproducción de emisión directa .m3u HLS.. Eliminar restricciones regionales (proxy nativo…",
+    "note": "Descarga episodios completos en .mp4. Descarga listas de reproducción de emisión directa .m3u HLS. Eliminar restricciones regionales (proxy nativo…",
     "added": "2020-03-09",
     "icon": "icons/crunchyroll-downloader-fd49.webp"
   },
@@ -3493,7 +3493,7 @@
     "name": "Deezloader Remix Deezer",
     "url": "https://notabug.org/RemixDevs/DeezloaderRemix",
     "category": "herramientas",
-    "note": "Descarga de forma directa de los servidores de Deezer.. Descarga en formato .mp3 y .flac.. Busca y descubre música en la misma aplicación.. Descarga…",
+    "note": "Descarga de forma directa de los servidores de Deezer. Descarga en formato .mp3 y .flac. Busca y descubre música en la misma aplicación. Descarga…",
     "added": "2020-03-09",
     "icon": "icons/deezloader-remix-deezer-b729.webp"
   },
@@ -3502,7 +3502,7 @@
     "name": "GooBooDoo Google Play Books",
     "url": "https://github.com/vaibhavk97/GoBooDo",
     "category": "herramientas",
-    "note": "Descarga libros con vista previa disponible de Google Libros y proxys.. Compilado en Python, requerido: requests, bs4, Pillow, fpdf, html5lib",
+    "note": "Descarga libros con vista previa disponible de Google Libros y proxys. Compilado en Python, requerido: requests, bs4, Pillow, fpdf, html5lib",
     "added": "2020-03-09",
     "icon": "icons/gooboodoo-google-play-books-5dcf.webp"
   },
@@ -3511,7 +3511,7 @@
     "name": "Raccoon Google Play Store",
     "url": "https://raccoon.onyxbits.de/",
     "category": "herramientas",
-    "note": "Desarrollado en Java.. Descarga .apk de los servidores de Google.. Evita bloqueos regionales.. Instala \"split apk\".. Descarga versiones anteriores…",
+    "note": "Desarrollado en Java. Descarga .apk de los servidores de Google. Evita bloqueos regionales. Instala \"split apk\". Descarga versiones anteriores…",
     "added": "2020-03-09"
   },
   {
@@ -3519,7 +3519,7 @@
     "name": "Megabasterd Mega",
     "url": "https://github.com/tonikelope/megabasterd",
     "category": "herramientas",
-    "note": "Compilado en Java.. Evita los límites de los servidores de Mega.nz.. Interfaz de usuario pésimo.. Actualizaciones constantes",
+    "note": "Compilado en Java. Evita los límites de los servidores de Mega.nz. Interfaz de usuario pésimo. Actualizaciones constantes",
     "added": "2020-03-09",
     "icon": "icons/megabasterd-mega-73b5.webp"
   },
@@ -3528,7 +3528,7 @@
     "name": "Udeler GUI Udemy",
     "url": "https://github.com/FaisalUmair/udemy-downloader-gui",
     "category": "herramientas",
-    "note": "Necesario una cuenta de pago de Udemy.. Funciones: Calidad de video, varios cursos a la vez, pausar y continuar la descarga, escoge el directorio de…",
+    "note": "Necesario una cuenta de pago de Udemy. Funciones: Calidad de video, varios cursos a la vez, pausar y continuar la descarga, escoge el directorio de…",
     "added": "2020-03-09",
     "icon": "icons/udeler-gui-udemy-4da7.webp"
   },
@@ -3537,7 +3537,7 @@
     "name": "Instagram Scraper",
     "url": "https://github.com/dankmemes/instagram-scraper",
     "category": "herramientas",
-    "note": "Compilado en Python.. Perfiles privados (siempre y cuando tengas acceso) o públicos.. Hashtags",
+    "note": "Compilado en Python. Perfiles privados (siempre y cuando tengas acceso) o públicos. Hashtags",
     "added": "2020-03-09",
     "icon": "icons/instagram-scraper-fb60.webp"
   },
@@ -3546,7 +3546,7 @@
     "name": "Instaloader",
     "url": "https://instaloader.github.io/",
     "category": "herramientas",
-    "note": "Compilado en Python.. Perfiles privados (siempre y cuando tengas acceso) o públicos.. Historias, noticias, imágenes guardadas, descripción de…",
+    "note": "Compilado en Python. Perfiles privados (siempre y cuando tengas acceso) o públicos. Historias, noticias, imágenes guardadas, descripción de…",
     "added": "2020-03-09"
   },
   {
@@ -3554,7 +3554,7 @@
     "name": "PyInstaLive",
     "url": "https://github.com/notcammy/PyInstaLive",
     "category": "herramientas",
-    "note": "Compilado en Python.. Funciones: Transmisiones en vivo (también detecta transmisiones en vivo donde el usuario específico está de invitado)…",
+    "note": "Compilado en Python. Funciones: Transmisiones en vivo (también detecta transmisiones en vivo donde el usuario específico está de invitado)…",
     "added": "2020-03-09",
     "icon": "icons/pyinstalive-7a59.webp"
   },
@@ -3563,7 +3563,7 @@
     "name": "InstaLooter",
     "url": "https://github.com/althonos/InstaLooter",
     "category": "herramientas",
-    "note": "Descargar cualquier video o imagen de un perfil de usuario sin hacer uso del API de Instagram.. Requerido: coloredlogs, dateutil, docopt, fs…",
+    "note": "Descargar cualquier video o imagen de un perfil de usuario sin hacer uso del API de Instagram. Requerido: coloredlogs, dateutil, docopt, fs…",
     "added": "2020-03-09",
     "icon": "icons/instalooter-de43.webp"
   },
@@ -3572,7 +3572,7 @@
     "name": "timesearch",
     "url": "https://github.com/voussoir/timesearch",
     "category": "herramientas",
-    "note": "Archivado de subreddits.. Requerido: markdown, praw, voussoirkit",
+    "note": "Archivado de subreddits. Requerido: markdown, praw, voussoirkit",
     "added": "2020-03-09",
     "icon": "icons/timesearch-c56a.webp"
   },
@@ -3581,7 +3581,7 @@
     "name": "Reddit Media Downloader",
     "url": "https://github.com/shadowmoose/RedditDownloader",
     "category": "herramientas",
-    "note": "Escanear comentarios y entradas de distintos sitios de Reddit en búsqueda de imágenes o videos.. Ejemplos: lista de tus fotos a favor, lista de…",
+    "note": "Escanear comentarios y entradas de distintos sitios de Reddit en búsqueda de imágenes o videos. Ejemplos: lista de tus fotos a favor, lista de…",
     "added": "2020-03-09",
     "icon": "icons/reddit-media-downloader-c3b0.webp"
   },
@@ -3624,7 +3624,7 @@
     "name": "APKCombo Google Play Store",
     "url": "https://apkcombo.com/es-pe/apk-downloader/",
     "category": "herramientas",
-    "note": "Descarga desde los servidores de la tienda de Google.. Evita restricciones regionales.. Opciones múltiples:. Tipo de dispositivo (Por defecto…",
+    "note": "Descarga desde los servidores de la tienda de Google. Evita restricciones regionales. Opciones múltiples:. Tipo de dispositivo (Por defecto…",
     "added": "2020-03-09",
     "icon": "icons/apkcombo-google-play-store-11d9.webp"
   },
@@ -3726,7 +3726,7 @@
     "url": "https://hellotimo.co/",
     "category": "herramientas",
     "sub": "Organización del tiempo",
-    "note": "Simple y bonita interfaz.. Funciones:. Seguimiento de tareas. Modo oscuro",
+    "note": "Simple y bonita interfaz. Funciones:. Seguimiento de tareas. Modo oscuro",
     "added": "2020-03-09"
   },
   {
@@ -3735,7 +3735,7 @@
     "url": "https://todohq.co/",
     "category": "herramientas",
     "sub": "Organización del tiempo",
-    "note": "Simple y bonita interfaz.. Funciones:. Crea listas de tareas. Sincronización. Modo oscuro",
+    "note": "Simple y bonita interfaz. Funciones:. Crea listas de tareas. Sincronización. Modo oscuro",
     "added": "2020-03-09"
   },
   {
