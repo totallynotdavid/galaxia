@@ -29,7 +29,7 @@
   },
   {
     "id": "sr-ht",
-    "name": "sr.ht",
+    "name": "Bibliogram",
     "url": "https://sr.ht/~cadence/bibliogram/",
     "category": "utilidades",
     "note": "",
@@ -49,20 +49,6 @@
       "height": 320
     },
     "icon": "icons/nitter-2.webp"
-  },
-  {
-    "id": "yotter-2",
-    "name": "Yotter",
-    "url": "https://github.com/ytorg/Yotter#public-instances",
-    "category": "utilidades",
-    "note": "",
-    "added": "2021-03-19",
-    "image": {
-      "src": "img/yotter-2.webp",
-      "width": 640,
-      "height": 320
-    },
-    "icon": "icons/yotter-2.webp"
   },
   {
     "id": "libreddit-2",
@@ -94,7 +80,7 @@
   },
   {
     "id": "sr-ht-2",
-    "name": "sr.ht",
+    "name": "gtranslate",
     "url": "https://sr.ht/~yerinalexey/gtranslate/",
     "category": "utilidades",
     "note": "",
@@ -103,7 +89,7 @@
   },
   {
     "id": "cloudflare-com",
-    "name": "cloudflare.com",
+    "name": "Cloudflare Radar",
     "url": "https://radar.cloudflare.com/?date_filter=last_24_hours",
     "category": "busqueda",
     "note": "",
@@ -225,7 +211,7 @@
   },
   {
     "id": "start-me",
-    "name": "Start.me",
+    "name": "OSINT Inception",
     "url": "https://start.me/p/Pwy0X4/osint-inception",
     "category": "herramientas",
     "note": "",
@@ -247,7 +233,7 @@
   },
   {
     "id": "scask-ru",
-    "name": "scask.ru",
+    "name": "Scask",
     "url": "https://web.archive.org/web/20221013131415/https://scask.ru/index.php",
     "category": "aprender",
     "note": "",
@@ -335,7 +321,7 @@
   },
   {
     "id": "millersville-edu",
-    "name": "millersville.edu",
+    "name": "Linear Algebra (Bikenaga)",
     "url": "https://sites.millersville.edu/bikenaga/linear-algebra/",
     "category": "aprender",
     "note": "",
@@ -344,7 +330,7 @@
   },
   {
     "id": "exploring-javascript-temporarily-offline",
-    "name": "Exploring JavaScript: temporarily offline",
+    "name": "Exploring JavaScript",
     "url": "https://exploringjs.com/",
     "category": "aprender",
     "note": "",
@@ -369,7 +355,7 @@
   },
   {
     "id": "wolfram-blog-news-views-and-insights-fro",
-    "name": "Wolfram Blog: News, Views and Insights from Wolfra",
+    "name": "Learning Differential Equations in 10 Hours or Fewer",
     "url": "https://blog.wolfram.com/2022/01/19/learning-differential-equations-in-10-hours-or-fewer-with-the-wolfram-language/",
     "category": "aprender",
     "note": "",
@@ -392,7 +378,7 @@
   },
   {
     "id": "tailwindcss-com",
-    "name": "tailwindcss.com",
+    "name": "Tailwind Play",
     "url": "https://play.tailwindcss.com/",
     "category": "herramientas",
     "note": "",
@@ -512,7 +498,7 @@
   },
   {
     "id": "github-io",
-    "name": "github.io",
+    "name": "Curso de Teoría Cuántica de Campos",
     "url": "https://crul.github.io/CursoTeoriaCuanticaDeCamposJavierGarcia/",
     "category": "aprender",
     "note": "",
@@ -538,7 +524,7 @@
   },
   {
     "id": "learn-by-doing",
-    "name": "Learn by doing",
+    "name": "Codeamigo",
     "url": "https://codeamigo.dev/lessons/preview/232",
     "category": "aprender",
     "note": "",
@@ -547,7 +533,7 @@
   },
   {
     "id": "listen-notes-the-best-podcast-search-eng",
-    "name": "Listen Notes: The best podcast search engine",
+    "name": "Podchaser",
     "url": "https://www.podchaser.com/",
     "category": "busqueda",
     "note": "",
@@ -561,7 +547,7 @@
   },
   {
     "id": "royalty-free-beats",
-    "name": "Royalty Free Beats",
+    "name": "Soundraw",
     "url": "https://soundraw.io/",
     "category": "herramientas",
     "note": "",
@@ -575,7 +561,7 @@
   },
   {
     "id": "intro",
-    "name": "Intro",
+    "name": "Apuntes de física de J. B. Tatum",
     "url": "https://web.archive.org/web/20220611005731/http://orca.phys.uvic.ca/~tatum/intro.html",
     "category": "aprender",
     "note": "",
@@ -583,7 +569,7 @@
   },
   {
     "id": "courses",
-    "name": "weizmann.ac.il",
+    "name": "Cursos de Gregory Falkovich",
     "url": "https://www.weizmann.ac.il/complex/falkovich/courses",
     "category": "aprender",
     "note": "",
@@ -622,7 +608,7 @@
   },
   {
     "id": "css-scan-3",
-    "name": "CSS Scan",
+    "name": "Chrome DevTools: animaciones CSS",
     "url": "https://developer.chrome.com/docs/devtools/css/animations/",
     "category": "aprender",
     "note": "",
@@ -631,7 +617,7 @@
   },
   {
     "id": "css-scan-2",
-    "name": "CSS Scan",
+    "name": "CSS Inspector",
     "url": "https://chrome.google.com/webstore/detail/css-inspector/ncgpjidaohcjajcpafgagmejnooepbml/related",
     "category": "aprender",
     "note": "",
@@ -788,7 +774,7 @@
   },
   {
     "id": "aip-org",
-    "name": "aip.org",
+    "name": "Guías para enseñar historia de la física (AIP)",
     "url": "https://web.archive.org/web/20220812084657/https://www.aip.org/history-programs/physics-history/teaching-guides/browse",
     "category": "aprender",
     "note": "",
@@ -796,7 +782,7 @@
   },
   {
     "id": "deepnote-analytics-and-data-science-note",
-    "name": "Deepnote: Analytics and data science notebook for",
+    "name": "Deepnote",
     "url": "https://deepnote.com/home",
     "category": "diseno",
     "note": "",
@@ -847,7 +833,7 @@
   },
   {
     "id": "all-in-one-place",
-    "name": "all in one place.",
+    "name": "Capital",
     "url": "https://capital.xyz/",
     "category": "diseno",
     "note": "",
@@ -861,7 +847,7 @@
   },
   {
     "id": "youtube-com",
-    "name": "youtube.com",
+    "name": "ByteByteGo",
     "url": "https://www.youtube.com/@ByteByteGo",
     "category": "diseno",
     "note": "",
@@ -920,7 +906,7 @@
   },
   {
     "id": "quantamagazine-org",
-    "name": "quantamagazine.org",
+    "name": "Crucial Computer Program for Particle Physics at Risk of Obsolescence",
     "url": "https://www.quantamagazine.org/crucial-computer-program-for-particle-physics-at-risk-of-obsolescence-20221201",
     "category": "aprender",
     "note": "",
@@ -929,7 +915,7 @@
   },
   {
     "id": "think-better-decide-better-live-better",
-    "name": "Think better. Decide better. Live better.",
+    "name": "Farnam Street",
     "url": "https://fs.blog/",
     "category": "diseno",
     "note": "",
@@ -1024,7 +1010,7 @@
   },
   {
     "id": "machine-learning-model-reveals-protein-f",
-    "name": "Machine-Learning Model Reveals Protein-Folding Phy",
+    "name": "Machine-Learning Model Reveals Protein-Folding Physics",
     "url": "https://physics.aps.org/articles/v15/183",
     "category": "aprender",
     "note": "",
@@ -1038,7 +1024,7 @@
   },
   {
     "id": "agencia-digital",
-    "name": "Agencia digital",
+    "name": "Staff Creativa",
     "url": "https://www.staffcreativa.pe/portafolio/todos",
     "category": "diseno",
     "note": "",
@@ -1061,7 +1047,7 @@
   },
   {
     "id": "data-science-copywriter",
-    "name": "Data Science Copywriter",
+    "name": "Abid Ali Awan",
     "url": "https://web.archive.org/web/20221021212854/https://www.polywork.com/kingabzpro",
     "category": "diseno",
     "note": "",
@@ -1069,7 +1055,7 @@
   },
   {
     "id": "aprende-haciendo",
-    "name": "Aprendé haciendo",
+    "name": "Coderhouse",
     "url": "https://www.coderhouse.com.pe/",
     "category": "diseno",
     "note": "",
@@ -1091,7 +1077,7 @@
   },
   {
     "id": "the-front-page-of-ai",
-    "name": "The front page of AI",
+    "name": "There’s An AI For That",
     "url": "https://theresanaiforthat.com/",
     "category": "ia",
     "note": "",
@@ -1142,7 +1128,7 @@
   },
   {
     "id": "the-front-page-of-ai-2",
-    "name": "The front page of AI",
+    "name": "Documento público de ClickUp",
     "url": "https://publicdoc.clickup.com/25598832/d/h/rd6vg-14247/0b79ca1dc0f7429/rd6vg-12605",
     "category": "ia",
     "note": "",
@@ -1170,7 +1156,7 @@
   },
   {
     "id": "unete-a-jobrun-y-encuentra-empleo-como-d",
-    "name": "Únete a JobRun y encuentra empleo como desarrollad",
+    "name": "JobRun",
     "url": "https://jobrun.dev/",
     "category": "diseno",
     "note": "",
@@ -1184,7 +1170,7 @@
   },
   {
     "id": "ask-more-of-your-phone",
-    "name": "Ask more of your phone.",
+    "name": "Google Store",
     "url": "https://store.google.com/us/",
     "category": "diseno",
     "note": "",
@@ -1212,7 +1198,7 @@
   },
   {
     "id": "a-catalyst-for-curiosity",
-    "name": "A Catalyst for Curiosity",
+    "name": "Wikenigma",
     "url": "https://wikenigma.org.uk/content/physics/quantum_physics/supersymmetry",
     "category": "aprender",
     "note": "",
@@ -1248,7 +1234,7 @@
   },
   {
     "id": "ai-analytics-platform-built-for-modern-d",
-    "name": "AI Analytics Platform Built for Modern Data Teams",
+    "name": "Hex",
     "url": "https://hex.tech/magic/",
     "category": "diseno",
     "note": "",
@@ -1276,7 +1262,7 @@
   },
   {
     "id": "ai-note-taker",
-    "name": "AI Note Taker",
+    "name": "Amie",
     "url": "https://amie.so/",
     "category": "diseno",
     "note": "",
@@ -1327,7 +1313,7 @@
   },
   {
     "id": "storing-openai-embeddings-in-postgres-wi",
-    "name": "Storing OpenAI embeddings in Postgres with pgvecto",
+    "name": "Storing OpenAI embeddings in Postgres with pgvector",
     "url": "https://supabase.com/blog/openai-embeddings-postgres-vector",
     "category": "diseno",
     "note": "",
@@ -1341,7 +1327,7 @@
   },
   {
     "id": "la-primera-linea-del-servicio-al-cliente",
-    "name": "La primera línea del servicio al cliente",
+    "name": "Chaskiq",
     "url": "https://chaskiq.io/es",
     "category": "diseno",
     "note": "",
@@ -1355,7 +1341,7 @@
   },
   {
     "id": "learn-prompting-your-guide-to-communicat",
-    "name": "Learn Prompting: Your Guide to Communicating with",
+    "name": "Learn Prompting",
     "url": "https://learnprompting.org/",
     "category": "ia",
     "note": "",
@@ -1392,7 +1378,7 @@
   },
   {
     "id": "explore-midjourney-prompts-images-videos",
-    "name": "Explore Midjourney Prompts, Images, & Videos",
+    "name": "Midjourney Showcase",
     "url": "https://www.midjourney.com/showcase/recent",
     "category": "ia",
     "note": "",
@@ -1443,7 +1429,7 @@
   },
   {
     "id": "treasite-2",
-    "name": "Treasite",
+    "name": "SpiroKit",
     "url": "https://www.spirokit.com/",
     "category": "diseno",
     "note": "",
@@ -1466,7 +1452,7 @@
   },
   {
     "id": "xuetangx-online-courses-from-top-univers",
-    "name": "XuetangX: Online Courses from Top Universities",
+    "name": "XuetangX",
     "url": "https://www.xuetangx.com/search?query=physics&page=1&ss=manual_search&channel=i.area.manual_search",
     "category": "aprender",
     "note": "",
@@ -1489,7 +1475,7 @@
   },
   {
     "id": "ai-cto-for-codebases",
-    "name": "AI CTO for Codebases",
+    "name": "Kodezi",
     "url": "https://kodezi.com/",
     "category": "diseno",
     "note": "",
@@ -1503,8 +1489,8 @@
   },
   {
     "id": "windstatic-com",
-    "name": "windstatic.com",
-    "url": "https://windstatic.com/",
+    "name": "Windstatic",
+    "url": "https://web.archive.org/web/20230722211104/https://windstatic.com/",
     "category": "diseno",
     "note": "",
     "added": "2023-03-05",
@@ -1610,7 +1596,7 @@
   },
   {
     "id": "in-a-first-astronomers-spot-a-star-swall",
-    "name": "In a first, astronomers spot a star swallowing a p",
+    "name": "In a first, astronomers spot a star swallowing a planet",
     "url": "https://news.mit.edu/2023/astronomers-spot-star-swallowing-planet-0503",
     "category": "diseno",
     "note": "",
@@ -1632,7 +1618,7 @@
   },
   {
     "id": "serp-ai-directory-of-products-and-resour",
-    "name": "SERP AI Directory of Products and Resources",
+    "name": "SERP AI",
     "url": "https://serp.ai/",
     "category": "diseno",
     "note": "",
@@ -1676,7 +1662,7 @@
   },
   {
     "id": "ai-powered",
-    "name": "AI-Powered",
+    "name": "Riverside",
     "url": "https://riverside.fm/transcription",
     "category": "herramientas",
     "note": "",
@@ -1726,7 +1712,7 @@
   },
   {
     "id": "laws-of-ux-2",
-    "name": "Laws of UX",
+    "name": "LeadDev",
     "url": "https://leaddev.com/",
     "category": "diseno",
     "note": "",
@@ -1791,7 +1777,7 @@
   },
   {
     "id": "webaim-webaim-s-wcag-2-checklist",
-    "name": "WebAIM: WebAIM's WCAG 2 Checklist",
+    "name": "WCAG 2 Checklist",
     "url": "https://webaim.org/standards/wcag/checklist",
     "category": "aprender",
     "note": "",
@@ -1814,7 +1800,7 @@
   },
   {
     "id": "llamaindex-0-8-22",
-    "name": "LlamaIndex   0.8.22",
+    "name": "LlamaIndex",
     "url": "https://web.archive.org/web/20230908194037/https://gpt-index.readthedocs.io/en/latest/getting_started/starter_example.html",
     "category": "ia",
     "note": "",
@@ -1822,7 +1808,7 @@
   },
   {
     "id": "data-to-design-design-with-real-data",
-    "name": "data.to.design · Design with real data",
+    "name": "Kernel",
     "url": "https://web.archive.org/web/20230321053345/https://www.usekernel.com/",
     "category": "diseno",
     "note": "",
@@ -1866,7 +1852,7 @@
   },
   {
     "id": "runway-pricing",
-    "name": "Runway Pricing",
+    "name": "Descript",
     "url": "https://www.descript.com/",
     "category": "herramientas",
     "note": "",
@@ -1880,7 +1866,7 @@
   },
   {
     "id": "your-ai-work-assistant",
-    "name": "Your AI work assistant",
+    "name": "Dimension",
     "url": "https://www.dimension.dev/",
     "category": "diseno",
     "note": "",
@@ -1894,7 +1880,7 @@
   },
   {
     "id": "runway-pricing-2",
-    "name": "Runway Pricing",
+    "name": "OpusClip",
     "url": "https://www.opus.pro/pricing",
     "category": "herramientas",
     "note": "",
@@ -1916,7 +1902,7 @@
   },
   {
     "id": "ad-free-private-search",
-    "name": "Ad-free, private search",
+    "name": "Neeva",
     "url": "https://web.archive.org/web/20230119223852/https://neeva.com/",
     "category": "diseno",
     "note": "",
@@ -1952,7 +1938,7 @@
   },
   {
     "id": "build-backends-fast",
-    "name": "Build Backends Fast",
+    "name": "Shuttle",
     "url": "https://www.shuttle.rs/",
     "category": "diseno",
     "note": "",
@@ -1966,7 +1952,7 @@
   },
   {
     "id": "design-studio-shaping-web3-tech-ai-horiz",
-    "name": "Design Studio Shaping Web3, Tech & AI Horizons",
+    "name": "Syncrely",
     "url": "https://www.syncrely.com/",
     "category": "diseno",
     "note": "",
@@ -1980,7 +1966,7 @@
   },
   {
     "id": "uc-cl",
-    "name": "uc.cl",
+    "name": "Expo Futuro Novato UC",
     "url": "https://fisica.uc.cl/actividades-y-noticias/981-entre-el-10-y-el-12-de-octubre-participa-en-la-expo-futuro-novato-y-novata-uc-2023",
     "category": "diseno",
     "note": "",
@@ -2003,7 +1989,7 @@
   },
   {
     "id": "puck-the-latest-news-with-smart-and-enga",
-    "name": "Puck: The Latest News with Smart and Engaging Jour",
+    "name": "Puck",
     "url": "https://puck.news/",
     "category": "diseno",
     "note": "",
@@ -2052,7 +2038,7 @@
   },
   {
     "id": "ai-dubbing-studio-localize-content-in-90",
-    "name": "AI Dubbing Studio: Localize Content In 90+ Languag",
+    "name": "ElevenLabs Dubbing",
     "url": "https://elevenlabs.io/dubbing",
     "category": "aprender",
     "note": "",
@@ -2066,7 +2052,7 @@
   },
   {
     "id": "youtu-be",
-    "name": "youtu.be",
+    "name": "What We Watched: A Netflix Engagement Report",
     "url": "https://youtu.be/2iu_I72HjeM?si=wHVXOpAw9eZVRFkE",
     "category": "diseno",
     "note": "",
@@ -2103,7 +2089,7 @@
   },
   {
     "id": "where-ai-vision-becomes-market-advantage",
-    "name": "Where AI vision becomes market advantage",
+    "name": "Ventizo",
     "url": "https://ventizo.com/",
     "category": "diseno",
     "note": "",
@@ -2131,7 +2117,7 @@
   },
   {
     "id": "researchgate-net",
-    "name": "researchgate.net",
+    "name": "A Pseudo-Quantum Triad",
     "url": "https://www.researchgate.net/publication/241778960_A_Pseudo-Quantum_Triad_Schrodinger%27s_Equation_the_Uncertainty_Principle_and_the_Heisenberg_Group",
     "category": "aprender",
     "note": "",
@@ -2154,7 +2140,7 @@
   },
   {
     "id": "youtube-com-2",
-    "name": "youtube.com",
+    "name": "Dive Club",
     "url": "https://www.youtube.com/@joindiveclub/videos",
     "category": "diseno",
     "note": "",
@@ -2246,7 +2232,7 @@
   },
   {
     "id": "build-fast-secure-websites",
-    "name": "Build fast, secure websites",
+    "name": "Hyas",
     "url": "https://web.archive.org/web/20231216030629/https://gethyas.com/",
     "category": "diseno",
     "note": "",
@@ -2267,7 +2253,7 @@
   },
   {
     "id": "archive-org",
-    "name": "archive.org",
+    "name": "Neuralink",
     "url": "https://web.archive.org/web/20220703100638/https://neuralink.com/",
     "category": "diseno",
     "note": "",
@@ -2304,7 +2290,7 @@
   },
   {
     "id": "qutech-scholarship-8211-qutech-academy",
-    "name": "QuTech Scholarship &#8211; QuTech Academy",
+    "name": "QuTech Scholarship",
     "url": "https://qutechacademy.nl/scholarships/",
     "category": "diseno",
     "note": "",
@@ -2318,7 +2304,7 @@
   },
   {
     "id": "universidad-nacional-de-ingenieria-2",
-    "name": "Universidad Nacional de Ingeniería",
+    "name": "55 artículos en Scopus: entrevista en la UNI",
     "url": "https://web.archive.org/web/20240219204743/https://portal.uni.edu.pe/index.php/rss/item/6808-tengo-55-articulos-cientificos-en-scopus-y-mas-de-20-en-scielo-estoy-en-el-nivel-i-del-renacyt",
     "category": "aprender",
     "note": "",
@@ -2356,7 +2342,7 @@
   },
   {
     "id": "universidad-nacional-de-ingenieria",
-    "name": "Universidad Nacional de Ingeniería",
+    "name": "Primera doctora en ciencias de la UNI",
     "url": "https://andina.pe/agencia/noticia-amor-a-las-ciencias-conoce-a-primera-mujer-grado-doctora-ciencias-de-uni-973929.aspx",
     "category": "aprender",
     "note": "",
@@ -2426,7 +2412,7 @@
   },
   {
     "id": "a-little-less-on-your-mind",
-    "name": "A little less on your mind",
+    "name": "Superlist",
     "url": "https://www.superlist.com/",
     "category": "diseno",
     "note": "",
@@ -2482,7 +2468,7 @@
   },
   {
     "id": "remove-bg-for-free-online",
-    "name": "Remove Bg for Free Online",
+    "name": "Photoroom",
     "url": "https://www.photoroom.com/tools/background-remover",
     "category": "herramientas",
     "note": "",
@@ -2510,7 +2496,7 @@
   },
   {
     "id": "remove-bg-for-free-online-2",
-    "name": "Remove Bg for Free Online",
+    "name": "Pixelcut",
     "url": "https://create.pixelcut.ai/background-remover",
     "category": "herramientas",
     "note": "",
@@ -2587,7 +2573,7 @@
   },
   {
     "id": "leading-ai-summit",
-    "name": "Leading AI Summit",
+    "name": "RAAIS",
     "url": "https://raais.co/",
     "category": "diseno",
     "note": "",
@@ -2601,7 +2587,7 @@
   },
   {
     "id": "build-your-ideas-for-six-weeks",
-    "name": "build your ideas for six weeks.",
+    "name": "buildspace",
     "url": "https://buildspace.so/",
     "category": "diseno",
     "note": "",
@@ -2679,7 +2665,7 @@
   },
   {
     "id": "ux-ui-designer",
-    "name": "UX/UI Designer",
+    "name": "Jeremy Moreau",
     "url": "https://web.archive.org/web/20240301075858/https://www.jeremymoreau.io/",
     "category": "diseno",
     "note": "",
@@ -2687,7 +2673,7 @@
   },
   {
     "id": "from-atomic-habits",
-    "name": "from Atomic Habits",
+    "name": "Atoms",
     "url": "https://apps.apple.com/ro/app/atoms-from-atomic-habits/id6474421906",
     "category": "diseno",
     "note": "",
@@ -2701,7 +2687,7 @@
   },
   {
     "id": "creators",
-    "name": "Creators",
+    "name": "webAI",
     "url": "https://web.archive.org/web/20240412122911/https://www.webai.com/creators",
     "category": "diseno",
     "note": "",
@@ -2723,7 +2709,7 @@
   },
   {
     "id": "easy-investing-app-for-saving-growing-yo",
-    "name": "Easy Investing App For Saving & Growing Your Money",
+    "name": "Acorns",
     "url": "https://www.acorns.com/",
     "category": "diseno",
     "note": "",
@@ -2773,7 +2759,7 @@
   },
   {
     "id": "world-leader-in-artificial-intelligence-",
-    "name": "World Leader in Artificial Intelligence Computing",
+    "name": "OctoAI",
     "url": "https://octo.ai/",
     "category": "diseno",
     "note": "",
@@ -2801,7 +2787,7 @@
   },
   {
     "id": "unlock-your-career-growth",
-    "name": "Unlock your career growth",
+    "name": "Maven",
     "url": "https://maven.com/",
     "category": "diseno",
     "note": "",
@@ -2815,7 +2801,7 @@
   },
   {
     "id": "everything-app-for-your-teams",
-    "name": "Everything App for your teams",
+    "name": "Huly",
     "url": "https://huly.io/",
     "category": "diseno",
     "note": "",
@@ -2865,7 +2851,7 @@
   },
   {
     "id": "your-new-home-for-health",
-    "name": "Your new home for health",
+    "name": "Superpower",
     "url": "https://superpower.com/",
     "category": "diseno",
     "note": "",
@@ -2893,7 +2879,7 @@
   },
   {
     "id": "design-spells-design-details-that-feel-l",
-    "name": "Design Spells · Design details that feel like magi",
+    "name": "Design Spells",
     "url": "https://www.designspells.com/",
     "category": "diseno",
     "note": "",
@@ -2944,7 +2930,7 @@
   },
   {
     "id": "the-ultimate-music-accessory-for-your-ma",
-    "name": "The ultimate music accessory for your Mac.",
+    "name": "Sleeve",
     "url": "https://replay.software/sleeve",
     "category": "diseno",
     "note": "",
@@ -3000,7 +2986,7 @@
   },
   {
     "id": "using-chatgpt-to-reverse-engineer-minifi",
-    "name": "Using ChatGPT to reverse engineer minified JavaScr",
+    "name": "Using ChatGPT to reverse engineer minified JavaScript",
     "url": "https://glama.ai/blog/2024-08-29-reverse-engineering-minified-code-using-openai",
     "category": "diseno",
     "note": "",
@@ -3041,7 +3027,7 @@
   },
   {
     "id": "net-au",
-    "name": "net.au",
+    "name": "When did your kidney stone start growing?",
     "url": "https://www.abc.net.au/news/science/2024-09-06/kidney-stones-carbon-dating-health/104217876",
     "category": "diseno",
     "note": "",
@@ -3193,7 +3179,7 @@
   },
   {
     "id": "documentation",
-    "name": "Documentation",
+    "name": "Anthropic Docs",
     "url": "https://web.archive.org/web/20240930015442/https://docs.anthropic.com/en/home",
     "category": "diseno",
     "note": "",
@@ -3251,7 +3237,7 @@
   },
   {
     "id": "the-process-platform",
-    "name": "The Process Platform",
+    "name": "Fluency",
     "url": "https://web.archive.org/web/20240926142328/https://getfluency.com.au/",
     "category": "diseno",
     "note": "",
@@ -3278,7 +3264,7 @@
   },
   {
     "id": "voila-ai-assistant-chat-and-writer-for-m",
-    "name": "Voilà AI Assistant, Chat and Writer for maximum pr",
+    "name": "Voilà",
     "url": "https://www.getvoila.ai/",
     "category": "diseno",
     "note": "",
@@ -3350,7 +3336,7 @@
   },
   {
     "id": "ebay-facebook",
-    "name": "eBay & Facebook",
+    "name": "Hero",
     "url": "https://www.herostuff.com/",
     "category": "diseno",
     "note": "",
@@ -3364,7 +3350,7 @@
   },
   {
     "id": "highlight-ai-2",
-    "name": "Highlight AI",
+    "name": "Highlight AI Docs",
     "url": "https://docs.highlightai.com/learn/developers/",
     "category": "diseno",
     "note": "",
@@ -3399,7 +3385,7 @@
   },
   {
     "id": "arcade-ai-design-unique-products-with-ai",
-    "name": "Arcade AI: Design Unique Products with AI and Arti",
+    "name": "Arcade AI",
     "url": "https://www.arcade.ai/",
     "category": "diseno",
     "note": "",
@@ -3413,7 +3399,7 @@
   },
   {
     "id": "agentic-work-management-de-asana",
-    "name": "Agentic Work Management de Asana",
+    "name": "Asana AI",
     "url": "https://asana.com/es/product/ai",
     "category": "diseno",
     "note": "",
@@ -3427,7 +3413,7 @@
   },
   {
     "id": "vercel",
-    "name": "Vercel",
+    "name": "Authologic",
     "url": "https://authologic.com/",
     "category": "diseno",
     "note": "",
@@ -3483,7 +3469,7 @@
   },
   {
     "id": "measure-and-improve-real-world-voice-ai-",
-    "name": "Measure and improve real-world voice AI performanc",
+    "name": "Hume AI",
     "url": "https://www.hume.ai/",
     "category": "diseno",
     "note": "",
@@ -3512,7 +3498,7 @@
   },
   {
     "id": "phidata",
-    "name": "Phidata",
+    "name": "Phidata Docs",
     "url": "https://docs.phidata.com/introduction",
     "category": "diseno",
     "note": "",
@@ -3610,7 +3596,7 @@
   },
   {
     "id": "professional-class-ai",
-    "name": "Professional Class AI",
+    "name": "Harvey",
     "url": "https://www.harvey.ai/",
     "category": "diseno",
     "note": "",
@@ -3661,7 +3647,7 @@
   },
   {
     "id": "the-agentic-cloud-for-healthcare",
-    "name": "The Agentic Cloud for Healthcare",
+    "name": "Innovaccer",
     "url": "https://innovaccer.com/",
     "category": "diseno",
     "note": "",
@@ -3675,7 +3661,7 @@
   },
   {
     "id": "scrapeless-agent-browser-ai-scraper-web-",
-    "name": "Scrapeless: Agent Browser, AI Scraper & Web Scrapi",
+    "name": "Scrapeless",
     "url": "https://www.scrapeless.com/en",
     "category": "diseno",
     "note": "",
@@ -3729,7 +3715,7 @@
   },
   {
     "id": "jakelazaroff-com",
-    "name": "jakelazaroff.com",
+    "name": "Your CSS reset should be layered",
     "url": "https://mayank.co/blog/css-reset-layer/",
     "category": "diseno",
     "note": "",
@@ -3779,7 +3765,7 @@
   },
   {
     "id": "changelog-simplified",
-    "name": "Changelog simplified.",
+    "name": "changes.page",
     "url": "https://changes.page/",
     "category": "diseno",
     "note": "",
@@ -3807,7 +3793,7 @@
   },
   {
     "id": "take-your-notes-with-you",
-    "name": "Take your notes with you",
+    "name": "Mem",
     "url": "https://get.mem.ai/",
     "category": "diseno",
     "note": "",
@@ -3821,7 +3807,7 @@
   },
   {
     "id": "ghost-the-independent-substack-alternati",
-    "name": "Ghost: The independent Substack alternative with 0",
+    "name": "Ghost vs. Substack",
     "url": "https://ghost.org/vs/substack/",
     "category": "diseno",
     "note": "",
@@ -3835,7 +3821,7 @@
   },
   {
     "id": "gatesnotes-com",
-    "name": "gatesnotes.com",
+    "name": "El código fuente original de Microsoft",
     "url": "https://www.gatesnotes.com/meet-bill/source-code/reader/microsoft-original-source-code",
     "category": "diseno",
     "note": "",
@@ -3858,7 +3844,7 @@
   },
   {
     "id": "san-francisco-ca",
-    "name": "San Francisco, CA",
+    "name": "Interrupt",
     "url": "https://interrupt.langchain.com/",
     "category": "diseno",
     "note": "",
@@ -3872,7 +3858,7 @@
   },
   {
     "id": "accrual-automation-software",
-    "name": "Accrual Automation Software",
+    "name": "Mesh",
     "url": "https://www.usemesh.com/",
     "category": "diseno",
     "note": "",
@@ -3886,7 +3872,7 @@
   },
   {
     "id": "speechmatics-2",
-    "name": "Speechmatics",
+    "name": "Pinecone",
     "url": "https://www.pinecone.io/",
     "category": "diseno",
     "note": "",
@@ -4006,7 +3992,7 @@
   },
   {
     "id": "ai-powered-newsletter-reader",
-    "name": "AI-powered Newsletter Reader",
+    "name": "Pikr",
     "url": "https://web.archive.org/web/20250405114929/https://www.pikr.io/",
     "category": "diseno",
     "note": "",
@@ -4078,7 +4064,7 @@
   },
   {
     "id": "b-s",
-    "name": "B&S",
+    "name": "B&S Group",
     "url": "https://web.archive.org/web/20250710031826/https://www.bs-group-sa.com/",
     "category": "diseno",
     "note": "",
@@ -4142,7 +4128,7 @@
   },
   {
     "id": "edu-au",
-    "name": "edu.au",
+    "name": "Emergence Quantum",
     "url": "https://www.sydney.edu.au/news-opinion/news/2025/05/22/emergence-quantum--a-commercial--special-ops--team-for-research-.html",
     "category": "diseno",
     "note": "",
@@ -4170,7 +4156,7 @@
   },
   {
     "id": "your-favorite-crypto-wallet",
-    "name": "Your favorite crypto wallet.",
+    "name": "Family",
     "url": "https://family.co/",
     "category": "diseno",
     "note": "",
@@ -4184,7 +4170,7 @@
   },
   {
     "id": "livestreams",
-    "name": "Livestreams",
+    "name": "OpenAI Livestreams",
     "url": "https://openai.com/live/",
     "category": "diseno",
     "note": "",
@@ -4299,7 +4285,7 @@
   },
   {
     "id": "b-s-2",
-    "name": "B&S",
+    "name": "B&S Group: empleos",
     "url": "https://web.archive.org/web/20250801025912/https://careers.bs-group-sa.com/",
     "category": "diseno",
     "note": "",
@@ -4335,7 +4321,7 @@
   },
   {
     "id": "interactive-presentations",
-    "name": "Interactive Presentations",
+    "name": "Animant",
     "url": "https://animant.co/",
     "category": "diseno",
     "note": "",
@@ -4349,7 +4335,7 @@
   },
   {
     "id": "24-7-support",
-    "name": "24/7 Support",
+    "name": "Maven AGI",
     "url": "https://www.mavenagi.com/demo",
     "category": "diseno",
     "note": "",
@@ -4363,7 +4349,7 @@
   },
   {
     "id": "ai-for-mental-health",
-    "name": "AI for Mental Health",
+    "name": "Ash",
     "url": "https://www.talktoash.com/",
     "category": "diseno",
     "note": "",
@@ -4391,7 +4377,7 @@
   },
   {
     "id": "quant-by-sourcetable-2",
-    "name": "Quant, by Sourcetable",
+    "name": "Intryc",
     "url": "https://www.intryc.com/",
     "category": "diseno",
     "note": "",
@@ -4447,7 +4433,7 @@
   },
   {
     "id": "twinmind-ai-second-brain-for-meeting-not",
-    "name": "TwinMind: AI second brain for meeting notes and me",
+    "name": "TwinMind",
     "url": "https://twinmind.com/",
     "category": "diseno",
     "note": "",
@@ -4461,7 +4447,7 @@
   },
   {
     "id": "hex-the-analytics-platform-for-humans-an",
-    "name": "Hex: The Analytics platform for humans and agents",
+    "name": "Lyra",
     "url": "https://lyra.so/",
     "category": "diseno",
     "note": "",
@@ -4475,7 +4461,7 @@
   },
   {
     "id": "twinmind-ai-second-brain-for-meeting-not-2",
-    "name": "TwinMind: AI second brain for meeting notes and me",
+    "name": "Latitude",
     "url": "https://latitude.so/",
     "category": "diseno",
     "note": "",
@@ -4489,7 +4475,7 @@
   },
   {
     "id": "sketch-animate-share",
-    "name": "Sketch. Animate. Share",
+    "name": "FrameZero",
     "url": "https://www.framezero.app/",
     "category": "herramientas",
     "note": "",
@@ -4531,7 +4517,7 @@
   },
   {
     "id": "axios-com",
-    "name": "axios.com",
+    "name": "El acuerdo entre Trump y Harvard",
     "url": "https://www.axios.com/2025/07/30/trump-harvard-settlement-dei-lawsuit",
     "category": "diseno",
     "note": "",
@@ -4573,7 +4559,7 @@
   },
   {
     "id": "recovery-com-find-addiction-mental-healt",
-    "name": "Recovery.com: Find Addiction & Mental Health Treat",
+    "name": "Recovery.com",
     "url": "https://recovery.com/",
     "category": "diseno",
     "note": "",
@@ -4594,7 +4580,7 @@
   },
   {
     "id": "tech",
-    "name": "Tech",
+    "name": "Terrible Software",
     "url": "https://terriblesoftware.org/",
     "category": "diseno",
     "note": "",
@@ -4608,7 +4594,7 @@
   },
   {
     "id": "dedalus-labs-2",
-    "name": "Dedalus Labs",
+    "name": "General Intuition",
     "url": "https://www.generalintuition.com/",
     "category": "diseno",
     "note": "",
@@ -4644,7 +4630,7 @@
   },
   {
     "id": "luzia-your-intelligent-assistant-at-a-cl",
-    "name": "Luzia: Your intelligent assistant at a click",
+    "name": "Luzia",
     "url": "https://www.luzia.com/en",
     "category": "diseno",
     "note": "",
@@ -4658,7 +4644,7 @@
   },
   {
     "id": "luzia-your-intelligent-assistant-at-a-cl-5",
-    "name": "Luzia: Your intelligent assistant at a click",
+    "name": "The Org",
     "url": "https://theorg.com/",
     "category": "diseno",
     "note": "",
@@ -4667,7 +4653,7 @@
   },
   {
     "id": "luzia-your-intelligent-assistant-at-a-cl-3",
-    "name": "Luzia: Your intelligent assistant at a click",
+    "name": "Counsel Health",
     "url": "https://www.counselhealth.com/",
     "category": "diseno",
     "note": "",
@@ -4681,7 +4667,7 @@
   },
   {
     "id": "details-so",
-    "name": "Details.so",
+    "name": "Inspo",
     "url": "https://www.inspo.page/",
     "category": "diseno",
     "note": "",
@@ -4696,7 +4682,7 @@
   },
   {
     "id": "luzia-your-intelligent-assistant-at-a-cl-2",
-    "name": "Luzia: Your intelligent assistant at a click",
+    "name": "Versive",
     "url": "https://snap.getversive.com/",
     "category": "diseno",
     "note": "",
@@ -4710,7 +4696,7 @@
   },
   {
     "id": "luzia-your-intelligent-assistant-at-a-cl-4",
-    "name": "Luzia: Your intelligent assistant at a click",
+    "name": "Cercli",
     "url": "https://www.cercli.com/",
     "category": "diseno",
     "note": "",
@@ -4724,7 +4710,7 @@
   },
   {
     "id": "better-insights-faster",
-    "name": "Better Insights. Faster.",
+    "name": "Heap",
     "url": "https://www.heap.io/",
     "category": "diseno",
     "note": "",
@@ -4794,7 +4780,7 @@
   },
   {
     "id": "modular-cloud",
-    "name": "Modular Cloud",
+    "name": "Modular",
     "url": "https://docs.modular.com/",
     "category": "diseno",
     "note": "",
@@ -4808,7 +4794,7 @@
   },
   {
     "id": "design-tools",
-    "name": "Design Tools",
+    "name": "Pattern Composition",
     "url": "https://www.cloudcb.me/pattern-composition.html",
     "category": "diseno",
     "note": "",
@@ -4821,7 +4807,7 @@
   },
   {
     "id": "momentic-3",
-    "name": "Momentic",
+    "name": "Model ML",
     "url": "https://www.modelml.com/",
     "category": "diseno",
     "note": "",
@@ -4835,7 +4821,7 @@
   },
   {
     "id": "momentic-2",
-    "name": "Momentic",
+    "name": "Opti",
     "url": "https://www.opti.ai/",
     "category": "diseno",
     "note": "",
@@ -4849,7 +4835,7 @@
   },
   {
     "id": "momentic-5",
-    "name": "Momentic",
+    "name": "TrustGraph",
     "url": "https://trustgraph.ai/",
     "category": "diseno",
     "note": "",
@@ -4877,7 +4863,7 @@
   },
   {
     "id": "keeper-the-ai-matchmaker-that-finds-the--2",
-    "name": "Keeper: The AI Matchmaker That Finds the One You’l",
+    "name": "Profluent",
     "url": "https://www.profluent.bio/team",
     "category": "diseno",
     "note": "",
@@ -4891,7 +4877,7 @@
   },
   {
     "id": "festival-dell",
-    "name": "Festival dell",
+    "name": "Innova7",
     "url": "https://www.innova7.it/",
     "category": "diseno",
     "note": "",
@@ -4918,7 +4904,7 @@
   },
   {
     "id": "momentic-4",
-    "name": "Momentic",
+    "name": "Karumi",
     "url": "https://www.karumi.ai/",
     "category": "diseno",
     "note": "",
@@ -4932,7 +4918,7 @@
   },
   {
     "id": "keeper-the-ai-matchmaker-that-finds-the--4",
-    "name": "Keeper: The AI Matchmaker That Finds the One You’l",
+    "name": "Modern Life",
     "url": "https://www.modernlife.com/",
     "category": "diseno",
     "note": "",
@@ -4946,7 +4932,7 @@
   },
   {
     "id": "keeper-the-ai-matchmaker-that-finds-the-",
-    "name": "Keeper: The AI Matchmaker That Finds the One You’l",
+    "name": "Keeper",
     "url": "https://www.keeper.ai/",
     "category": "diseno",
     "note": "",
@@ -4960,7 +4946,7 @@
   },
   {
     "id": "keeper-the-ai-matchmaker-that-finds-the--3",
-    "name": "Keeper: The AI Matchmaker That Finds the One You’l",
+    "name": "Amperesand",
     "url": "https://amperesand.io/",
     "category": "diseno",
     "note": "",
@@ -5002,7 +4988,7 @@
   },
   {
     "id": "javascript-for-everyone-2",
-    "name": "JavaScript for Everyone",
+    "name": "Multipage",
     "url": "https://web.archive.org/web/20251022002448/https://multipa.ge/",
     "category": "diseno",
     "note": "",
@@ -5015,7 +5001,7 @@
   },
   {
     "id": "creative-web-development-team-for-agenci",
-    "name": "Creative web development team for agencies",
+    "name": "Incredibles",
     "url": "https://incredibles.dev/",
     "category": "diseno",
     "note": "",
@@ -5029,7 +5015,7 @@
   },
   {
     "id": "keeper-the-ai-matchmaker-that-finds-the--5",
-    "name": "Keeper: The AI Matchmaker That Finds the One You’l",
+    "name": "Poly",
     "url": "https://poly.app/",
     "category": "diseno",
     "note": "",
@@ -5043,7 +5029,7 @@
   },
   {
     "id": "get-better-at-getting-better",
-    "name": "Get Better at Getting Better",
+    "name": "DORA",
     "url": "https://dora.dev/",
     "category": "diseno",
     "note": "",
@@ -5057,7 +5043,7 @@
   },
   {
     "id": "universidad-100-online",
-    "name": "Universidad 100% Online",
+    "name": "Dionisio Romero University",
     "url": "https://www.dromerouniversity.com/",
     "category": "diseno",
     "note": "",
@@ -5120,7 +5106,7 @@
   },
   {
     "id": "get-better-at-getting-better-2",
-    "name": "Get Better at Getting Better",
+    "name": "Thoughtworks",
     "url": "https://www.thoughtworks.com/",
     "category": "diseno",
     "note": "",
@@ -5190,7 +5176,7 @@
   },
   {
     "id": "vantor-forging-the-new-frontier-of-spati",
-    "name": "Vantor: Forging the new frontier of spatial intell",
+    "name": "Vantor",
     "url": "https://vantor.com/",
     "category": "diseno",
     "note": "",
@@ -5232,7 +5218,7 @@
   },
   {
     "id": "josh-farrant-2",
-    "name": "Josh Farrant",
+    "name": "Matthias Ott",
     "url": "https://matthiasott.com/",
     "category": "diseno",
     "note": "",
@@ -5260,7 +5246,7 @@
   },
   {
     "id": "dedalus-labs-3",
-    "name": "Dedalus Labs",
+    "name": "Liberate",
     "url": "https://web.archive.org/web/20251017095145/https://www.liberateinc.com/",
     "category": "diseno",
     "note": "",
@@ -5287,7 +5273,7 @@
   },
   {
     "id": "your-own-cloud-coding-agent",
-    "name": "Your own cloud coding agent.",
+    "name": "Roomote",
     "url": "https://roomote.dev/",
     "category": "diseno",
     "note": "",
@@ -5329,7 +5315,7 @@
   },
   {
     "id": "sunnie-kapar-2",
-    "name": "Sunnie Kapar",
+    "name": "Tiago Trindade",
     "url": "https://www.ttiago.com/",
     "category": "diseno",
     "note": "",
@@ -5371,7 +5357,7 @@
   },
   {
     "id": "on-formtec-la-sujecion-que-te-libera",
-    "name": "On FormTec  La sujeción que te libera",
+    "name": "On FormTec",
     "url": "https://www.on.com/es-us/explore/technology/on-formtec",
     "category": "diseno",
     "note": "",
@@ -5385,7 +5371,7 @@
   },
   {
     "id": "creative-studio-shaping-brands-visuals-a",
-    "name": "Creative studio shaping brands, visuals, and exper",
+    "name": "Moraleja",
     "url": "https://www.moraleja.co/",
     "category": "diseno",
     "note": "",
@@ -5399,7 +5385,7 @@
   },
   {
     "id": "ai-events-and-hackathons",
-    "name": "AI Events and Hackathons",
+    "name": "Cerebral Valley",
     "url": "https://cerebralvalley.ai/about",
     "category": "diseno",
     "note": "",
@@ -5441,7 +5427,7 @@
   },
   {
     "id": "design-inspiration",
-    "name": "Design Inspiration",
+    "name": "Recent",
     "url": "https://recent.design/",
     "category": "diseno",
     "note": "",
@@ -5455,7 +5441,7 @@
   },
   {
     "id": "instinct-ai-personal-assistant-you-can-t",
-    "name": "Instinct: AI Personal Assistant You Can Text or Ca",
+    "name": "Instinct",
     "url": "https://instinct.com/",
     "category": "diseno",
     "note": "",
@@ -5469,7 +5455,7 @@
   },
   {
     "id": "carter-ogunsola-creative-developer-brand",
-    "name": "Carter Ogunsola :: Creative Developer & Brand Engi",
+    "name": "Carter Ogunsola",
     "url": "https://carterogunsola.com/",
     "category": "diseno",
     "note": "",
@@ -5483,7 +5469,7 @@
   },
   {
     "id": "winter-26",
-    "name": "Winter '26",
+    "name": "Shopify Editions Winter ’26",
     "url": "https://www.shopify.com/editions/winter2026",
     "category": "diseno",
     "note": "",
@@ -5511,7 +5497,7 @@
   },
   {
     "id": "carter-ogunsola-creative-developer-brand-4",
-    "name": "Carter Ogunsola :: Creative Developer & Brand Engi",
+    "name": "Signal-A Studio",
     "url": "https://signal-a.studio/",
     "category": "diseno",
     "note": "",
@@ -5525,7 +5511,7 @@
   },
   {
     "id": "carter-ogunsola-creative-developer-brand-3",
-    "name": "Carter Ogunsola :: Creative Developer & Brand Engi",
+    "name": "Daniel Ingrassia",
     "url": "https://ingrassiadaniel.it/",
     "category": "diseno",
     "note": "",
@@ -5539,7 +5525,7 @@
   },
   {
     "id": "carter-ogunsola-creative-developer-brand-2",
-    "name": "Carter Ogunsola :: Creative Developer & Brand Engi",
+    "name": "Onlines",
     "url": "https://onlines.com.ar/",
     "category": "diseno",
     "note": "",
@@ -5553,7 +5539,7 @@
   },
   {
     "id": "access-for-the-agentic-era",
-    "name": "Access for the agentic era",
+    "name": "ConductorOne",
     "url": "https://web.archive.org/web/20260402224224/https://www.conductorone.com/",
     "category": "diseno",
     "note": "",
