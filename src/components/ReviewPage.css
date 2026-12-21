@@ -1,0 +1,60 @@
+@layer components {
+  .review {
+    max-width: 760px;
+  }
+  .review-group {
+    margin-top: 32px;
+  }
+  .review-title {
+    font-size: inherit;
+    font-weight: 500;
+  }
+  .review-count {
+    margin-left: 4px;
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .findings {
+    margin-top: 12px;
+    padding: 0;
+    list-style: none;
+  }
+  .finding {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    min-height: 56px;
+    border-top: 1px solid var(--pill);
+  }
+  .finding-text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    padding: 8px 0;
+  }
+  .finding-name {
+    font-weight: 500;
+    overflow-wrap: anywhere;
+  }
+  .finding-detail {
+    color: var(--ink-muted);
+    text-wrap: pretty;
+  }
+  .finding-links {
+    display: flex;
+    flex: none;
+  }
+  .finding-links a {
+    display: grid;
+    place-items: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 8px;
+    color: var(--ink-muted);
+    transition: color 0.12s var(--ease);
+  }
+  .finding-links a:hover {
+    color: var(--ink);
+  }
+}

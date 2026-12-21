@@ -22,3 +22,15 @@ export type Category = {
 };
 
 export type Sort = "recent" | "oldest" | "name";
+
+/** A link that failed the last run of `bun run links`. */
+export type LinkProblem = {
+  id: string;
+  /** The address that failed. A corrected entry no longer matches it. */
+  url: string;
+  /** A dead link leaves the galleries; a doubtful one stays. */
+  state: "dead" | "doubtful";
+  reason: string;
+};
+
+export type LinkReport = { checked: string; problems: LinkProblem[] };

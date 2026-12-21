@@ -98,28 +98,6 @@
     }
   }
 
-  .caption {
-    display: flex;
-    gap: 8px;
-    align-items: center;
-    margin-top: 8px;
-    min-width: 0;
-  }
-  .icon,
-  .icon-letter {
-    flex: none;
-    width: 16px;
-    height: 16px;
-    border-radius: 4px;
-  }
-  .icon-letter {
-    display: grid;
-    place-items: center;
-    background: var(--pill);
-    color: var(--ink-muted);
-    font-size: 10px;
-  }
-
   .text-card {
     position: relative;
     display: flex;

@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
-import { entries } from "../data/entries.ts";
-import type { Category, Sort } from "../types.ts";
+import { listed } from "../data/review.ts";
+import type { Category, Entry, Sort } from "../types.ts";
 import "./FeedPage.css";
 import { Latest } from "./Latest.tsx";
 import { Masonry } from "./Masonry.tsx";
@@ -22,8 +22,6 @@ const sortLabels: Record<Sort, string> = {
   name: "A–Z",
 };
 
-type Entry = (typeof entries)[number];
-
 function normalize(text: string) {
   return text
     .normalize("NFD")
@@ -41,7 +39,7 @@ export function FeedPage({ category }: { category: Category }) {
   const [query, setQuery] = useState("");
   const items = useMemo(() => {
     const needle = normalize(query.trim());
-    return entries
+    return listed
       .filter((entry) => entry.category === category.slug)
       .filter((entry) => !sub || entry.sub === sub)
       .filter((entry) => !needle || haystack(entry).includes(needle))

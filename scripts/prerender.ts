@@ -37,6 +37,9 @@ async function writeRoute(route: Route) {
     `<title>${escapeHtml(metadata.title)}</title>`,
     `<meta name="description" content="${escapeHtml(metadata.description)}" />`,
     `<meta property="og:title" content="${escapeHtml(metadata.title)}" />`,
+    ...(metadata.robots
+      ? [`<meta name="robots" content="${metadata.robots}" />`]
+      : []),
   ].join("\n    ");
 
   // React 19 emits preload hints before the rendered tree. Move them to the

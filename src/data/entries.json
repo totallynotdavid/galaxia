@@ -3465,7 +3465,7 @@
   {
     "id": "webrecorder-web-archiving-integration-la-9d2e",
     "name": "Webrecorder. Web Archiving Integration Layer",
-    "url": "https://webrecorder.io/",
+    "url": "https://webrecorder.net/",
     "category": "herramientas",
     "note": "Archivado de sitios web en general.. Herramientas Incluidas: Heritrix 3.2.0, OpenWayback 2.4.0, Apache Tomcat, PyInstaller, MemGator",
     "added": "2020-03-09"
