@@ -7,7 +7,7 @@
     "note": "Charla de Manuel Matuzovic sobre cómo traducir un diseño a código sin perder la intención.",
     "added": "2022-09-27",
     "image": {
-      "src": "img/lost-in-translation.webp",
+      "src": "img/lost-in-translation.avif",
       "width": 640,
       "height": 360
     },
@@ -21,7 +21,7 @@
     "note": "Cómo sacar elementos del ancho del contenido con grid y líneas con nombre.",
     "added": "2022-10-24",
     "image": {
-      "src": "img/layout-breakouts-con-css-grid.webp",
+      "src": "img/layout-breakouts-con-css-grid.avif",
       "width": 640,
       "height": 336
     },
@@ -44,7 +44,7 @@
     "note": "Ruta de estudio de ciencias de la computación para autodidactas, con recursos gratuitos.",
     "added": "2022-11-11",
     "image": {
-      "src": "img/computer-science-roadmap.webp",
+      "src": "img/computer-science-roadmap.avif",
       "width": 640,
       "height": 336
     },
@@ -58,7 +58,7 @@
     "note": "Cuánto radio dar a una esquina dentro de otra para que se vea bien.",
     "added": "2022-11-19",
     "image": {
-      "src": "img/matem-tica-de-las-esquinas-redondeadas-anidadas.webp",
+      "src": "img/matem-tica-de-las-esquinas-redondeadas-anidadas.avif",
       "width": 640,
       "height": 360
     },
@@ -72,7 +72,7 @@
     "note": "Tercera parte de la serie de CSS-Tricks sobre formas hechas con grid.",
     "added": "2022-11-19",
     "image": {
-      "src": "img/css-grid-y-formas-personalizadas.webp",
+      "src": "img/css-grid-y-formas-personalizadas.avif",
       "width": 640,
       "height": 398
     },
@@ -87,7 +87,7 @@
     "added": "2023-01-10",
     "sub": "Herramientas de Imagen",
     "image": {
-      "src": "img/screen-studio.webp",
+      "src": "img/screen-studio.avif",
       "width": 640,
       "height": 336
     },
@@ -101,7 +101,7 @@
     "note": "Ejemplos de landing pages para inspirarse, filtrados por sección.",
     "added": "2023-01-10",
     "image": {
-      "src": "img/landings.webp",
+      "src": "img/landings.avif",
       "width": 640,
       "height": 336
     },
@@ -116,7 +116,7 @@
     "added": "2023-01-18",
     "icon": "icons/semi-design.webp",
     "image": {
-      "src": "img/semi-design.webp",
+      "src": "img/semi-design.avif",
       "width": 640,
       "height": 400
     }
@@ -130,7 +130,7 @@
     "added": "2023-02-19",
     "sub": "Tipografías",
     "image": {
-      "src": "img/typescale.webp",
+      "src": "img/typescale.avif",
       "width": 640,
       "height": 360
     },
@@ -144,7 +144,7 @@
     "note": "Librería de JavaScript para generar paletas de color.",
     "added": "2023-02-20",
     "image": {
-      "src": "img/poline.webp",
+      "src": "img/poline.avif",
       "width": 640,
       "height": 333
     }
@@ -165,7 +165,7 @@
     "note": "Diseña interfaces de apps y sitios web con ayuda de IA.",
     "added": "2023-03-03",
     "image": {
-      "src": "img/uizard.webp",
+      "src": "img/uizard.avif",
       "width": 640,
       "height": 336
     },
@@ -188,7 +188,7 @@
     "note": "Genera sombras en capas y las copia como CSS o capa de Figma.",
     "added": "2023-06-25",
     "image": {
-      "src": "img/smooth-shadow-generator.webp",
+      "src": "img/smooth-shadow-generator.avif",
       "width": 640,
       "height": 320
     },
@@ -202,7 +202,7 @@
     "note": "Principios de psicología aplicados al diseño de interfaces.",
     "added": "2023-07-15",
     "image": {
-      "src": "img/laws-of-ux.webp",
+      "src": "img/laws-of-ux.avif",
       "width": 640,
       "height": 336
     },
@@ -216,7 +216,7 @@
     "note": "Inspiración de sitios de una sola página, secciones y tipografías desde 2008.",
     "added": "2023-09-12",
     "image": {
-      "src": "img/one-page-love.webp",
+      "src": "img/one-page-love.avif",
       "width": 640,
       "height": 336
     },
@@ -230,7 +230,7 @@
     "note": "Galería de footers de sitios web.",
     "added": "2023-10-26",
     "image": {
-      "src": "img/footer.webp",
+      "src": "img/footer.avif",
       "width": 640,
       "height": 336
     },
@@ -244,7 +244,7 @@
     "note": "Sitios web con tema oscuro.",
     "added": "2023-11-12",
     "image": {
-      "src": "img/dark-design.webp",
+      "src": "img/dark-design.avif",
       "width": 640,
       "height": 336
     },
@@ -276,7 +276,7 @@
     "note": "Biblioteca de estilos para Midjourney y ChatGPT, con ejemplos.",
     "added": "2024-01-13",
     "image": {
-      "src": "img/midlibrary.webp",
+      "src": "img/midlibrary.avif",
       "width": 640,
       "height": 336
     },
@@ -290,7 +290,7 @@
     "note": "Componentes y plantillas gratuitas de Tailwind, de código abierto.",
     "added": "2024-01-15",
     "image": {
-      "src": "img/float-ui.webp",
+      "src": "img/float-ui.avif",
       "width": 640,
       "height": 336
     },
@@ -305,7 +305,7 @@
     "added": "2024-01-20",
     "sub": "Herramientas de Imagen",
     "image": {
-      "src": "img/shots.webp",
+      "src": "img/shots.avif",
       "width": 640,
       "height": 360
     },
@@ -319,7 +319,7 @@
     "note": "Guía interactiva de Ahmad Shadeed sobre el tamaño de los botones.",
     "added": "2024-01-24",
     "image": {
-      "src": "img/tamanos-de-objetivo-t-ctil.webp",
+      "src": "img/tamanos-de-objetivo-t-ctil.avif",
       "width": 640,
       "height": 320
     },
@@ -333,7 +333,7 @@
     "note": "Guía de Ines Montani para diseñar slides sin ser diseñador.",
     "added": "2024-02-20",
     "image": {
-      "src": "img/diapositivas-bonitas-para-charlas.webp",
+      "src": "img/diapositivas-bonitas-para-charlas.avif",
       "width": 640,
       "height": 240
     },
@@ -345,13 +345,7 @@
     "url": "https://web.archive.org/web/20230803013124/https://10xdesigners.co/",
     "category": "diseno",
     "note": "Recursos de diseño para trabajar más rápido.",
-    "added": "2024-04-07",
-    "image": {
-      "src": "img/10x-hub.webp",
-      "width": 640,
-      "height": 800
-    },
-    "icon": "icons/10x-hub.webp"
+    "added": "2024-04-07"
   },
   {
     "id": "great-animations",
@@ -362,7 +356,7 @@
     "added": "2024-07-03",
     "sub": "Animaciones",
     "image": {
-      "src": "img/great-animations.webp",
+      "src": "img/great-animations.avif",
       "width": 640,
       "height": 360
     },
@@ -376,7 +370,7 @@
     "note": "Qué parte de Framer Motion ya cubre CSS.",
     "added": "2024-07-03",
     "image": {
-      "src": "img/a-n-necesitas-framer-motion.webp",
+      "src": "img/a-n-necesitas-framer-motion.avif",
       "width": 640,
       "height": 336
     },
@@ -390,7 +384,7 @@
     "note": "Truco de CSS con border-image explicado en Frontend Masters.",
     "added": "2024-07-03",
     "image": {
-      "src": "img/border-image-para-bordes-y-degradados.webp",
+      "src": "img/border-image-para-bordes-y-degradados.avif",
       "width": 640,
       "height": 336
     },
@@ -404,7 +398,7 @@
     "note": "Lanzador de macOS con atajos para casi todo.",
     "added": "2024-07-08",
     "image": {
-      "src": "img/raycast.webp",
+      "src": "img/raycast.avif",
       "width": 640,
       "height": 336
     },
@@ -418,7 +412,7 @@
     "note": "La regla @property y lo que permite en estilos.",
     "added": "2024-09-29",
     "image": {
-      "src": "img/css-property.webp",
+      "src": "img/css-property.avif",
       "width": 640,
       "height": 336
     },
@@ -432,7 +426,7 @@
     "note": "Espacio privado para guardar notas, imágenes y enlaces.",
     "added": "2024-09-29",
     "image": {
-      "src": "img/mymind.webp",
+      "src": "img/mymind.avif",
       "width": 640,
       "height": 336
     },
@@ -457,7 +451,7 @@
     "added": "2024-10-18",
     "sub": "Tipografías",
     "image": {
-      "src": "img/monotype-fonts.webp",
+      "src": "img/monotype-fonts.avif",
       "width": 640,
       "height": 335
     },
@@ -471,7 +465,7 @@
     "note": "Agente de IA que trabaja como ingeniero de software.",
     "added": "2024-12-15",
     "image": {
-      "src": "img/devin.webp",
+      "src": "img/devin.avif",
       "width": 640,
       "height": 336
     },
@@ -485,7 +479,7 @@
     "note": "Modelos de IA para generar y editar video.",
     "added": "2024-12-15",
     "image": {
-      "src": "img/runway.webp",
+      "src": "img/runway.avif",
       "width": 640,
       "height": 336
     },
@@ -499,7 +493,7 @@
     "note": "Ensayo de Dario Amodei sobre cómo la IA podría mejorar el mundo.",
     "added": "2024-12-16",
     "image": {
-      "src": "img/machines-of-loving-grace.webp",
+      "src": "img/machines-of-loving-grace.avif",
       "width": 640,
       "height": 320
     },
@@ -513,7 +507,7 @@
     "note": "Bloc de notas con IA para reuniones, sin bot en la llamada.",
     "added": "2024-12-16",
     "image": {
-      "src": "img/granola.webp",
+      "src": "img/granola.avif",
       "width": 640,
       "height": 336
     },
@@ -527,7 +521,7 @@
     "note": "Construye sitios y apps describiéndolos.",
     "added": "2024-12-16",
     "image": {
-      "src": "img/bolt.webp",
+      "src": "img/bolt.avif",
       "width": 640,
       "height": 336
     },
@@ -541,7 +535,7 @@
     "note": "Librería de animación para JavaScript y React, antes Framer Motion.",
     "added": "2024-12-16",
     "image": {
-      "src": "img/motion.webp",
+      "src": "img/motion.avif",
       "width": 640,
       "height": 336
     },
@@ -555,7 +549,7 @@
     "note": "Portafolio de un diseñador que trabaja en Linear.",
     "added": "2025-01-09",
     "image": {
-      "src": "img/paco-coursey.webp",
+      "src": "img/paco-coursey.avif",
       "width": 640,
       "height": 640
     },
@@ -569,7 +563,7 @@
     "note": "Genera degradados bonitos a partir de colores o imágenes.",
     "added": "2025-01-10",
     "image": {
-      "src": "img/photogradient.webp",
+      "src": "img/photogradient.avif",
       "width": 640,
       "height": 360
     },
@@ -583,7 +577,7 @@
     "note": "Guía de Modal sobre el hardware de GPU de NVIDIA y CUDA.",
     "added": "2025-03-13",
     "image": {
-      "src": "img/gpu-glossary.webp",
+      "src": "img/gpu-glossary.avif",
       "width": 640,
       "height": 336
     },
@@ -597,7 +591,7 @@
     "note": "Reset de CSS de Jake Lazaroff para proyectos nuevos.",
     "added": "2025-03-17",
     "image": {
-      "src": "img/mi-reset-de-css-moderno.webp",
+      "src": "img/mi-reset-de-css-moderno.avif",
       "width": 640,
       "height": 336
     },
@@ -611,7 +605,7 @@
     "note": "Explora la página principal de un millón de sitios.",
     "added": "2025-03-17",
     "image": {
-      "src": "img/one-million-screenshots.webp",
+      "src": "img/one-million-screenshots.avif",
       "width": 640,
       "height": 336
     },
@@ -626,7 +620,7 @@
     "added": "2025-03-18",
     "sub": "Tipografías",
     "image": {
-      "src": "img/modern-font-stacks.webp",
+      "src": "img/modern-font-stacks.avif",
       "width": 640,
       "height": 320
     },
@@ -642,7 +636,7 @@
     "sub": "Animaciones",
     "icon": "icons/60fps.webp",
     "image": {
-      "src": "img/60fps.webp",
+      "src": "img/60fps.avif",
       "width": 640,
       "height": 400
     }
@@ -655,7 +649,7 @@
     "note": "Dictado por voz que escribe texto limpio en cualquier app.",
     "added": "2025-05-14",
     "image": {
-      "src": "img/wispr-flow.webp",
+      "src": "img/wispr-flow.avif",
       "width": 640,
       "height": 336
     },
@@ -669,7 +663,7 @@
     "note": "Encuentra el modelo de lenguaje adecuado para tu caso.",
     "added": "2025-06-25",
     "image": {
-      "src": "img/which-llm.webp",
+      "src": "img/which-llm.avif",
       "width": 640,
       "height": 338
     },
@@ -683,7 +677,7 @@
     "note": "Rick Rubin adapta el Tao Te Ching a la programación con IA.",
     "added": "2025-07-01",
     "image": {
-      "src": "img/the-way-of-code.webp",
+      "src": "img/the-way-of-code.avif",
       "width": 640,
       "height": 360
     },
@@ -697,7 +691,7 @@
     "note": "Red privada entre tus dispositivos, sin configurar VPN a mano.",
     "added": "2025-07-01",
     "image": {
-      "src": "img/tailscale.webp",
+      "src": "img/tailscale.avif",
       "width": 640,
       "height": 335
     },
@@ -711,7 +705,7 @@
     "note": "Curso de Anthropic para colaborar con IA de forma efectiva.",
     "added": "2025-07-03",
     "image": {
-      "src": "img/ai-fluency.webp",
+      "src": "img/ai-fluency.avif",
       "width": 640,
       "height": 336
     },
@@ -725,7 +719,7 @@
     "note": "Editor de texto enriquecido sin interfaz fija, para la web.",
     "added": "2025-08-13",
     "image": {
-      "src": "img/tiptap.webp",
+      "src": "img/tiptap.avif",
       "width": 640,
       "height": 336
     },
@@ -739,7 +733,7 @@
     "note": "Extensión de Chrome para editar visualmente un sitio en vivo.",
     "added": "2025-10-11",
     "image": {
-      "src": "img/pls-fix.webp",
+      "src": "img/pls-fix.avif",
       "width": 640,
       "height": 336
     },
@@ -753,7 +747,7 @@
     "note": "Cómo lograr el efecto de línea temblorosa con filtros SVG.",
     "added": "2025-10-16",
     "image": {
-      "src": "img/movimiento-dibujado-a-mano-con-filtros-svg.webp",
+      "src": "img/movimiento-dibujado-a-mano-con-filtros-svg.avif",
       "width": 640,
       "height": 336
     }
@@ -766,7 +760,7 @@
     "note": "Curso escrito de Mat Marquis para aprender JavaScript a fondo.",
     "added": "2025-10-18",
     "image": {
-      "src": "img/javascript-for-everyone.webp",
+      "src": "img/javascript-for-everyone.avif",
       "width": 640,
       "height": 329
     },
@@ -780,7 +774,7 @@
     "note": "Inspiración de diseño web y de apps con capturas reales.",
     "added": "2025-10-18",
     "image": {
-      "src": "img/refero.webp",
+      "src": "img/refero.avif",
       "width": 640,
       "height": 336
     },
@@ -794,7 +788,7 @@
     "note": "Otra mirada al hero de Time.com con CSS moderno.",
     "added": "2025-10-22",
     "image": {
-      "src": "img/layouts-de-css-el-hero-de-time-com.webp",
+      "src": "img/layouts-de-css-el-hero-de-time-com.avif",
       "width": 640,
       "height": 320
     },
@@ -809,7 +803,7 @@
     "added": "2025-11-10",
     "sub": "Tipografías",
     "image": {
-      "src": "img/commit-mono.webp",
+      "src": "img/commit-mono.avif",
       "width": 640,
       "height": 336
     },
@@ -824,7 +818,7 @@
     "added": "2025-11-24",
     "sub": "Ilustraciones",
     "image": {
-      "src": "img/phosphor-icons.webp",
+      "src": "img/phosphor-icons.avif",
       "width": 640,
       "height": 336
     },
@@ -838,7 +832,7 @@
     "note": "Guía paso a paso para construir una base de datos clave-valor.",
     "added": "2026-04-06",
     "image": {
-      "src": "img/build-your-own-database.webp",
+      "src": "img/build-your-own-database.avif",
       "width": 640,
       "height": 336
     },
@@ -852,7 +846,7 @@
     "note": "Explicación visual de cómo funciona el dithering.",
     "added": "2026-04-06",
     "image": {
-      "src": "img/dithering-parte-1.webp",
+      "src": "img/dithering-parte-1.avif",
       "width": 640,
       "height": 336
     },
@@ -866,7 +860,7 @@
     "note": "API con más de 1500 modelos de IA para imagen, video y audio.",
     "added": "2026-04-06",
     "image": {
-      "src": "img/fal.webp",
+      "src": "img/fal.avif",
       "width": 640,
       "height": 334
     },
@@ -880,7 +874,7 @@
     "note": "App de notas y tareas con documentos bien diseñados.",
     "added": "2026-04-08",
     "image": {
-      "src": "img/craft.webp",
+      "src": "img/craft.avif",
       "width": 640,
       "height": 336
     },
@@ -894,7 +888,7 @@
     "note": "Página de estado y monitoreo de uptime de código abierto.",
     "added": "2026-04-18",
     "image": {
-      "src": "img/openstatus.webp",
+      "src": "img/openstatus.avif",
       "width": 640,
       "height": 336
     },
@@ -908,7 +902,7 @@
     "note": "Herramienta de diseño para crear, compartir y publicar.",
     "added": "2026-05-08",
     "image": {
-      "src": "img/paper.webp",
+      "src": "img/paper.avif",
       "width": 640,
       "height": 391
     },
@@ -922,7 +916,7 @@
     "note": "Plataforma de cobros para desarrolladores.",
     "added": "2026-05-09",
     "image": {
-      "src": "img/polar.webp",
+      "src": "img/polar.avif",
       "width": 640,
       "height": 360
     },
@@ -936,7 +930,7 @@
     "note": "Repositorio de componentes de interfaz tomados de sistemas de diseño reales.",
     "added": "2026-05-22",
     "image": {
-      "src": "img/the-component-gallery.webp",
+      "src": "img/the-component-gallery.avif",
       "width": 640,
       "height": 336
     },
@@ -950,7 +944,7 @@
     "note": "Crea apps de una sola página sin separar el backend.",
     "added": "2026-05-25",
     "image": {
-      "src": "img/inertia-js.webp",
+      "src": "img/inertia-js.avif",
       "width": 640,
       "height": 336
     },
@@ -964,7 +958,7 @@
     "note": "Estilos de sitios reales y su DESIGN.md legible por IA.",
     "added": "2026-06-21",
     "image": {
-      "src": "img/refero-styles.webp",
+      "src": "img/refero-styles.avif",
       "width": 640,
       "height": 336
     },
@@ -978,7 +972,7 @@
     "note": "Galería de los mejores sitios web, curada.",
     "added": "2026-07-16",
     "image": {
-      "src": "img/godly.webp",
+      "src": "img/godly.avif",
       "width": 640,
       "height": 336
     },
@@ -992,7 +986,7 @@
     "note": "Colección de skills de diseño para ingenieros de interfaz.",
     "added": "2026-07-16",
     "image": {
-      "src": "img/ui-skills.webp",
+      "src": "img/ui-skills.avif",
       "width": 640,
       "height": 336
     },
@@ -1006,7 +1000,7 @@
     "note": "Espacio para guardar y descubrir inspiración visual.",
     "added": "2026-07-16",
     "image": {
-      "src": "img/cosmos.webp",
+      "src": "img/cosmos.avif",
       "width": 640,
       "height": 336
     },
@@ -1020,7 +1014,7 @@
     "note": "Estudio visual para crear fondos originales.",
     "added": "2026-09-04",
     "image": {
-      "src": "img/pryzm.webp",
+      "src": "img/pryzm.avif",
       "width": 640,
       "height": 336
     },
@@ -1035,7 +1029,7 @@
     "added": "2026-10-28",
     "sub": "Tipografías",
     "image": {
-      "src": "img/fontsight.webp",
+      "src": "img/fontsight.avif",
       "width": 640,
       "height": 336
     },
@@ -1049,7 +1043,7 @@
     "note": "Artículos y guías sobre software autohospedado.",
     "added": "2022-12-25",
     "image": {
-      "src": "img/noted.webp",
+      "src": "img/noted.avif",
       "width": 640,
       "height": 336
     },
@@ -1064,7 +1058,7 @@
     "added": "2023-01-23",
     "sub": "Hosting web",
     "image": {
-      "src": "img/railway.webp",
+      "src": "img/railway.avif",
       "width": 640,
       "height": 336
     },
@@ -1078,7 +1072,7 @@
     "note": "Plataforma de código abierto para construir agentes.",
     "added": "2024-12-16",
     "image": {
-      "src": "img/langchain.webp",
+      "src": "img/langchain.avif",
       "width": 640,
       "height": 336
     },
@@ -2847,7 +2841,7 @@
     "added": "2022-06-01",
     "icon": "icons/lottiefiles-59d1.webp",
     "image": {
-      "src": "img/lottiefiles-59d1.webp",
+      "src": "img/lottiefiles-59d1.avif",
       "width": 640,
       "height": 400
     }
@@ -2861,7 +2855,7 @@
     "added": "2021-04-24",
     "icon": "icons/brush-ninja-8566.webp",
     "image": {
-      "src": "img/brush-ninja-8566.webp",
+      "src": "img/brush-ninja-8566.avif",
       "width": 640,
       "height": 400
     }
@@ -2884,7 +2878,7 @@
     "added": "2022-06-01",
     "icon": "icons/storyset-12e6.webp",
     "image": {
-      "src": "img/storyset-12e6.webp",
+      "src": "img/storyset-12e6.avif",
       "width": 640,
       "height": 400
     }
@@ -2915,7 +2909,7 @@
     "added": "2022-06-01",
     "icon": "icons/visme-templates-a008.webp",
     "image": {
-      "src": "img/visme-templates-a008.webp",
+      "src": "img/visme-templates-a008.avif",
       "width": 640,
       "height": 400
     }
@@ -2944,7 +2938,7 @@
     "note": "Recursos de diseño sin necesidad de conocimientos técnicos",
     "added": "2020-06-13",
     "image": {
-      "src": "img/nodesign-bf03.webp",
+      "src": "img/nodesign-bf03.avif",
       "width": 640,
       "height": 400
     }
@@ -2958,7 +2952,7 @@
     "added": "2020-04-19",
     "icon": "icons/nippon-colors-4cb5.webp",
     "image": {
-      "src": "img/nippon-colors-4cb5.webp",
+      "src": "img/nippon-colors-4cb5.avif",
       "width": 640,
       "height": 400
     }
@@ -4385,8 +4379,7 @@
     "category": "software",
     "sub": "PWA",
     "note": "Herramientas para WordPress",
-    "added": "2020-03-22",
-    "icon": "icons/wp-stash-63a8.webp"
+    "added": "2020-03-22"
   },
   {
     "id": "telegram-react-cf7f",
@@ -5555,7 +5548,7 @@
     "sub": "Ilustraciones",
     "icon": "icons/shoshana-gordon.webp",
     "image": {
-      "src": "img/shoshana-gordon.webp",
+      "src": "img/shoshana-gordon.avif",
       "width": 640,
       "height": 400
     }
@@ -5578,7 +5571,7 @@
     "added": "2024-04-07",
     "icon": "icons/unify.webp",
     "image": {
-      "src": "img/unify.webp",
+      "src": "img/unify.avif",
       "width": 640,
       "height": 400
     }
@@ -5592,7 +5585,7 @@
     "added": "2024-06-21",
     "icon": "icons/sunlitt.webp",
     "image": {
-      "src": "img/sunlitt.webp",
+      "src": "img/sunlitt.avif",
       "width": 640,
       "height": 400
     }
@@ -5606,7 +5599,7 @@
     "added": "2025-03-11",
     "icon": "icons/ascona-2025.webp",
     "image": {
-      "src": "img/ascona-2025.webp",
+      "src": "img/ascona-2025.avif",
       "width": 640,
       "height": 400
     }
@@ -5620,7 +5613,7 @@
     "added": "2025-10-15",
     "icon": "icons/amp.webp",
     "image": {
-      "src": "img/amp.webp",
+      "src": "img/amp.avif",
       "width": 640,
       "height": 400
     }
@@ -5634,7 +5627,7 @@
     "added": "2026-04-09",
     "icon": "icons/bloomberg-terminal.webp",
     "image": {
-      "src": "img/bloomberg-terminal.webp",
+      "src": "img/bloomberg-terminal.avif",
       "width": 640,
       "height": 400
     }

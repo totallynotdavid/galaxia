@@ -7,7 +7,7 @@
     "note": "",
     "added": "2020-05-18",
     "image": {
-      "src": "img/twint.webp",
+      "src": "img/twint.avif",
       "width": 640,
       "height": 320
     },
@@ -21,7 +21,7 @@
     "note": "",
     "added": "2020-05-18",
     "image": {
-      "src": "img/windows10debloater.webp",
+      "src": "img/windows10debloater.avif",
       "width": 640,
       "height": 320
     },
@@ -44,7 +44,7 @@
     "note": "",
     "added": "2021-03-19",
     "image": {
-      "src": "img/nitter-2.webp",
+      "src": "img/nitter-2.avif",
       "width": 640,
       "height": 320
     },
@@ -58,7 +58,7 @@
     "note": "",
     "added": "2021-03-19",
     "image": {
-      "src": "img/libreddit-2.webp",
+      "src": "img/libreddit-2.avif",
       "width": 640,
       "height": 320
     },
@@ -72,7 +72,7 @@
     "note": "",
     "added": "2021-03-19",
     "image": {
-      "src": "img/yotter.webp",
+      "src": "img/yotter.avif",
       "width": 640,
       "height": 320
     },
@@ -111,7 +111,7 @@
     "note": "",
     "added": "2021-03-19",
     "image": {
-      "src": "img/whoogle-search.webp",
+      "src": "img/whoogle-search.avif",
       "width": 640,
       "height": 320
     },
@@ -134,7 +134,7 @@
     "note": "",
     "added": "2022-05-05",
     "image": {
-      "src": "img/awesome-youtubers.webp",
+      "src": "img/awesome-youtubers.avif",
       "width": 640,
       "height": 320
     },
@@ -180,7 +180,7 @@
     "note": "",
     "added": "2022-05-16",
     "image": {
-      "src": "img/advanced-search-operators-list.webp",
+      "src": "img/advanced-search-operators-list.avif",
       "width": 640,
       "height": 320
     },
@@ -194,7 +194,7 @@
     "note": "",
     "added": "2021-03-19",
     "image": {
-      "src": "img/teddit-2.webp",
+      "src": "img/teddit-2.avif",
       "width": 640,
       "height": 320
     },
@@ -217,7 +217,7 @@
     "note": "",
     "added": "2022-05-14",
     "image": {
-      "src": "img/start-me.webp",
+      "src": "img/start-me.avif",
       "width": 640,
       "height": 426
     },
@@ -255,7 +255,7 @@
     "note": "",
     "added": "2022-05-16",
     "image": {
-      "src": "img/trendhero.webp",
+      "src": "img/trendhero.avif",
       "width": 640,
       "height": 368
     },
@@ -285,7 +285,7 @@
     "note": "",
     "added": "2022-06-05",
     "image": {
-      "src": "img/udemypy.webp",
+      "src": "img/udemypy.avif",
       "width": 640,
       "height": 320
     },
@@ -299,7 +299,7 @@
     "note": "",
     "added": "2022-06-05",
     "image": {
-      "src": "img/videomentions-com.webp",
+      "src": "img/videomentions-com.avif",
       "width": 640,
       "height": 336
     },
@@ -313,7 +313,7 @@
     "note": "",
     "added": "2022-06-05",
     "image": {
-      "src": "img/git-time.webp",
+      "src": "img/git-time.avif",
       "width": 640,
       "height": 335
     },
@@ -361,7 +361,7 @@
     "note": "",
     "added": "2022-06-05",
     "image": {
-      "src": "img/wolfram-blog-news-views-and-insights-fro.webp",
+      "src": "img/wolfram-blog-news-views-and-insights-fro.avif",
       "width": 640,
       "height": 361
     },
@@ -384,7 +384,7 @@
     "note": "",
     "added": "2022-06-13",
     "image": {
-      "src": "img/tailwindcss-com.webp",
+      "src": "img/tailwindcss-com.avif",
       "width": 640,
       "height": 320
     },
@@ -398,7 +398,7 @@
     "note": "",
     "added": "2022-06-06",
     "image": {
-      "src": "img/schools-seminars-and-courses-indico.webp",
+      "src": "img/schools-seminars-and-courses-indico.avif",
       "width": 300,
       "height": 300
     },
@@ -412,7 +412,7 @@
     "note": "",
     "added": "2022-06-12",
     "image": {
-      "src": "img/digitalocean.webp",
+      "src": "img/digitalocean.avif",
       "width": 640,
       "height": 267
     },
@@ -426,7 +426,7 @@
     "note": "",
     "added": "2022-06-13",
     "image": {
-      "src": "img/github-find-active-forks-embeded-edition.webp",
+      "src": "img/github-find-active-forks-embeded-edition.avif",
       "width": 640,
       "height": 313
     },
@@ -448,7 +448,7 @@
     "note": "",
     "added": "2022-07-04",
     "image": {
-      "src": "img/waymore.webp",
+      "src": "img/waymore.avif",
       "width": 640,
       "height": 320
     },
@@ -462,7 +462,7 @@
     "note": "",
     "added": "2022-06-15",
     "image": {
-      "src": "img/sheethacks.webp",
+      "src": "img/sheethacks.avif",
       "width": 640,
       "height": 336
     },
@@ -476,7 +476,7 @@
     "note": "",
     "added": "2022-07-04",
     "image": {
-      "src": "img/awesome-hacker-search-engines.webp",
+      "src": "img/awesome-hacker-search-engines.avif",
       "width": 640,
       "height": 320
     },
@@ -490,7 +490,7 @@
     "note": "",
     "added": "2022-06-19",
     "image": {
-      "src": "img/explorable-physics.webp",
+      "src": "img/explorable-physics.avif",
       "width": 640,
       "height": 320
     },
@@ -539,7 +539,7 @@
     "note": "",
     "added": "2022-07-04",
     "image": {
-      "src": "img/listen-notes-the-best-podcast-search-eng.webp",
+      "src": "img/listen-notes-the-best-podcast-search-eng.avif",
       "width": 640,
       "height": 336
     },
@@ -553,7 +553,7 @@
     "note": "",
     "added": "2022-06-16",
     "image": {
-      "src": "img/royalty-free-beats.webp",
+      "src": "img/royalty-free-beats.avif",
       "width": 640,
       "height": 336
     },
@@ -592,7 +592,7 @@
     "note": "",
     "added": "2022-07-23",
     "image": {
-      "src": "img/officerbreaker.webp",
+      "src": "img/officerbreaker.avif",
       "width": 640,
       "height": 320
     },
@@ -641,7 +641,7 @@
     "note": "",
     "added": "2022-07-16",
     "image": {
-      "src": "img/inpaint.webp",
+      "src": "img/inpaint.avif",
       "width": 640,
       "height": 360
     },
@@ -655,7 +655,7 @@
     "note": "",
     "added": "2022-07-20",
     "image": {
-      "src": "img/css-scan.webp",
+      "src": "img/css-scan.avif",
       "width": 640,
       "height": 334
     },
@@ -678,7 +678,7 @@
     "added": "2022-07-26",
     "icon": "icons/active2022.webp",
     "image": {
-      "src": "img/active2022.webp",
+      "src": "img/active2022.avif",
       "width": 640,
       "height": 400
     }
@@ -699,7 +699,7 @@
     "note": "",
     "added": "2022-08-05",
     "image": {
-      "src": "img/metaosint.webp",
+      "src": "img/metaosint.avif",
       "width": 640,
       "height": 616
     },
@@ -731,7 +731,7 @@
     "added": "2022-10-26",
     "icon": "icons/nikhef.webp",
     "image": {
-      "src": "img/nikhef.webp",
+      "src": "img/nikhef.avif",
       "width": 640,
       "height": 400
     }
@@ -744,7 +744,7 @@
     "note": "",
     "added": "2022-10-12",
     "image": {
-      "src": "img/the-markup.webp",
+      "src": "img/the-markup.avif",
       "width": 640,
       "height": 335
     },
@@ -758,7 +758,7 @@
     "note": "",
     "added": "2022-10-07",
     "image": {
-      "src": "img/how-netlify-supabase-enables-supa-dx.webp",
+      "src": "img/how-netlify-supabase-enables-supa-dx.avif",
       "width": 640,
       "height": 341
     },
@@ -788,7 +788,7 @@
     "note": "",
     "added": "2022-11-06",
     "image": {
-      "src": "img/deepnote-analytics-and-data-science-note.webp",
+      "src": "img/deepnote-analytics-and-data-science-note.avif",
       "width": 640,
       "height": 360
     },
@@ -812,7 +812,7 @@
     "added": "2022-10-26",
     "icon": "icons/astron.webp",
     "image": {
-      "src": "img/astron.webp",
+      "src": "img/astron.avif",
       "width": 640,
       "height": 400
     }
@@ -825,7 +825,7 @@
     "note": "",
     "added": "2022-11-11",
     "image": {
-      "src": "img/slite.webp",
+      "src": "img/slite.avif",
       "width": 640,
       "height": 336
     },
@@ -839,7 +839,7 @@
     "note": "",
     "added": "2022-11-10",
     "image": {
-      "src": "img/all-in-one-place.webp",
+      "src": "img/all-in-one-place.avif",
       "width": 640,
       "height": 334
     },
@@ -854,7 +854,7 @@
     "added": "2022-11-20",
     "icon": "icons/youtube-com.webp",
     "image": {
-      "src": "img/youtube-com.webp",
+      "src": "img/youtube-com.avif",
       "width": 640,
       "height": 400
     }
@@ -867,7 +867,7 @@
     "note": "",
     "added": "2022-11-11",
     "image": {
-      "src": "img/infinity.webp",
+      "src": "img/infinity.avif",
       "width": 640,
       "height": 380
     },
@@ -881,7 +881,7 @@
     "note": "",
     "added": "2022-11-21",
     "image": {
-      "src": "img/devdocs.webp",
+      "src": "img/devdocs.avif",
       "width": 640,
       "height": 320
     },
@@ -921,11 +921,10 @@
     "note": "",
     "added": "2022-11-30",
     "image": {
-      "src": "img/think-better-decide-better-live-better.webp",
+      "src": "img/think-better-decide-better-live-better.avif",
       "width": 640,
       "height": 640
-    },
-    "icon": "icons/think-better-decide-better-live-better.webp"
+    }
   },
   {
     "id": "midjourney-documentation",
@@ -935,7 +934,7 @@
     "note": "",
     "added": "2022-11-11",
     "image": {
-      "src": "img/midjourney-documentation.webp",
+      "src": "img/midjourney-documentation.avif",
       "width": 640,
       "height": 336
     },
@@ -949,7 +948,7 @@
     "note": "",
     "added": "2022-11-30",
     "image": {
-      "src": "img/congress-wiki.webp",
+      "src": "img/congress-wiki.avif",
       "width": 640,
       "height": 336
     },
@@ -963,7 +962,7 @@
     "note": "",
     "added": "2022-11-19",
     "image": {
-      "src": "img/superannotate.webp",
+      "src": "img/superannotate.avif",
       "width": 640,
       "height": 364
     },
@@ -977,7 +976,7 @@
     "note": "",
     "added": "2022-12-15",
     "image": {
-      "src": "img/perplexity.webp",
+      "src": "img/perplexity.avif",
       "width": 640,
       "height": 336
     },
@@ -1016,7 +1015,7 @@
     "note": "",
     "added": "2022-12-20",
     "image": {
-      "src": "img/machine-learning-model-reveals-protein-f.webp",
+      "src": "img/machine-learning-model-reveals-protein-f.avif",
       "width": 500,
       "height": 250
     },
@@ -1031,7 +1030,7 @@
     "added": "2022-10-27",
     "icon": "icons/agencia-digital.webp",
     "image": {
-      "src": "img/agencia-digital.webp",
+      "src": "img/agencia-digital.avif",
       "width": 640,
       "height": 400
     }
@@ -1061,7 +1060,7 @@
     "note": "",
     "added": "2023-01-10",
     "image": {
-      "src": "img/aprende-haciendo.webp",
+      "src": "img/aprende-haciendo.avif",
       "width": 640,
       "height": 336
     },
@@ -1092,7 +1091,7 @@
     "note": "",
     "added": "2023-01-15",
     "image": {
-      "src": "img/nhost.webp",
+      "src": "img/nhost.avif",
       "width": 640,
       "height": 341
     },
@@ -1106,7 +1105,7 @@
     "note": "",
     "added": "2023-01-11",
     "image": {
-      "src": "img/grammarquiz-net.webp",
+      "src": "img/grammarquiz-net.avif",
       "width": 286,
       "height": 286
     },
@@ -1120,7 +1119,7 @@
     "note": "",
     "added": "2023-01-18",
     "image": {
-      "src": "img/claude-vs-chatgpt-let-s-think-step-by-st.webp",
+      "src": "img/claude-vs-chatgpt-let-s-think-step-by-st.avif",
       "width": 640,
       "height": 336
     },
@@ -1134,7 +1133,7 @@
     "note": "",
     "added": "2023-01-18",
     "image": {
-      "src": "img/the-front-page-of-ai-2.webp",
+      "src": "img/the-front-page-of-ai-2.avif",
       "width": 640,
       "height": 336
     },
@@ -1148,7 +1147,7 @@
     "note": "",
     "added": "2022-12-08",
     "image": {
-      "src": "img/real-sociedad-espanola-de-fisica.webp",
+      "src": "img/real-sociedad-espanola-de-fisica.avif",
       "width": 222,
       "height": 300
     },
@@ -1162,7 +1161,7 @@
     "note": "",
     "added": "2023-01-15",
     "image": {
-      "src": "img/unete-a-jobrun-y-encuentra-empleo-como-d.webp",
+      "src": "img/unete-a-jobrun-y-encuentra-empleo-como-d.avif",
       "width": 640,
       "height": 336
     },
@@ -1177,7 +1176,7 @@
     "added": "2023-01-19",
     "icon": "icons/ask-more-of-your-phone.webp",
     "image": {
-      "src": "img/ask-more-of-your-phone.webp",
+      "src": "img/ask-more-of-your-phone.avif",
       "width": 640,
       "height": 400
     }
@@ -1190,7 +1189,7 @@
     "note": "",
     "added": "2023-01-18",
     "image": {
-      "src": "img/gpt-3-is-the-best-journal-i-ve-ever-used-2.webp",
+      "src": "img/gpt-3-is-the-best-journal-i-ve-ever-used-2.avif",
       "width": 640,
       "height": 365
     },
@@ -1212,7 +1211,7 @@
     "note": "",
     "added": "2023-01-20",
     "image": {
-      "src": "img/megaphone-by-spotify.webp",
+      "src": "img/megaphone-by-spotify.avif",
       "width": 640,
       "height": 352
     },
@@ -1226,7 +1225,7 @@
     "note": "",
     "added": "2023-01-20",
     "image": {
-      "src": "img/adplist.webp",
+      "src": "img/adplist.avif",
       "width": 640,
       "height": 334
     },
@@ -1240,7 +1239,7 @@
     "note": "",
     "added": "2023-02-04",
     "image": {
-      "src": "img/ai-analytics-platform-built-for-modern-d.webp",
+      "src": "img/ai-analytics-platform-built-for-modern-d.avif",
       "width": 640,
       "height": 336
     },
@@ -1254,7 +1253,7 @@
     "note": "",
     "added": "2023-01-25",
     "image": {
-      "src": "img/reflect-app.webp",
+      "src": "img/reflect-app.avif",
       "width": 640,
       "height": 336
     },
@@ -1268,7 +1267,7 @@
     "note": "",
     "added": "2023-01-25",
     "image": {
-      "src": "img/ai-note-taker.webp",
+      "src": "img/ai-note-taker.avif",
       "width": 640,
       "height": 414
     },
@@ -1291,7 +1290,7 @@
     "note": "",
     "added": "2023-02-02",
     "image": {
-      "src": "img/the-blog-of-maxime-heckel.webp",
+      "src": "img/the-blog-of-maxime-heckel.avif",
       "width": 640,
       "height": 336
     },
@@ -1305,11 +1304,10 @@
     "note": "",
     "added": "2023-01-25",
     "image": {
-      "src": "img/motionity.webp",
+      "src": "img/motionity.avif",
       "width": 640,
       "height": 335
-    },
-    "icon": "icons/motionity.webp"
+    }
   },
   {
     "id": "storing-openai-embeddings-in-postgres-wi",
@@ -1319,7 +1317,7 @@
     "note": "",
     "added": "2023-02-12",
     "image": {
-      "src": "img/storing-openai-embeddings-in-postgres-wi.webp",
+      "src": "img/storing-openai-embeddings-in-postgres-wi.avif",
       "width": 640,
       "height": 360
     },
@@ -1333,7 +1331,7 @@
     "note": "",
     "added": "2023-02-04",
     "image": {
-      "src": "img/la-primera-linea-del-servicio-al-cliente.webp",
+      "src": "img/la-primera-linea-del-servicio-al-cliente.avif",
       "width": 640,
       "height": 219
     },
@@ -1357,7 +1355,7 @@
     "added": "2023-02-22",
     "icon": "icons/bain-company.webp",
     "image": {
-      "src": "img/bain-company.webp",
+      "src": "img/bain-company.avif",
       "width": 640,
       "height": 400
     }
@@ -1370,7 +1368,7 @@
     "note": "",
     "added": "2023-02-21",
     "image": {
-      "src": "img/lesswrong.webp",
+      "src": "img/lesswrong.avif",
       "width": 640,
       "height": 105
     },
@@ -1393,7 +1391,7 @@
     "note": "",
     "added": "2023-02-22",
     "image": {
-      "src": "img/ask-my-pdf.webp",
+      "src": "img/ask-my-pdf.avif",
       "width": 640,
       "height": 320
     },
@@ -1407,7 +1405,7 @@
     "note": "",
     "added": "2023-02-22",
     "image": {
-      "src": "img/replicate.webp",
+      "src": "img/replicate.avif",
       "width": 640,
       "height": 336
     },
@@ -1421,7 +1419,7 @@
     "note": "",
     "added": "2023-03-12",
     "image": {
-      "src": "img/writeout-ai.webp",
+      "src": "img/writeout-ai.avif",
       "width": 640,
       "height": 640
     },
@@ -1435,7 +1433,7 @@
     "note": "",
     "added": "2023-03-03",
     "image": {
-      "src": "img/treasite-2.webp",
+      "src": "img/treasite-2.avif",
       "width": 640,
       "height": 336
     },
@@ -1467,7 +1465,7 @@
     "note": "",
     "added": "2023-03-14",
     "image": {
-      "src": "img/excalidraw.webp",
+      "src": "img/excalidraw.avif",
       "width": 640,
       "height": 360
     },
@@ -1481,7 +1479,7 @@
     "note": "",
     "added": "2023-03-17",
     "image": {
-      "src": "img/ai-cto-for-codebases.webp",
+      "src": "img/ai-cto-for-codebases.avif",
       "width": 640,
       "height": 336
     },
@@ -1493,13 +1491,7 @@
     "url": "https://web.archive.org/web/20230722211104/https://windstatic.com/",
     "category": "diseno",
     "note": "",
-    "added": "2023-03-05",
-    "image": {
-      "src": "img/windstatic-com.webp",
-      "width": 440,
-      "height": 110
-    },
-    "icon": "icons/windstatic-com.webp"
+    "added": "2023-03-05"
   },
   {
     "id": "hue-tools",
@@ -1510,7 +1502,7 @@
     "added": "2023-03-22",
     "icon": "icons/hue-tools.webp",
     "image": {
-      "src": "img/hue-tools.webp",
+      "src": "img/hue-tools.avif",
       "width": 640,
       "height": 400
     }
@@ -1523,11 +1515,10 @@
     "note": "",
     "added": "2023-03-22",
     "image": {
-      "src": "img/motion-canvas.webp",
+      "src": "img/motion-canvas.avif",
       "width": 640,
       "height": 336
-    },
-    "icon": "icons/motion-canvas.webp"
+    }
   },
   {
     "id": "figma",
@@ -1545,7 +1536,7 @@
     "note": "",
     "added": "2023-03-31",
     "image": {
-      "src": "img/hive.webp",
+      "src": "img/hive.avif",
       "width": 640,
       "height": 338
     },
@@ -1559,7 +1550,7 @@
     "note": "",
     "added": "2023-03-24",
     "image": {
-      "src": "img/runway-ai-festival-2027.webp",
+      "src": "img/runway-ai-festival-2027.avif",
       "width": 640,
       "height": 336
     },
@@ -1573,7 +1564,7 @@
     "note": "",
     "added": "2023-03-03",
     "image": {
-      "src": "img/most-useful-chatgpt-prompts-explainthis.webp",
+      "src": "img/most-useful-chatgpt-prompts-explainthis.avif",
       "width": 640,
       "height": 360
     },
@@ -1588,7 +1579,7 @@
     "added": "2023-06-24",
     "sub": "Animaciones",
     "image": {
-      "src": "img/inflection-ai.webp",
+      "src": "img/inflection-ai.avif",
       "width": 640,
       "height": 336
     },
@@ -1602,7 +1593,7 @@
     "note": "",
     "added": "2023-06-26",
     "image": {
-      "src": "img/in-a-first-astronomers-spot-a-star-swall.webp",
+      "src": "img/in-a-first-astronomers-spot-a-star-swall.avif",
       "width": 640,
       "height": 427
     },
@@ -1624,7 +1615,7 @@
     "note": "",
     "added": "2023-04-24",
     "image": {
-      "src": "img/serp-ai-directory-of-products-and-resour.webp",
+      "src": "img/serp-ai-directory-of-products-and-resour.avif",
       "width": 640,
       "height": 336
     },
@@ -1647,7 +1638,7 @@
     "note": "",
     "added": "2023-01-23",
     "image": {
-      "src": "img/pricing.webp",
+      "src": "img/pricing.avif",
       "width": 640,
       "height": 340
     }
@@ -1668,7 +1659,7 @@
     "note": "",
     "added": "2023-06-26",
     "image": {
-      "src": "img/ai-powered.webp",
+      "src": "img/ai-powered.avif",
       "width": 640,
       "height": 360
     },
@@ -1682,7 +1673,7 @@
     "note": "",
     "added": "2023-07-02",
     "image": {
-      "src": "img/reverse-photo-lookup.webp",
+      "src": "img/reverse-photo-lookup.avif",
       "width": 640,
       "height": 360
     },
@@ -1696,7 +1687,7 @@
     "note": "",
     "added": "2023-07-02",
     "image": {
-      "src": "img/microanalytics-io.webp",
+      "src": "img/microanalytics-io.avif",
       "width": 640,
       "height": 360
     },
@@ -1718,7 +1709,7 @@
     "note": "",
     "added": "2023-07-15",
     "image": {
-      "src": "img/laws-of-ux-2.webp",
+      "src": "img/laws-of-ux-2.avif",
       "width": 640,
       "height": 427
     },
@@ -1732,7 +1723,7 @@
     "note": "",
     "added": "2023-07-06",
     "image": {
-      "src": "img/how-i-used-midjourney-to-design-a-brand-.webp",
+      "src": "img/how-i-used-midjourney-to-design-a-brand-.avif",
       "width": 640,
       "height": 427
     },
@@ -1746,11 +1737,10 @@
     "note": "",
     "added": "2023-07-26",
     "image": {
-      "src": "img/vlt-volt.webp",
+      "src": "img/vlt-volt.avif",
       "width": 640,
       "height": 336
-    },
-    "icon": "icons/vlt-volt.webp"
+    }
   },
   {
     "id": "leonardo-ai-app",
@@ -1760,7 +1750,7 @@
     "note": "",
     "added": "2023-07-28",
     "image": {
-      "src": "img/leonardo-ai-app.webp",
+      "src": "img/leonardo-ai-app.avif",
       "width": 640,
       "height": 400
     },
@@ -1793,7 +1783,7 @@
     "added": "2023-07-10",
     "icon": "icons/fly-io.webp",
     "image": {
-      "src": "img/fly-io.webp",
+      "src": "img/fly-io.avif",
       "width": 640,
       "height": 400
     }
@@ -1822,7 +1812,7 @@
     "note": "",
     "added": "2023-08-23",
     "image": {
-      "src": "img/marqo-raises-us-5-2m-in-seed-funding.webp",
+      "src": "img/marqo-raises-us-5-2m-in-seed-funding.avif",
       "width": 640,
       "height": 700
     }
@@ -1835,7 +1825,7 @@
     "note": "",
     "added": "2023-08-03",
     "image": {
-      "src": "img/engineering-career-map.webp",
+      "src": "img/engineering-career-map.avif",
       "width": 640,
       "height": 336
     },
@@ -1858,7 +1848,7 @@
     "note": "",
     "added": "2023-10-06",
     "image": {
-      "src": "img/runway-pricing.webp",
+      "src": "img/runway-pricing.avif",
       "width": 640,
       "height": 336
     },
@@ -1872,7 +1862,7 @@
     "note": "",
     "added": "2023-10-05",
     "image": {
-      "src": "img/your-ai-work-assistant.webp",
+      "src": "img/your-ai-work-assistant.avif",
       "width": 640,
       "height": 336
     },
@@ -1886,7 +1876,7 @@
     "note": "",
     "added": "2023-10-06",
     "image": {
-      "src": "img/runway-pricing-2.webp",
+      "src": "img/runway-pricing-2.avif",
       "width": 640,
       "height": 335
     },
@@ -1908,7 +1898,7 @@
     "note": "",
     "added": "2023-01-18",
     "image": {
-      "src": "img/ad-free-private-search.webp",
+      "src": "img/ad-free-private-search.avif",
       "width": 640,
       "height": 336
     }
@@ -1921,7 +1911,7 @@
     "note": "",
     "added": "2023-10-06",
     "image": {
-      "src": "img/mashable-com.webp",
+      "src": "img/mashable-com.avif",
       "width": 640,
       "height": 360
     },
@@ -1944,7 +1934,7 @@
     "note": "",
     "added": "2023-10-06",
     "image": {
-      "src": "img/build-backends-fast.webp",
+      "src": "img/build-backends-fast.avif",
       "width": 640,
       "height": 261
     },
@@ -1958,7 +1948,7 @@
     "note": "",
     "added": "2023-10-15",
     "image": {
-      "src": "img/design-studio-shaping-web3-tech-ai-horiz.webp",
+      "src": "img/design-studio-shaping-web3-tech-ai-horiz.avif",
       "width": 640,
       "height": 336
     },
@@ -1972,11 +1962,10 @@
     "note": "",
     "added": "2023-10-10",
     "image": {
-      "src": "img/uc-cl.webp",
+      "src": "img/uc-cl.avif",
       "width": 640,
       "height": 360
-    },
-    "icon": "icons/uc-cl.webp"
+    }
   },
   {
     "id": "the-prompt-landscape",
@@ -2004,7 +1993,7 @@
     "note": "",
     "added": "2023-10-25",
     "image": {
-      "src": "img/bgr.webp",
+      "src": "img/bgr.avif",
       "width": 640,
       "height": 359
     },
@@ -2044,7 +2033,7 @@
     "note": "",
     "added": "2023-10-26",
     "image": {
-      "src": "img/ai-dubbing-studio-localize-content-in-90.webp",
+      "src": "img/ai-dubbing-studio-localize-content-in-90.avif",
       "width": 640,
       "height": 360
     },
@@ -2067,7 +2056,7 @@
     "note": "",
     "added": "2023-12-02",
     "image": {
-      "src": "img/nougat.webp",
+      "src": "img/nougat.avif",
       "width": 640,
       "height": 320
     },
@@ -2081,7 +2070,7 @@
     "note": "",
     "added": "2023-12-02",
     "image": {
-      "src": "img/donut.webp",
+      "src": "img/donut.avif",
       "width": 640,
       "height": 320
     },
@@ -2095,9 +2084,9 @@
     "note": "",
     "added": "2023-11-03",
     "image": {
-      "src": "img/where-ai-vision-becomes-market-advantage.webp",
+      "src": "img/where-ai-vision-becomes-market-advantage.avif",
       "width": 640,
-      "height": 320
+      "height": 400
     },
     "icon": "icons/where-ai-vision-becomes-market-advantage.webp"
   },
@@ -2109,7 +2098,7 @@
     "note": "",
     "added": "2023-12-02",
     "image": {
-      "src": "img/preferable-future-of-food-typewolf.webp",
+      "src": "img/preferable-future-of-food-typewolf.avif",
       "width": 640,
       "height": 384
     },
@@ -2132,7 +2121,7 @@
     "note": "",
     "added": "2024-01-09",
     "image": {
-      "src": "img/sit-rafa-pastuszak.webp",
+      "src": "img/sit-rafa-pastuszak.avif",
       "width": 640,
       "height": 350
     },
@@ -2147,7 +2136,7 @@
     "added": "2024-01-23",
     "icon": "icons/youtube-com-2.webp",
     "image": {
-      "src": "img/youtube-com-2.webp",
+      "src": "img/youtube-com-2.avif",
       "width": 640,
       "height": 400
     }
@@ -2160,7 +2149,7 @@
     "note": "",
     "added": "2024-01-13",
     "image": {
-      "src": "img/better-stack.webp",
+      "src": "img/better-stack.avif",
       "width": 640,
       "height": 336
     },
@@ -2175,7 +2164,7 @@
     "added": "2024-01-14",
     "icon": "icons/the-institute-for-progress.webp",
     "image": {
-      "src": "img/the-institute-for-progress.webp",
+      "src": "img/the-institute-for-progress.avif",
       "width": 640,
       "height": 400
     }
@@ -2189,7 +2178,7 @@
     "added": "2024-01-15",
     "icon": "icons/deeplearning-ai.webp",
     "image": {
-      "src": "img/deeplearning-ai.webp",
+      "src": "img/deeplearning-ai.avif",
       "width": 640,
       "height": 400
     }
@@ -2202,7 +2191,7 @@
     "note": "",
     "added": "2023-11-09",
     "image": {
-      "src": "img/tampereen-yliopisto-ja-tamk.webp",
+      "src": "img/tampereen-yliopisto-ja-tamk.avif",
       "width": 640,
       "height": 336
     },
@@ -2224,7 +2213,7 @@
     "note": "",
     "added": "2024-01-24",
     "image": {
-      "src": "img/albert-laszlo-barabasi.webp",
+      "src": "img/albert-laszlo-barabasi.avif",
       "width": 640,
       "height": 640
     },
@@ -2238,7 +2227,7 @@
     "note": "",
     "added": "2023-11-03",
     "image": {
-      "src": "img/build-fast-secure-websites.webp",
+      "src": "img/build-fast-secure-websites.avif",
       "width": 640,
       "height": 336
     }
@@ -2267,7 +2256,7 @@
     "note": "",
     "added": "2024-01-24",
     "image": {
-      "src": "img/webhook-cool.webp",
+      "src": "img/webhook-cool.avif",
       "width": 640,
       "height": 336
     },
@@ -2282,7 +2271,7 @@
     "added": "2024-01-24",
     "sub": "Animaciones",
     "image": {
-      "src": "img/pitch.webp",
+      "src": "img/pitch.avif",
       "width": 640,
       "height": 336
     },
@@ -2297,7 +2286,7 @@
     "added": "2024-01-24",
     "icon": "icons/qutech-scholarship-8211-qutech-academy.webp",
     "image": {
-      "src": "img/qutech-scholarship-8211-qutech-academy.webp",
+      "src": "img/qutech-scholarship-8211-qutech-academy.avif",
       "width": 640,
       "height": 400
     }
@@ -2334,7 +2323,7 @@
     "note": "",
     "added": "2024-01-29",
     "image": {
-      "src": "img/emergence.webp",
+      "src": "img/emergence.avif",
       "width": 640,
       "height": 336
     },
@@ -2348,7 +2337,7 @@
     "note": "",
     "added": "2024-02-08",
     "image": {
-      "src": "img/universidad-nacional-de-ingenieria.webp",
+      "src": "img/universidad-nacional-de-ingenieria.avif",
       "width": 640,
       "height": 427
     },
@@ -2363,7 +2352,7 @@
     "added": "2024-03-04",
     "icon": "icons/huemint.webp",
     "image": {
-      "src": "img/huemint.webp",
+      "src": "img/huemint.avif",
       "width": 640,
       "height": 400
     }
@@ -2376,7 +2365,7 @@
     "note": "",
     "added": "2024-03-01",
     "image": {
-      "src": "img/theblock-co.webp",
+      "src": "img/theblock-co.avif",
       "width": 640,
       "height": 360
     },
@@ -2390,7 +2379,7 @@
     "note": "",
     "added": "2024-03-03",
     "image": {
-      "src": "img/ea-forum.webp",
+      "src": "img/ea-forum.avif",
       "width": 640,
       "height": 336
     },
@@ -2404,7 +2393,7 @@
     "note": "",
     "added": "2024-02-16",
     "image": {
-      "src": "img/using-internet-archives-in-osint-and-soc.webp",
+      "src": "img/using-internet-archives-in-osint-and-soc.avif",
       "width": 640,
       "height": 461
     },
@@ -2418,7 +2407,7 @@
     "note": "",
     "added": "2024-03-04",
     "image": {
-      "src": "img/a-little-less-on-your-mind.webp",
+      "src": "img/a-little-less-on-your-mind.avif",
       "width": 640,
       "height": 336
     },
@@ -2432,7 +2421,7 @@
     "note": "",
     "added": "2024-03-12",
     "image": {
-      "src": "img/curated.webp",
+      "src": "img/curated.avif",
       "width": 640,
       "height": 336
     },
@@ -2446,7 +2435,7 @@
     "note": "",
     "added": "2024-02-16",
     "image": {
-      "src": "img/cohere-labs.webp",
+      "src": "img/cohere-labs.avif",
       "width": 640,
       "height": 336
     },
@@ -2460,7 +2449,7 @@
     "note": "",
     "added": "2024-03-12",
     "image": {
-      "src": "img/404s-design.webp",
+      "src": "img/404s-design.avif",
       "width": 640,
       "height": 336
     },
@@ -2474,7 +2463,7 @@
     "note": "",
     "added": "2024-03-18",
     "image": {
-      "src": "img/remove-bg-for-free-online.webp",
+      "src": "img/remove-bg-for-free-online.avif",
       "width": 640,
       "height": 336
     },
@@ -2488,7 +2477,7 @@
     "note": "",
     "added": "2024-03-12",
     "image": {
-      "src": "img/navbar-gallery.webp",
+      "src": "img/navbar-gallery.avif",
       "width": 640,
       "height": 336
     },
@@ -2502,7 +2491,7 @@
     "note": "",
     "added": "2024-03-18",
     "image": {
-      "src": "img/remove-bg-for-free-online-2.webp",
+      "src": "img/remove-bg-for-free-online-2.avif",
       "width": 640,
       "height": 336
     },
@@ -2516,7 +2505,7 @@
     "note": "",
     "added": "2024-04-06",
     "image": {
-      "src": "img/hunterbrook.webp",
+      "src": "img/hunterbrook.avif",
       "width": 640,
       "height": 336
     },
@@ -2530,7 +2519,7 @@
     "note": "",
     "added": "2024-04-07",
     "image": {
-      "src": "img/github-education-intro-to-github-flow.webp",
+      "src": "img/github-education-intro-to-github-flow.avif",
       "width": 640,
       "height": 336
     },
@@ -2552,7 +2541,7 @@
     "note": "",
     "added": "2024-04-10",
     "image": {
-      "src": "img/notion.webp",
+      "src": "img/notion.avif",
       "width": 640,
       "height": 336
     },
@@ -2566,7 +2555,7 @@
     "note": "",
     "added": "2024-01-15",
     "image": {
-      "src": "img/saaskits-dev.webp",
+      "src": "img/saaskits-dev.avif",
       "width": 640,
       "height": 336
     }
@@ -2579,7 +2568,7 @@
     "note": "",
     "added": "2024-04-07",
     "image": {
-      "src": "img/leading-ai-summit.webp",
+      "src": "img/leading-ai-summit.avif",
       "width": 640,
       "height": 359
     },
@@ -2593,7 +2582,7 @@
     "note": "",
     "added": "2024-04-10",
     "image": {
-      "src": "img/build-your-ideas-for-six-weeks.webp",
+      "src": "img/build-your-ideas-for-six-weeks.avif",
       "width": 640,
       "height": 335
     },
@@ -2607,7 +2596,7 @@
     "note": "",
     "added": "2024-04-30",
     "image": {
-      "src": "img/charlota-k-blunarova.webp",
+      "src": "img/charlota-k-blunarova.avif",
       "width": 640,
       "height": 336
     },
@@ -2621,7 +2610,7 @@
     "note": "",
     "added": "2024-04-13",
     "image": {
-      "src": "img/what-makes-an-album-the-greatest-of-all-.webp",
+      "src": "img/what-makes-an-album-the-greatest-of-all-.avif",
       "width": 640,
       "height": 336
     },
@@ -2635,7 +2624,7 @@
     "note": "",
     "added": "2024-04-10",
     "image": {
-      "src": "img/linear.webp",
+      "src": "img/linear.avif",
       "width": 640,
       "height": 335
     },
@@ -2649,7 +2638,7 @@
     "note": "",
     "added": "2024-04-30",
     "image": {
-      "src": "img/sonnet-ai-meeting-notetaker.webp",
+      "src": "img/sonnet-ai-meeting-notetaker.avif",
       "width": 640,
       "height": 336
     },
@@ -2679,7 +2668,7 @@
     "note": "",
     "added": "2024-06-21",
     "image": {
-      "src": "img/from-atomic-habits.webp",
+      "src": "img/from-atomic-habits.avif",
       "width": 640,
       "height": 336
     },
@@ -2701,11 +2690,10 @@
     "note": "",
     "added": "2024-06-15",
     "image": {
-      "src": "img/zachary-hamed.webp",
+      "src": "img/zachary-hamed.avif",
       "width": 640,
       "height": 336
-    },
-    "icon": "icons/zachary-hamed.webp"
+    }
   },
   {
     "id": "easy-investing-app-for-saving-growing-yo",
@@ -2715,11 +2703,10 @@
     "note": "",
     "added": "2024-06-21",
     "image": {
-      "src": "img/easy-investing-app-for-saving-growing-yo.webp",
+      "src": "img/easy-investing-app-for-saving-growing-yo.avif",
       "width": 640,
       "height": 336
-    },
-    "icon": "icons/easy-investing-app-for-saving-growing-yo.webp"
+    }
   },
   {
     "id": "revolut-united-kingdom",
@@ -2737,7 +2724,7 @@
     "note": "",
     "added": "2024-06-21",
     "image": {
-      "src": "img/empathy.webp",
+      "src": "img/empathy.avif",
       "width": 640,
       "height": 336
     },
@@ -2751,7 +2738,7 @@
     "note": "",
     "added": "2024-06-29",
     "image": {
-      "src": "img/shift-nudge.webp",
+      "src": "img/shift-nudge.avif",
       "width": 640,
       "height": 336
     },
@@ -2765,7 +2752,7 @@
     "note": "",
     "added": "2024-05-30",
     "image": {
-      "src": "img/world-leader-in-artificial-intelligence-.webp",
+      "src": "img/world-leader-in-artificial-intelligence-.avif",
       "width": 640,
       "height": 359
     },
@@ -2779,7 +2766,7 @@
     "note": "",
     "added": "2024-07-01",
     "image": {
-      "src": "img/what-we-learned-from-a-year-of-building-.webp",
+      "src": "img/what-we-learned-from-a-year-of-building-.avif",
       "width": 640,
       "height": 434
     },
@@ -2793,7 +2780,7 @@
     "note": "",
     "added": "2024-07-02",
     "image": {
-      "src": "img/unlock-your-career-growth.webp",
+      "src": "img/unlock-your-career-growth.avif",
       "width": 640,
       "height": 362
     },
@@ -2807,7 +2794,7 @@
     "note": "",
     "added": "2024-07-03",
     "image": {
-      "src": "img/everything-app-for-your-teams.webp",
+      "src": "img/everything-app-for-your-teams.avif",
       "width": 640,
       "height": 336
     },
@@ -2822,7 +2809,7 @@
     "added": "2024-06-29",
     "icon": "icons/air-street-events-events-calendar.webp",
     "image": {
-      "src": "img/air-street-events-events-calendar.webp",
+      "src": "img/air-street-events-events-calendar.avif",
       "width": 640,
       "height": 400
     }
@@ -2843,7 +2830,7 @@
     "note": "",
     "added": "2024-07-03",
     "image": {
-      "src": "img/astro.webp",
+      "src": "img/astro.avif",
       "width": 640,
       "height": 336
     },
@@ -2857,7 +2844,7 @@
     "note": "",
     "added": "2024-07-03",
     "image": {
-      "src": "img/your-new-home-for-health.webp",
+      "src": "img/your-new-home-for-health.avif",
       "width": 640,
       "height": 336
     },
@@ -2871,7 +2858,7 @@
     "note": "",
     "added": "2024-07-04",
     "image": {
-      "src": "img/fey-joined-wealthsimple.webp",
+      "src": "img/fey-joined-wealthsimple.avif",
       "width": 640,
       "height": 360
     },
@@ -2885,7 +2872,7 @@
     "note": "",
     "added": "2024-07-03",
     "image": {
-      "src": "img/design-spells-design-details-that-feel-l.webp",
+      "src": "img/design-spells-design-details-that-feel-l.avif",
       "width": 640,
       "height": 334
     },
@@ -2899,7 +2886,7 @@
     "note": "",
     "added": "2024-09-24",
     "image": {
-      "src": "img/marketing-examples.webp",
+      "src": "img/marketing-examples.avif",
       "width": 640,
       "height": 336
     },
@@ -2913,7 +2900,7 @@
     "note": "",
     "added": "2024-09-23",
     "image": {
-      "src": "img/how-we-help-users-resend.webp",
+      "src": "img/how-we-help-users-resend.avif",
       "width": 640,
       "height": 336
     },
@@ -2936,7 +2923,7 @@
     "note": "",
     "added": "2024-09-29",
     "image": {
-      "src": "img/the-ultimate-music-accessory-for-your-ma.webp",
+      "src": "img/the-ultimate-music-accessory-for-your-ma.avif",
       "width": 640,
       "height": 336
     },
@@ -2950,7 +2937,7 @@
     "note": "",
     "added": "2024-09-29",
     "image": {
-      "src": "img/stripe-dot-dev.webp",
+      "src": "img/stripe-dot-dev.avif",
       "width": 640,
       "height": 336
     },
@@ -2964,7 +2951,7 @@
     "note": "",
     "added": "2024-09-29",
     "image": {
-      "src": "img/aave.webp",
+      "src": "img/aave.avif",
       "width": 640,
       "height": 360
     },
@@ -2979,7 +2966,7 @@
     "added": "2024-09-30",
     "icon": "icons/continue-acquired-by-cursor.webp",
     "image": {
-      "src": "img/continue-acquired-by-cursor.webp",
+      "src": "img/continue-acquired-by-cursor.avif",
       "width": 640,
       "height": 400
     }
@@ -2992,7 +2979,7 @@
     "note": "",
     "added": "2024-09-29",
     "image": {
-      "src": "img/using-chatgpt-to-reverse-engineer-minifi.webp",
+      "src": "img/using-chatgpt-to-reverse-engineer-minifi.avif",
       "width": 640,
       "height": 336
     },
@@ -3006,7 +2993,7 @@
     "note": "",
     "added": "2024-06-15",
     "image": {
-      "src": "img/ramp.webp",
+      "src": "img/ramp.avif",
       "width": 640,
       "height": 336
     }
@@ -3019,7 +3006,7 @@
     "note": "",
     "added": "2024-09-29",
     "image": {
-      "src": "img/family-values.webp",
+      "src": "img/family-values.avif",
       "width": 640,
       "height": 338
     },
@@ -3033,7 +3020,7 @@
     "note": "",
     "added": "2024-09-29",
     "image": {
-      "src": "img/net-au.webp",
+      "src": "img/net-au.avif",
       "width": 640,
       "height": 360
     },
@@ -3048,7 +3035,7 @@
     "added": "2024-12-15",
     "icon": "icons/sona.webp",
     "image": {
-      "src": "img/sona.webp",
+      "src": "img/sona.avif",
       "width": 640,
       "height": 400
     }
@@ -3070,7 +3057,7 @@
     "note": "",
     "added": "2024-10-07",
     "image": {
-      "src": "img/writing-examples.webp",
+      "src": "img/writing-examples.avif",
       "width": 640,
       "height": 335
     },
@@ -3093,7 +3080,7 @@
     "note": "",
     "added": "2024-12-15",
     "image": {
-      "src": "img/deta-surf.webp",
+      "src": "img/deta-surf.avif",
       "width": 640,
       "height": 360
     },
@@ -3107,7 +3094,7 @@
     "note": "",
     "added": "2024-12-15",
     "image": {
-      "src": "img/giant-magellan-telescope.webp",
+      "src": "img/giant-magellan-telescope.avif",
       "width": 640,
       "height": 360
     },
@@ -3129,7 +3116,7 @@
     "note": "",
     "added": "2024-12-15",
     "image": {
-      "src": "img/bricks.webp",
+      "src": "img/bricks.avif",
       "width": 640,
       "height": 336
     },
@@ -3143,7 +3130,7 @@
     "note": "",
     "added": "2024-12-15",
     "image": {
-      "src": "img/public-com.webp",
+      "src": "img/public-com.avif",
       "width": 640,
       "height": 336
     },
@@ -3157,7 +3144,7 @@
     "note": "",
     "added": "2024-12-15",
     "image": {
-      "src": "img/plot.webp",
+      "src": "img/plot.avif",
       "width": 640,
       "height": 433
     },
@@ -3171,7 +3158,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/spiral.webp",
+      "src": "img/spiral.avif",
       "width": 640,
       "height": 336
     },
@@ -3201,7 +3188,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/pine-ai.webp",
+      "src": "img/pine-ai.avif",
       "width": 640,
       "height": 336
     },
@@ -3215,7 +3202,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/quso-ai.webp",
+      "src": "img/quso-ai.avif",
       "width": 640,
       "height": 336
     },
@@ -3229,7 +3216,7 @@
     "note": "",
     "added": "2024-12-15",
     "image": {
-      "src": "img/luma.webp",
+      "src": "img/luma.avif",
       "width": 640,
       "height": 336
     },
@@ -3243,7 +3230,7 @@
     "note": "",
     "added": "2024-09-29",
     "image": {
-      "src": "img/the-process-platform.webp",
+      "src": "img/the-process-platform.avif",
       "width": 640,
       "height": 336
     }
@@ -3256,7 +3243,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/blitzit.webp",
+      "src": "img/blitzit.avif",
       "width": 640,
       "height": 383
     },
@@ -3270,7 +3257,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/voila-ai-assistant-chat-and-writer-for-m.webp",
+      "src": "img/voila-ai-assistant-chat-and-writer-for-m.avif",
       "width": 640,
       "height": 360
     },
@@ -3300,7 +3287,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/highlight-ai.webp",
+      "src": "img/highlight-ai.avif",
       "width": 640,
       "height": 336
     },
@@ -3314,7 +3301,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/tollbit-com.webp",
+      "src": "img/tollbit-com.avif",
       "width": 640,
       "height": 336
     },
@@ -3328,7 +3315,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/fixify.webp",
+      "src": "img/fixify.avif",
       "width": 640,
       "height": 336
     },
@@ -3342,7 +3329,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/ebay-facebook.webp",
+      "src": "img/ebay-facebook.avif",
       "width": 640,
       "height": 336
     },
@@ -3357,7 +3344,7 @@
     "added": "2024-12-16",
     "icon": "icons/highlight-ai-2.webp",
     "image": {
-      "src": "img/highlight-ai-2.webp",
+      "src": "img/highlight-ai-2.avif",
       "width": 640,
       "height": 400
     }
@@ -3370,7 +3357,7 @@
     "note": "",
     "added": "2024-09-29",
     "image": {
-      "src": "img/reactive-network.webp",
+      "src": "img/reactive-network.avif",
       "width": 640,
       "height": 336
     }
@@ -3392,7 +3379,7 @@
     "added": "2024-12-16",
     "icon": "icons/arcade-ai-design-unique-products-with-ai.webp",
     "image": {
-      "src": "img/arcade-ai-design-unique-products-with-ai.webp",
+      "src": "img/arcade-ai-design-unique-products-with-ai.avif",
       "width": 640,
       "height": 400
     }
@@ -3405,7 +3392,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/agentic-work-management-de-asana.webp",
+      "src": "img/agentic-work-management-de-asana.avif",
       "width": 640,
       "height": 274
     },
@@ -3419,7 +3406,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/vercel.webp",
+      "src": "img/vercel.avif",
       "width": 640,
       "height": 336
     },
@@ -3433,7 +3420,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/cerebras-ai-blog.webp",
+      "src": "img/cerebras-ai-blog.avif",
       "width": 640,
       "height": 336
     },
@@ -3447,7 +3434,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/upsolve-ai.webp",
+      "src": "img/upsolve-ai.avif",
       "width": 640,
       "height": 336
     },
@@ -3461,7 +3448,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/prelude.webp",
+      "src": "img/prelude.avif",
       "width": 640,
       "height": 336
     },
@@ -3476,7 +3463,7 @@
     "added": "2024-12-16",
     "sub": "Animaciones",
     "image": {
-      "src": "img/measure-and-improve-real-world-voice-ai-.webp",
+      "src": "img/measure-and-improve-real-world-voice-ai-.avif",
       "width": 640,
       "height": 336
     },
@@ -3490,7 +3477,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/daytona.webp",
+      "src": "img/daytona.avif",
       "width": 640,
       "height": 322
     },
@@ -3505,7 +3492,7 @@
     "added": "2024-12-16",
     "icon": "icons/phidata.webp",
     "image": {
-      "src": "img/phidata.webp",
+      "src": "img/phidata.avif",
       "width": 640,
       "height": 400
     }
@@ -3518,7 +3505,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/sana.webp",
+      "src": "img/sana.avif",
       "width": 640,
       "height": 334
     },
@@ -3532,7 +3519,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/11x.webp",
+      "src": "img/11x.avif",
       "width": 640,
       "height": 336
     },
@@ -3546,7 +3533,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/epoch-ai.webp",
+      "src": "img/epoch-ai.avif",
       "width": 640,
       "height": 361
     },
@@ -3560,7 +3547,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/lamatic.webp",
+      "src": "img/lamatic.avif",
       "width": 640,
       "height": 336
     },
@@ -3574,7 +3561,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/what-will-you-ship.webp",
+      "src": "img/what-will-you-ship.avif",
       "width": 640,
       "height": 335
     },
@@ -3588,7 +3575,7 @@
     "note": "",
     "added": "2024-12-29",
     "image": {
-      "src": "img/krea.webp",
+      "src": "img/krea.avif",
       "width": 640,
       "height": 336
     },
@@ -3602,7 +3589,7 @@
     "note": "",
     "added": "2025-01-09",
     "image": {
-      "src": "img/professional-class-ai.webp",
+      "src": "img/professional-class-ai.avif",
       "width": 640,
       "height": 336
     },
@@ -3616,7 +3603,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/koncile.webp",
+      "src": "img/koncile.avif",
       "width": 640,
       "height": 336
     },
@@ -3630,7 +3617,7 @@
     "note": "",
     "added": "2025-01-10",
     "image": {
-      "src": "img/trellis-ai.webp",
+      "src": "img/trellis-ai.avif",
       "width": 640,
       "height": 383
     },
@@ -3653,7 +3640,7 @@
     "note": "",
     "added": "2025-01-10",
     "image": {
-      "src": "img/the-agentic-cloud-for-healthcare.webp",
+      "src": "img/the-agentic-cloud-for-healthcare.avif",
       "width": 640,
       "height": 360
     },
@@ -3668,7 +3655,7 @@
     "added": "2025-01-18",
     "icon": "icons/scrapeless-agent-browser-ai-scraper-web-.webp",
     "image": {
-      "src": "img/scrapeless-agent-browser-ai-scraper-web-.webp",
+      "src": "img/scrapeless-agent-browser-ai-scraper-web-.avif",
       "width": 640,
       "height": 400
     }
@@ -3681,7 +3668,7 @@
     "note": "",
     "added": "2025-01-10",
     "image": {
-      "src": "img/halliday-g2.webp",
+      "src": "img/halliday-g2.avif",
       "width": 640,
       "height": 336
     },
@@ -3695,7 +3682,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/phidata-2.webp",
+      "src": "img/phidata-2.avif",
       "width": 640,
       "height": 336
     }
@@ -3708,7 +3695,7 @@
     "note": "",
     "added": "2024-12-16",
     "image": {
-      "src": "img/aptitude-ai.webp",
+      "src": "img/aptitude-ai.avif",
       "width": 640,
       "height": 330
     }
@@ -3722,7 +3709,7 @@
     "added": "2025-03-17",
     "icon": "icons/jakelazaroff-com.webp",
     "image": {
-      "src": "img/jakelazaroff-com.webp",
+      "src": "img/jakelazaroff-com.avif",
       "width": 640,
       "height": 400
     }
@@ -3735,7 +3722,7 @@
     "note": "",
     "added": "2025-03-17",
     "image": {
-      "src": "img/model-context-protocol.webp",
+      "src": "img/model-context-protocol.avif",
       "width": 280,
       "height": 280
     },
@@ -3757,7 +3744,7 @@
     "note": "",
     "added": "2025-03-22",
     "image": {
-      "src": "img/speechmatics.webp",
+      "src": "img/speechmatics.avif",
       "width": 640,
       "height": 336
     },
@@ -3771,7 +3758,7 @@
     "note": "",
     "added": "2025-02-09",
     "image": {
-      "src": "img/changelog-simplified.webp",
+      "src": "img/changelog-simplified.avif",
       "width": 640,
       "height": 336
     },
@@ -3785,7 +3772,7 @@
     "note": "",
     "added": "2025-03-29",
     "image": {
-      "src": "img/artificial-analysis.webp",
+      "src": "img/artificial-analysis.avif",
       "width": 640,
       "height": 336
     },
@@ -3799,7 +3786,7 @@
     "note": "",
     "added": "2025-05-14",
     "image": {
-      "src": "img/take-your-notes-with-you.webp",
+      "src": "img/take-your-notes-with-you.avif",
       "width": 640,
       "height": 336
     },
@@ -3813,7 +3800,7 @@
     "note": "",
     "added": "2025-03-22",
     "image": {
-      "src": "img/ghost-the-independent-substack-alternati.webp",
+      "src": "img/ghost-the-independent-substack-alternati.avif",
       "width": 640,
       "height": 321
     },
@@ -3836,7 +3823,7 @@
     "note": "",
     "added": "2025-05-20",
     "image": {
-      "src": "img/penname-co.webp",
+      "src": "img/penname-co.avif",
       "width": 640,
       "height": 360
     },
@@ -3850,7 +3837,7 @@
     "note": "",
     "added": "2025-05-23",
     "image": {
-      "src": "img/san-francisco-ca.webp",
+      "src": "img/san-francisco-ca.avif",
       "width": 640,
       "height": 336
     },
@@ -3864,7 +3851,7 @@
     "note": "",
     "added": "2025-05-18",
     "image": {
-      "src": "img/accrual-automation-software.webp",
+      "src": "img/accrual-automation-software.avif",
       "width": 640,
       "height": 336
     },
@@ -3878,7 +3865,7 @@
     "note": "",
     "added": "2025-03-22",
     "image": {
-      "src": "img/speechmatics-2.webp",
+      "src": "img/speechmatics-2.avif",
       "width": 640,
       "height": 336
     },
@@ -3892,7 +3879,7 @@
     "note": "",
     "added": "2025-03-30",
     "image": {
-      "src": "img/ethos-network.webp",
+      "src": "img/ethos-network.avif",
       "width": 640,
       "height": 336
     },
@@ -3906,7 +3893,7 @@
     "note": "",
     "added": "2025-05-19",
     "image": {
-      "src": "img/deepwiki.webp",
+      "src": "img/deepwiki.avif",
       "width": 640,
       "height": 336
     },
@@ -3921,7 +3908,7 @@
     "added": "2025-05-28",
     "icon": "icons/protocol-development-planning.webp",
     "image": {
-      "src": "img/protocol-development-planning.webp",
+      "src": "img/protocol-development-planning.avif",
       "width": 640,
       "height": 400
     }
@@ -3934,7 +3921,7 @@
     "note": "",
     "added": "2025-05-23",
     "image": {
-      "src": "img/endless-tools.webp",
+      "src": "img/endless-tools.avif",
       "width": 640,
       "height": 336
     },
@@ -3948,7 +3935,7 @@
     "note": "",
     "added": "2025-05-23",
     "image": {
-      "src": "img/superai-global-2027.webp",
+      "src": "img/superai-global-2027.avif",
       "width": 640,
       "height": 336
     },
@@ -3963,7 +3950,7 @@
     "added": "2025-05-24",
     "icon": "icons/massiveonlinemarketing-nl.webp",
     "image": {
-      "src": "img/massiveonlinemarketing-nl.webp",
+      "src": "img/massiveonlinemarketing-nl.avif",
       "width": 640,
       "height": 400
     }
@@ -3976,7 +3963,7 @@
     "note": "",
     "added": "2025-05-21",
     "image": {
-      "src": "img/the-html-review-04.webp",
+      "src": "img/the-html-review-04.avif",
       "width": 640,
       "height": 336
     },
@@ -4014,7 +4001,7 @@
     "note": "",
     "added": "2025-05-28",
     "image": {
-      "src": "img/letter-to-arc-members-2025.webp",
+      "src": "img/letter-to-arc-members-2025.avif",
       "width": 640,
       "height": 360
     },
@@ -4028,7 +4015,7 @@
     "note": "",
     "added": "2025-06-27",
     "image": {
-      "src": "img/higgsfield-soul.webp",
+      "src": "img/higgsfield-soul.avif",
       "width": 640,
       "height": 360
     },
@@ -4042,7 +4029,7 @@
     "note": "",
     "added": "2025-07-01",
     "image": {
-      "src": "img/the-openai-files.webp",
+      "src": "img/the-openai-files.avif",
       "width": 640,
       "height": 334
     },
@@ -4056,7 +4043,7 @@
     "note": "",
     "added": "2025-07-01",
     "image": {
-      "src": "img/making-software.webp",
+      "src": "img/making-software.avif",
       "width": 640,
       "height": 336
     },
@@ -4078,7 +4065,7 @@
     "note": "",
     "added": "2025-07-01",
     "image": {
-      "src": "img/unbreaking-org.webp",
+      "src": "img/unbreaking-org.avif",
       "width": 640,
       "height": 312
     },
@@ -4092,7 +4079,7 @@
     "note": "",
     "added": "2025-07-03",
     "image": {
-      "src": "img/sudowrite.webp",
+      "src": "img/sudowrite.avif",
       "width": 640,
       "height": 336
     },
@@ -4106,7 +4093,7 @@
     "note": "",
     "added": "2025-06-20",
     "image": {
-      "src": "img/poliigon.webp",
+      "src": "img/poliigon.avif",
       "width": 640,
       "height": 336
     },
@@ -4120,7 +4107,7 @@
     "note": "",
     "added": "2025-07-03",
     "image": {
-      "src": "img/chroniclehq-com.webp",
+      "src": "img/chroniclehq-com.avif",
       "width": 640,
       "height": 336
     },
@@ -4134,7 +4121,7 @@
     "note": "",
     "added": "2025-06-20",
     "image": {
-      "src": "img/edu-au.webp",
+      "src": "img/edu-au.avif",
       "width": 640,
       "height": 360
     },
@@ -4148,7 +4135,7 @@
     "note": "",
     "added": "2025-06-20",
     "image": {
-      "src": "img/royal-society.webp",
+      "src": "img/royal-society.avif",
       "width": 640,
       "height": 360
     },
@@ -4162,7 +4149,7 @@
     "note": "",
     "added": "2025-07-08",
     "image": {
-      "src": "img/your-favorite-crypto-wallet.webp",
+      "src": "img/your-favorite-crypto-wallet.avif",
       "width": 640,
       "height": 338
     },
@@ -4185,7 +4172,7 @@
     "note": "",
     "added": "2025-08-11",
     "image": {
-      "src": "img/sixteen-life.webp",
+      "src": "img/sixteen-life.avif",
       "width": 640,
       "height": 336
     },
@@ -4208,7 +4195,7 @@
     "added": "2025-09-30",
     "icon": "icons/hellojames.webp",
     "image": {
-      "src": "img/hellojames.webp",
+      "src": "img/hellojames.avif",
       "width": 640,
       "height": 400
     }
@@ -4221,7 +4208,7 @@
     "note": "",
     "added": "2025-09-19",
     "image": {
-      "src": "img/select26.webp",
+      "src": "img/select26.avif",
       "width": 640,
       "height": 336
     },
@@ -4235,7 +4222,7 @@
     "note": "",
     "added": "2025-08-27",
     "image": {
-      "src": "img/reboot-studio.webp",
+      "src": "img/reboot-studio.avif",
       "width": 640,
       "height": 336
     },
@@ -4249,7 +4236,7 @@
     "note": "",
     "added": "2025-10-10",
     "image": {
-      "src": "img/bullish-europe.webp",
+      "src": "img/bullish-europe.avif",
       "width": 640,
       "height": 336
     },
@@ -4263,7 +4250,7 @@
     "note": "",
     "added": "2025-10-10",
     "image": {
-      "src": "img/markup-ai.webp",
+      "src": "img/markup-ai.avif",
       "width": 640,
       "height": 336
     },
@@ -4277,7 +4264,7 @@
     "note": "",
     "added": "2025-08-17",
     "image": {
-      "src": "img/data-gov-sg.webp",
+      "src": "img/data-gov-sg.avif",
       "width": 640,
       "height": 336
     },
@@ -4299,7 +4286,7 @@
     "note": "",
     "added": "2025-10-11",
     "image": {
-      "src": "img/radical-numerics.webp",
+      "src": "img/radical-numerics.avif",
       "width": 640,
       "height": 336
     },
@@ -4313,7 +4300,7 @@
     "note": "",
     "added": "2025-10-11",
     "image": {
-      "src": "img/pioneer-by-fin.webp",
+      "src": "img/pioneer-by-fin.avif",
       "width": 640,
       "height": 336
     },
@@ -4327,7 +4314,7 @@
     "note": "",
     "added": "2025-10-10",
     "image": {
-      "src": "img/interactive-presentations.webp",
+      "src": "img/interactive-presentations.avif",
       "width": 640,
       "height": 376
     },
@@ -4341,7 +4328,7 @@
     "note": "",
     "added": "2025-10-11",
     "image": {
-      "src": "img/24-7-support.webp",
+      "src": "img/24-7-support.avif",
       "width": 640,
       "height": 336
     },
@@ -4355,7 +4342,7 @@
     "note": "",
     "added": "2025-10-12",
     "image": {
-      "src": "img/ai-for-mental-health.webp",
+      "src": "img/ai-for-mental-health.avif",
       "width": 640,
       "height": 336
     },
@@ -4369,7 +4356,7 @@
     "note": "",
     "added": "2025-10-10",
     "image": {
-      "src": "img/roundhillinvestments-com.webp",
+      "src": "img/roundhillinvestments-com.avif",
       "width": 640,
       "height": 336
     },
@@ -4383,7 +4370,7 @@
     "note": "",
     "added": "2025-10-14",
     "image": {
-      "src": "img/quant-by-sourcetable-2.webp",
+      "src": "img/quant-by-sourcetable-2.avif",
       "width": 640,
       "height": 336
     },
@@ -4397,7 +4384,7 @@
     "note": "",
     "added": "2025-10-14",
     "image": {
-      "src": "img/quant-by-sourcetable.webp",
+      "src": "img/quant-by-sourcetable.avif",
       "width": 640,
       "height": 373
     },
@@ -4411,7 +4398,7 @@
     "note": "",
     "added": "2025-10-15",
     "image": {
-      "src": "img/advanced-framer.webp",
+      "src": "img/advanced-framer.avif",
       "width": 640,
       "height": 336
     },
@@ -4425,7 +4412,7 @@
     "note": "",
     "added": "2025-10-14",
     "image": {
-      "src": "img/firecrawl.webp",
+      "src": "img/firecrawl.avif",
       "width": 640,
       "height": 360
     },
@@ -4439,7 +4426,7 @@
     "note": "",
     "added": "2025-10-14",
     "image": {
-      "src": "img/twinmind-ai-second-brain-for-meeting-not.webp",
+      "src": "img/twinmind-ai-second-brain-for-meeting-not.avif",
       "width": 640,
       "height": 428
     },
@@ -4453,7 +4440,7 @@
     "note": "",
     "added": "2025-10-14",
     "image": {
-      "src": "img/hex-the-analytics-platform-for-humans-an.webp",
+      "src": "img/hex-the-analytics-platform-for-humans-an.avif",
       "width": 640,
       "height": 361
     },
@@ -4467,7 +4454,7 @@
     "note": "",
     "added": "2025-10-14",
     "image": {
-      "src": "img/twinmind-ai-second-brain-for-meeting-not-2.webp",
+      "src": "img/twinmind-ai-second-brain-for-meeting-not-2.avif",
       "width": 640,
       "height": 336
     },
@@ -4481,7 +4468,7 @@
     "note": "",
     "added": "2025-10-14",
     "image": {
-      "src": "img/sketch-animate-share.webp",
+      "src": "img/sketch-animate-share.avif",
       "width": 640,
       "height": 360
     },
@@ -4495,7 +4482,7 @@
     "note": "",
     "added": "2025-10-15",
     "image": {
-      "src": "img/expo.webp",
+      "src": "img/expo.avif",
       "width": 640,
       "height": 336
     },
@@ -4509,7 +4496,7 @@
     "note": "",
     "added": "2025-10-15",
     "image": {
-      "src": "img/new-jersey-s-rising-coastal-risk.webp",
+      "src": "img/new-jersey-s-rising-coastal-risk.avif",
       "width": 640,
       "height": 335
     },
@@ -4523,7 +4510,7 @@
     "note": "",
     "added": "2025-10-16",
     "image": {
-      "src": "img/axios-com.webp",
+      "src": "img/axios-com.avif",
       "width": 640,
       "height": 360
     },
@@ -4537,7 +4524,7 @@
     "note": "",
     "added": "2025-10-16",
     "image": {
-      "src": "img/supercut.webp",
+      "src": "img/supercut.avif",
       "width": 640,
       "height": 336
     },
@@ -4551,7 +4538,7 @@
     "note": "",
     "added": "2025-10-16",
     "image": {
-      "src": "img/first-article.webp",
+      "src": "img/first-article.avif",
       "width": 640,
       "height": 336
     },
@@ -4565,7 +4552,7 @@
     "note": "",
     "added": "2025-09-30",
     "image": {
-      "src": "img/recovery-com-find-addiction-mental-healt.webp",
+      "src": "img/recovery-com-find-addiction-mental-healt.avif",
       "width": 640,
       "height": 336
     }
@@ -4585,9 +4572,8 @@
     "category": "diseno",
     "note": "",
     "added": "2025-10-18",
-    "icon": "icons/tech.webp",
     "image": {
-      "src": "img/tech.webp",
+      "src": "img/tech.avif",
       "width": 640,
       "height": 400
     }
@@ -4600,7 +4586,7 @@
     "note": "",
     "added": "2025-10-18",
     "image": {
-      "src": "img/dedalus-labs-2.webp",
+      "src": "img/dedalus-labs-2.avif",
       "width": 640,
       "height": 360
     },
@@ -4614,7 +4600,7 @@
     "note": "",
     "added": "2025-10-18",
     "image": {
-      "src": "img/dedalus-labs.webp",
+      "src": "img/dedalus-labs.avif",
       "width": 640,
       "height": 336
     },
@@ -4636,7 +4622,7 @@
     "note": "",
     "added": "2025-10-20",
     "image": {
-      "src": "img/luzia-your-intelligent-assistant-at-a-cl.webp",
+      "src": "img/luzia-your-intelligent-assistant-at-a-cl.avif",
       "width": 640,
       "height": 640
     },
@@ -4659,7 +4645,7 @@
     "note": "",
     "added": "2025-10-20",
     "image": {
-      "src": "img/luzia-your-intelligent-assistant-at-a-cl-3.webp",
+      "src": "img/luzia-your-intelligent-assistant-at-a-cl-3.avif",
       "width": 640,
       "height": 336
     },
@@ -4674,7 +4660,7 @@
     "added": "2025-10-18",
     "sub": "Animaciones",
     "image": {
-      "src": "img/details-so.webp",
+      "src": "img/details-so.avif",
       "width": 640,
       "height": 336
     },
@@ -4688,7 +4674,7 @@
     "note": "",
     "added": "2025-10-20",
     "image": {
-      "src": "img/luzia-your-intelligent-assistant-at-a-cl-2.webp",
+      "src": "img/luzia-your-intelligent-assistant-at-a-cl-2.avif",
       "width": 640,
       "height": 336
     },
@@ -4702,7 +4688,7 @@
     "note": "",
     "added": "2025-10-20",
     "image": {
-      "src": "img/luzia-your-intelligent-assistant-at-a-cl-4.webp",
+      "src": "img/luzia-your-intelligent-assistant-at-a-cl-4.avif",
       "width": 640,
       "height": 336
     },
@@ -4717,7 +4703,7 @@
     "added": "2025-11-23",
     "icon": "icons/better-insights-faster.webp",
     "image": {
-      "src": "img/better-insights-faster.webp",
+      "src": "img/better-insights-faster.avif",
       "width": 640,
       "height": 400
     }
@@ -4730,7 +4716,7 @@
     "note": "",
     "added": "2025-11-24",
     "image": {
-      "src": "img/pricing-2.webp",
+      "src": "img/pricing-2.avif",
       "width": 640,
       "height": 336
     },
@@ -4744,7 +4730,7 @@
     "note": "",
     "added": "2025-11-24",
     "image": {
-      "src": "img/tobiasfried-com.webp",
+      "src": "img/tobiasfried-com.avif",
       "width": 640,
       "height": 341
     },
@@ -4758,7 +4744,7 @@
     "note": "",
     "added": "2025-11-24",
     "image": {
-      "src": "img/helenazhang-com.webp",
+      "src": "img/helenazhang-com.avif",
       "width": 488,
       "height": 488
     },
@@ -4772,7 +4758,7 @@
     "note": "",
     "added": "2025-11-30",
     "image": {
-      "src": "img/momentic.webp",
+      "src": "img/momentic.avif",
       "width": 640,
       "height": 336
     },
@@ -4787,7 +4773,7 @@
     "added": "2025-11-06",
     "icon": "icons/modular-cloud.webp",
     "image": {
-      "src": "img/modular-cloud.webp",
+      "src": "img/modular-cloud.avif",
       "width": 640,
       "height": 400
     }
@@ -4800,7 +4786,7 @@
     "note": "",
     "added": "2025-11-25",
     "image": {
-      "src": "img/design-tools.webp",
+      "src": "img/design-tools.avif",
       "width": 640,
       "height": 400
     }
@@ -4814,7 +4800,7 @@
     "added": "2025-11-30",
     "icon": "icons/momentic-3.webp",
     "image": {
-      "src": "img/momentic-3.webp",
+      "src": "img/momentic-3.avif",
       "width": 640,
       "height": 400
     }
@@ -4827,7 +4813,7 @@
     "note": "",
     "added": "2025-11-30",
     "image": {
-      "src": "img/momentic-2.webp",
+      "src": "img/momentic-2.avif",
       "width": 640,
       "height": 337
     },
@@ -4841,7 +4827,7 @@
     "note": "",
     "added": "2025-11-30",
     "image": {
-      "src": "img/momentic-5.webp",
+      "src": "img/momentic-5.avif",
       "width": 640,
       "height": 336
     },
@@ -4855,7 +4841,7 @@
     "note": "",
     "added": "2025-10-22",
     "image": {
-      "src": "img/people-at-the-quantum-field-theory-centr.webp",
+      "src": "img/people-at-the-quantum-field-theory-centr.avif",
       "width": 640,
       "height": 336
     },
@@ -4869,7 +4855,7 @@
     "note": "",
     "added": "2025-11-30",
     "image": {
-      "src": "img/keeper-the-ai-matchmaker-that-finds-the--2.webp",
+      "src": "img/keeper-the-ai-matchmaker-that-finds-the--2.avif",
       "width": 640,
       "height": 337
     },
@@ -4883,7 +4869,7 @@
     "note": "",
     "added": "2025-10-22",
     "image": {
-      "src": "img/festival-dell.webp",
+      "src": "img/festival-dell.avif",
       "width": 600,
       "height": 600
     },
@@ -4897,7 +4883,7 @@
     "note": "",
     "added": "2025-10-16",
     "image": {
-      "src": "img/democrats-regain-advantage-in-party-affi.webp",
+      "src": "img/democrats-regain-advantage-in-party-affi.avif",
       "width": 640,
       "height": 336
     }
@@ -4910,7 +4896,7 @@
     "note": "",
     "added": "2025-11-30",
     "image": {
-      "src": "img/momentic-4.webp",
+      "src": "img/momentic-4.avif",
       "width": 640,
       "height": 335
     },
@@ -4924,7 +4910,7 @@
     "note": "",
     "added": "2025-11-30",
     "image": {
-      "src": "img/keeper-the-ai-matchmaker-that-finds-the--4.webp",
+      "src": "img/keeper-the-ai-matchmaker-that-finds-the--4.avif",
       "width": 640,
       "height": 336
     },
@@ -4938,7 +4924,7 @@
     "note": "",
     "added": "2025-11-30",
     "image": {
-      "src": "img/keeper-the-ai-matchmaker-that-finds-the-.webp",
+      "src": "img/keeper-the-ai-matchmaker-that-finds-the-.avif",
       "width": 640,
       "height": 336
     },
@@ -4952,7 +4938,7 @@
     "note": "",
     "added": "2025-11-30",
     "image": {
-      "src": "img/keeper-the-ai-matchmaker-that-finds-the--3.webp",
+      "src": "img/keeper-the-ai-matchmaker-that-finds-the--3.avif",
       "width": 640,
       "height": 336
     },
@@ -4966,7 +4952,7 @@
     "note": "",
     "added": "2026-01-08",
     "image": {
-      "src": "img/x402-org.webp",
+      "src": "img/x402-org.avif",
       "width": 640,
       "height": 335
     },
@@ -4980,7 +4966,7 @@
     "note": "",
     "added": "2026-02-28",
     "image": {
-      "src": "img/the-pragmatic-summit.webp",
+      "src": "img/the-pragmatic-summit.avif",
       "width": 640,
       "height": 336
     },
@@ -4994,7 +4980,7 @@
     "note": "",
     "added": "2025-10-18",
     "image": {
-      "src": "img/javascript-for-everyone-2.webp",
+      "src": "img/javascript-for-everyone-2.avif",
       "width": 640,
       "height": 335
     }
@@ -5007,7 +4993,7 @@
     "note": "",
     "added": "2025-12-06",
     "image": {
-      "src": "img/creative-web-development-team-for-agenci.webp",
+      "src": "img/creative-web-development-team-for-agenci.avif",
       "width": 640,
       "height": 336
     },
@@ -5021,7 +5007,7 @@
     "note": "",
     "added": "2025-11-30",
     "image": {
-      "src": "img/keeper-the-ai-matchmaker-that-finds-the--5.webp",
+      "src": "img/keeper-the-ai-matchmaker-that-finds-the--5.avif",
       "width": 640,
       "height": 360
     },
@@ -5035,7 +5021,7 @@
     "note": "",
     "added": "2026-03-01",
     "image": {
-      "src": "img/get-better-at-getting-better.webp",
+      "src": "img/get-better-at-getting-better.avif",
       "width": 640,
       "height": 336
     },
@@ -5050,7 +5036,7 @@
     "added": "2026-03-06",
     "icon": "icons/universidad-100-online.webp",
     "image": {
-      "src": "img/universidad-100-online.webp",
+      "src": "img/universidad-100-online.avif",
       "width": 640,
       "height": 400
     }
@@ -5063,7 +5049,7 @@
     "note": "",
     "added": "2026-03-06",
     "image": {
-      "src": "img/domain-maps.webp",
+      "src": "img/domain-maps.avif",
       "width": 640,
       "height": 400
     }
@@ -5076,7 +5062,7 @@
     "note": "",
     "added": "2026-02-19",
     "image": {
-      "src": "img/self-hosted.webp",
+      "src": "img/self-hosted.avif",
       "width": 640,
       "height": 361
     },
@@ -5099,7 +5085,7 @@
     "added": "2026-03-24",
     "icon": "icons/ghost-explore.webp",
     "image": {
-      "src": "img/ghost-explore.webp",
+      "src": "img/ghost-explore.avif",
       "width": 640,
       "height": 400
     }
@@ -5112,7 +5098,7 @@
     "note": "",
     "added": "2026-03-01",
     "image": {
-      "src": "img/get-better-at-getting-better-2.webp",
+      "src": "img/get-better-at-getting-better-2.avif",
       "width": 640,
       "height": 360
     },
@@ -5127,7 +5113,7 @@
     "added": "2026-04-05",
     "icon": "icons/josh-farrant.webp",
     "image": {
-      "src": "img/josh-farrant.webp",
+      "src": "img/josh-farrant.avif",
       "width": 640,
       "height": 400
     }
@@ -5140,7 +5126,7 @@
     "note": "",
     "added": "2026-03-18",
     "image": {
-      "src": "img/introducing-once.webp",
+      "src": "img/introducing-once.avif",
       "width": 640,
       "height": 336
     },
@@ -5154,7 +5140,7 @@
     "note": "",
     "added": "2026-04-06",
     "image": {
-      "src": "img/dodo-payments.webp",
+      "src": "img/dodo-payments.avif",
       "width": 640,
       "height": 336
     },
@@ -5169,7 +5155,7 @@
     "added": "2026-05-15",
     "icon": "icons/summer-program-2026.webp",
     "image": {
-      "src": "img/summer-program-2026.webp",
+      "src": "img/summer-program-2026.avif",
       "width": 640,
       "height": 400
     }
@@ -5182,7 +5168,7 @@
     "note": "",
     "added": "2026-04-16",
     "image": {
-      "src": "img/vantor-forging-the-new-frontier-of-spati.webp",
+      "src": "img/vantor-forging-the-new-frontier-of-spati.avif",
       "width": 640,
       "height": 336
     },
@@ -5197,7 +5183,7 @@
     "added": "2026-05-15",
     "icon": "icons/zellify.webp",
     "image": {
-      "src": "img/zellify.webp",
+      "src": "img/zellify.avif",
       "width": 640,
       "height": 400
     }
@@ -5210,7 +5196,7 @@
     "note": "",
     "added": "2026-04-16",
     "image": {
-      "src": "img/ndstudio-gov.webp",
+      "src": "img/ndstudio-gov.avif",
       "width": 640,
       "height": 336
     },
@@ -5224,7 +5210,7 @@
     "note": "",
     "added": "2026-04-05",
     "image": {
-      "src": "img/josh-farrant-2.webp",
+      "src": "img/josh-farrant-2.avif",
       "width": 640,
       "height": 336
     },
@@ -5238,7 +5224,7 @@
     "note": "",
     "added": "2026-04-06",
     "image": {
-      "src": "img/flowith-3-0.webp",
+      "src": "img/flowith-3-0.avif",
       "width": 640,
       "height": 336
     },
@@ -5252,7 +5238,7 @@
     "note": "",
     "added": "2025-10-18",
     "image": {
-      "src": "img/dedalus-labs-3.webp",
+      "src": "img/dedalus-labs-3.avif",
       "width": 640,
       "height": 337
     }
@@ -5265,7 +5251,7 @@
     "note": "",
     "added": "2026-05-19",
     "image": {
-      "src": "img/sunnie-kapar.webp",
+      "src": "img/sunnie-kapar.avif",
       "width": 640,
       "height": 336
     },
@@ -5279,7 +5265,7 @@
     "note": "",
     "added": "2026-05-19",
     "image": {
-      "src": "img/your-own-cloud-coding-agent.webp",
+      "src": "img/your-own-cloud-coding-agent.avif",
       "width": 640,
       "height": 336
     },
@@ -5293,7 +5279,7 @@
     "note": "",
     "added": "2026-04-05",
     "image": {
-      "src": "img/wellfound.webp",
+      "src": "img/wellfound.avif",
       "width": 640,
       "height": 336
     },
@@ -5308,7 +5294,7 @@
     "added": "2026-05-23",
     "icon": "icons/open-innovation-ai.webp",
     "image": {
-      "src": "img/open-innovation-ai.webp",
+      "src": "img/open-innovation-ai.avif",
       "width": 640,
       "height": 400
     }
@@ -5321,7 +5307,7 @@
     "note": "",
     "added": "2026-05-19",
     "image": {
-      "src": "img/sunnie-kapar-2.webp",
+      "src": "img/sunnie-kapar-2.avif",
       "width": 512,
       "height": 512
     },
@@ -5335,7 +5321,7 @@
     "note": "",
     "added": "2026-05-24",
     "image": {
-      "src": "img/pricing-3.webp",
+      "src": "img/pricing-3.avif",
       "width": 640,
       "height": 336
     },
@@ -5349,7 +5335,7 @@
     "note": "",
     "added": "2026-06-05",
     "image": {
-      "src": "img/driver.webp",
+      "src": "img/driver.avif",
       "width": 640,
       "height": 336
     },
@@ -5364,7 +5350,7 @@
     "added": "2026-09-04",
     "icon": "icons/on-formtec-la-sujecion-que-te-libera.webp",
     "image": {
-      "src": "img/on-formtec-la-sujecion-que-te-libera.webp",
+      "src": "img/on-formtec-la-sujecion-que-te-libera.avif",
       "width": 640,
       "height": 400
     }
@@ -5377,7 +5363,7 @@
     "note": "",
     "added": "2026-07-02",
     "image": {
-      "src": "img/creative-studio-shaping-brands-visuals-a.webp",
+      "src": "img/creative-studio-shaping-brands-visuals-a.avif",
       "width": 640,
       "height": 336
     },
@@ -5391,7 +5377,7 @@
     "note": "",
     "added": "2026-07-08",
     "image": {
-      "src": "img/ai-events-and-hackathons.webp",
+      "src": "img/ai-events-and-hackathons.avif",
       "width": 640,
       "height": 336
     },
@@ -5405,7 +5391,7 @@
     "note": "",
     "added": "2026-06-12",
     "image": {
-      "src": "img/v7-go.webp",
+      "src": "img/v7-go.avif",
       "width": 640,
       "height": 336
     },
@@ -5419,7 +5405,7 @@
     "note": "",
     "added": "2026-09-04",
     "image": {
-      "src": "img/runey.webp",
+      "src": "img/runey.avif",
       "width": 640,
       "height": 336
     },
@@ -5433,7 +5419,7 @@
     "note": "",
     "added": "2026-07-16",
     "image": {
-      "src": "img/design-inspiration.webp",
+      "src": "img/design-inspiration.avif",
       "width": 640,
       "height": 336
     },
@@ -5447,7 +5433,7 @@
     "note": "",
     "added": "2026-10-13",
     "image": {
-      "src": "img/instinct-ai-personal-assistant-you-can-t.webp",
+      "src": "img/instinct-ai-personal-assistant-you-can-t.avif",
       "width": 640,
       "height": 336
     },
@@ -5461,7 +5447,7 @@
     "note": "",
     "added": "2026-10-23",
     "image": {
-      "src": "img/carter-ogunsola-creative-developer-brand.webp",
+      "src": "img/carter-ogunsola-creative-developer-brand.avif",
       "width": 640,
       "height": 336
     },
@@ -5475,7 +5461,7 @@
     "note": "",
     "added": "2026-10-20",
     "image": {
-      "src": "img/winter-26.webp",
+      "src": "img/winter-26.avif",
       "width": 640,
       "height": 336
     },
@@ -5489,7 +5475,7 @@
     "note": "",
     "added": "2026-08-28",
     "image": {
-      "src": "img/openbase.webp",
+      "src": "img/openbase.avif",
       "width": 640,
       "height": 640
     },
@@ -5503,7 +5489,7 @@
     "note": "",
     "added": "2026-10-23",
     "image": {
-      "src": "img/carter-ogunsola-creative-developer-brand-4.webp",
+      "src": "img/carter-ogunsola-creative-developer-brand-4.avif",
       "width": 640,
       "height": 336
     },
@@ -5517,7 +5503,7 @@
     "note": "",
     "added": "2026-10-23",
     "image": {
-      "src": "img/carter-ogunsola-creative-developer-brand-3.webp",
+      "src": "img/carter-ogunsola-creative-developer-brand-3.avif",
       "width": 640,
       "height": 336
     },
@@ -5531,7 +5517,7 @@
     "note": "",
     "added": "2026-10-23",
     "image": {
-      "src": "img/carter-ogunsola-creative-developer-brand-2.webp",
+      "src": "img/carter-ogunsola-creative-developer-brand-2.avif",
       "width": 640,
       "height": 336
     },
@@ -5545,7 +5531,7 @@
     "note": "",
     "added": "2026-04-06",
     "image": {
-      "src": "img/access-for-the-agentic-era.webp",
+      "src": "img/access-for-the-agentic-era.avif",
       "width": 640,
       "height": 356
     }
@@ -5558,7 +5544,7 @@
     "note": "",
     "added": "2025-11-30",
     "image": {
-      "src": "img/momentic-6.webp",
+      "src": "img/momentic-6.avif",
       "width": 640,
       "height": 336
     }
