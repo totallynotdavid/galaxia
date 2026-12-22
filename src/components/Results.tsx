@@ -1,5 +1,6 @@
-import type { Entry } from "../types.ts";
+import type { Category, Entry } from "../types.ts";
 import { Latest } from "./Latest.tsx";
+import { Library, LibraryList } from "./Library.tsx";
 import { Masonry } from "./Masonry.tsx";
 import "./Results.css";
 
@@ -11,20 +12,30 @@ function count(total: number) {
 
 /** What a search found: first in the current view, then in the other sections. */
 export function Results({
+  category,
   query,
-  place,
+  sub,
   here,
   elsewhere,
   onClear,
 }: {
+  category: Category;
   query: string;
-  /** Name of the current view, as in "Diseño". */
-  place: string;
+  /** The active filter. */
+  sub: string | null;
   here: Entry[];
   elsewhere: Entry[];
   onClear: () => void;
 }) {
-  if (!query) return <Masonry entries={here} lead={<Latest />} />;
+  const library = category.group === "recursos";
+  if (!query)
+    return library ? (
+      <Library entries={here} subs={category.subs} />
+    ) : (
+      <Masonry entries={here} lead={<Latest />} />
+    );
+
+  const List = library ? LibraryList : Masonry;
 
   const total = here.length + elsewhere.length;
   return (
@@ -46,9 +57,10 @@ export function Results({
       {here.length > 0 ? (
         <section className="results">
           <h2 className="results-title">
-            {place} <span className="results-count">{here.length}</span>
+            {sub ?? category.title}{" "}
+            <span className="results-count">{here.length}</span>
           </h2>
-          <Masonry entries={here} />
+          <List entries={here} />
         </section>
       ) : null}
       {elsewhere.length > 0 ? (
@@ -57,7 +69,7 @@ export function Results({
             Otras secciones{" "}
             <span className="results-count">{elsewhere.length}</span>
           </h2>
-          <Masonry entries={elsewhere} />
+          <List entries={elsewhere} />
         </section>
       ) : null}
     </>

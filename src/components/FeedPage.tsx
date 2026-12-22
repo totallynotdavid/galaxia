@@ -54,8 +54,9 @@ export function FeedPage({ category }: { category: Category }) {
           />
         </div>
         <Results
+          category={category}
           query={settled}
-          place={sub ?? category.title}
+          sub={sub}
           here={here}
           elsewhere={elsewhere}
           onClear={() => setQuery("")}
