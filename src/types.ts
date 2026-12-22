@@ -5,6 +5,8 @@ export type Entry = {
   category: string;
   sub?: string;
   note: string;
+  /** Set when the site can be read in Spanish. Most others are in English. */
+  lang?: "es";
   /** ISO date the link was added. */
   added: string;
   /** Thumbnail under public/, 640px wide avif. Its absence makes a text card. */

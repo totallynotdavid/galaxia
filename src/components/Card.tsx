@@ -1,6 +1,7 @@
 import { describe, isArchived } from "../describe.ts";
 import type { Entry } from "../types.ts";
 import { Icon } from "./Icon.tsx";
+import { LanguageMark } from "./LanguageMark.tsx";
 import { LinkMark } from "./LinkMark.tsx";
 import "./Card.css";
 
@@ -11,6 +12,7 @@ export function Card({ entry, order }: { entry: Entry; order: number }) {
     href: entry.url,
     target: "_blank",
     rel: "noopener noreferrer",
+    hrefLang: entry.lang,
   };
 
   if (entry.image) {
@@ -19,7 +21,13 @@ export function Card({ entry, order }: { entry: Entry; order: number }) {
         <a
           className="media"
           {...link}
-          aria-label={archived ? `${entry.name}, copia archivada` : entry.name}
+          aria-label={[
+            entry.name,
+            entry.lang && "en español",
+            archived && "copia archivada",
+          ]
+            .filter(Boolean)
+            .join(", ")}
           style={{
             aspectRatio: `${entry.image.width} / ${entry.image.height}`,
           }}
@@ -40,6 +48,7 @@ export function Card({ entry, order }: { entry: Entry; order: number }) {
             <span className="media-name">{entry.name}</span>
           </span>
           <span className="media-mark">
+            {entry.lang && <LanguageMark />}
             <LinkMark archived={archived} />
           </span>
         </a>
@@ -54,6 +63,7 @@ export function Card({ entry, order }: { entry: Entry; order: number }) {
           <Icon entry={entry} />
           <span className="text-card-name">{entry.name}</span>
           <span className="text-card-mark">
+            {entry.lang && <LanguageMark />}
             <LinkMark archived={archived} />
           </span>
         </span>

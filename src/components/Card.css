@@ -39,7 +39,7 @@
     align-items: center;
     gap: 8px;
     height: 28px;
-    max-width: calc(100% - 64px);
+    max-width: calc(100% - 88px);
     padding-inline-end: 12px;
     border-radius: 14px;
     color: oklch(1 0 0);
@@ -66,14 +66,18 @@
     position: absolute;
     inset-inline-end: 12px;
     bottom: 12px;
-    display: grid;
-    place-items: center;
-    width: 28px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
     height: 28px;
+    padding-inline: 6px;
     border-radius: 14px;
     color: oklch(1 0 0);
     background: oklch(0.2 0 0 / 0.72);
     transition: background-color 0.15s ease;
+  }
+  .media-mark:has(.language-mark) {
+    padding-inline-start: 9px;
   }
 
   /* A pointer or the keyboard opens the label from its icon. Touch has no
@@ -120,6 +124,9 @@
   }
   .text-card-mark {
     flex: none;
+    display: flex;
+    align-items: center;
+    gap: 4px;
     margin-inline-start: auto;
     color: var(--ink-faint);
     transition: color 0.15s ease;
