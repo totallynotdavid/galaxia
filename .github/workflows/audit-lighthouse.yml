@@ -31,8 +31,8 @@ jobs:
       - uses: treosh/lighthouse-ci-action@f7e634c1119b73c70851271c2182a2be93d762a1 # v13.8.0
         with:
           urls: |
-            https://totallynotdavid.github.io/urls/
-            https://totallynotdavid.github.io/urls/basededatos
+            https://totallynotdavid.github.io/galaxia/
+            https://totallynotdavid.github.io/galaxia/basededatos
           budgetPath: ./.github/budget.json
           uploadArtifacts: true
           temporaryPublicStorage: true

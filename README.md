@@ -6,7 +6,7 @@ práctico. Es para quien busca una herramienta o un recurso concreto y prefiere
 una lista curada a un buscador.
 
 El sitio solo enlaza: no aloja archivos. Se publica en
-<https://totallynotdavid.github.io/urls/>.
+<https://totallynotdavid.github.io/galaxia/>.
 
 ## Ejecutar el sitio en local
 
@@ -19,7 +19,7 @@ bun install
 bun run dev
 ```
 
-El sitio queda en <http://localhost:5173/urls/>.
+El sitio queda en <http://localhost:5173/galaxia/>.
 
 ## Una entrada
 
