@@ -15,7 +15,7 @@ bun install
 bun run dev
 ```
 
-El sitio queda en <http://localhost:5173/urls/> y se recarga al guardar.
+El sitio queda en <http://localhost:5173/galaxia/> y se recarga al guardar.
 
 | Comando             | Qué hace                                                             |
 | ------------------- | -------------------------------------------------------------------- |
@@ -50,7 +50,7 @@ ejecuta en la integración continua. El archivo separa dos estados:
 - `doubtful`: el sitio no respondió, bloqueó la visita o dio otro error. La
   entrada sigue en la galería.
 
-La página <https://totallynotdavid.github.io/urls/revision> muestra ambos
+La página <https://totallynotdavid.github.io/galaxia/revision> muestra ambos
 grupos. No está enlazada ni aparece en buscadores, pero es pública. Al corregir
 la `url` de una entrada, sale de la lista sin repetir la comprobación. Las
 copias de Internet Archive y las direcciones `.onion` no se comprueban.
