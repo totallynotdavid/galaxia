@@ -18,7 +18,7 @@ function matcher(query: string) {
   const words = normalize(query).split(/\s+/).filter(Boolean);
   return (entry: Entry) => {
     const text = normalize(
-      `${entry.name} ${entry.note} ${entry.sub ?? ""} ${entry.url}`,
+      `${entry.name} ${entry.note} ${entry.sub ?? ""} ${entry.url} ${entry.lang ? "español" : ""}`,
     );
     return words.every((word) => text.includes(word));
   };

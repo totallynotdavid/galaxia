@@ -35,8 +35,8 @@ El sitio queda en <http://localhost:5173/urls/> y se recarga al guardar.
 2. Copia una entrada vecina. Los campos son `id` (único, en minúsculas y con
    guiones), `name`, `url`, `category`, `note` y `added` (`AAAA-MM-DD`). `sub`
    es opcional y debe existir en la lista `subs` de la categoría.
-3. Escribe una nota de una línea que diga para qué sirve el enlace. `[EN]` al
-   inicio de la nota indica que el sitio está en inglés.
+3. Escribe una nota de una línea que diga para qué sirve el enlace. Si el sitio
+   se puede leer en español, añade `"lang": "es"`; la tarjeta lo muestra.
 4. Revisa el resultado con `bun run dev`.
 
 ## Revisar los enlaces rotos

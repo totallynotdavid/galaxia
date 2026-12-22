@@ -150,6 +150,7 @@
   },
   {
     "id": "cursos-libres",
+    "lang": "es",
     "name": "Cursos Libres",
     "url": "https://web.archive.org/web/20220526131951/https://www.sistemasuni.edu.pe/index.php/cursos-libres",
     "category": "aprender",
@@ -249,6 +250,7 @@
   },
   {
     "id": "trendhero",
+    "lang": "es",
     "name": "trendHERO",
     "url": "https://trendhero.io/",
     "category": "herramientas",
@@ -498,6 +500,7 @@
   },
   {
     "id": "github-io",
+    "lang": "es",
     "name": "Curso de Teoría Cuántica de Campos",
     "url": "https://crul.github.io/CursoTeoriaCuanticaDeCamposJavierGarcia/",
     "category": "aprender",
@@ -608,6 +611,7 @@
   },
   {
     "id": "css-scan-3",
+    "lang": "es",
     "name": "Chrome DevTools: animaciones CSS",
     "url": "https://developer.chrome.com/docs/devtools/css/animations/",
     "category": "aprender",
@@ -626,6 +630,7 @@
   },
   {
     "id": "curso-c-introduccion",
+    "lang": "es",
     "name": "Curso C++: Introducción",
     "url": "https://conclase.net/c/curso/cap0",
     "category": "aprender",
@@ -984,6 +989,7 @@
   },
   {
     "id": "plan-de-estudios-y-mapa-curricular",
+    "lang": "es",
     "name": "Plan de Estudios y Mapa Curricular",
     "url": "https://web.archive.org/web/20230416205611/https://cbi.izt.uam.mx/coddaa/index.php/fisica-pe",
     "category": "aprender",
@@ -1023,6 +1029,7 @@
   },
   {
     "id": "agencia-digital",
+    "lang": "es",
     "name": "Staff Creativa",
     "url": "https://www.staffcreativa.pe/portafolio/todos",
     "category": "diseno",
@@ -1059,6 +1066,7 @@
   },
   {
     "id": "aprende-haciendo",
+    "lang": "es",
     "name": "Coderhouse",
     "url": "https://www.coderhouse.com/pe/",
     "category": "diseno",
@@ -1146,6 +1154,7 @@
   },
   {
     "id": "real-sociedad-espanola-de-fisica",
+    "lang": "es",
     "name": "Real Sociedad Española de Física",
     "url": "https://rsef.es/publicaciones/boletin-electronico-de-la-rsef#+",
     "category": "aprender",
@@ -1160,6 +1169,7 @@
   },
   {
     "id": "unete-a-jobrun-y-encuentra-empleo-como-d",
+    "lang": "es",
     "name": "JobRun",
     "url": "https://jobrun.dev/",
     "category": "diseno",
@@ -1330,6 +1340,7 @@
   },
   {
     "id": "la-primera-linea-del-servicio-al-cliente",
+    "lang": "es",
     "name": "Chaskiq",
     "url": "https://chaskiq.io/es",
     "category": "diseno",
@@ -1961,6 +1972,7 @@
   },
   {
     "id": "uc-cl",
+    "lang": "es",
     "name": "Expo Futuro Novato UC",
     "url": "https://fisica.uc.cl/actividades-y-noticias/981-entre-el-10-y-el-12-de-octubre-participa-en-la-expo-futuro-novato-y-novata-uc-2023",
     "category": "diseno",
@@ -2303,6 +2315,7 @@
   },
   {
     "id": "universidad-nacional-de-ingenieria-2",
+    "lang": "es",
     "name": "55 artículos en Scopus: entrevista en la UNI",
     "url": "https://web.archive.org/web/20240219204743/https://portal.uni.edu.pe/index.php/rss/item/6808-tengo-55-articulos-cientificos-en-scopus-y-mas-de-20-en-scielo-estoy-en-el-nivel-i-del-renacyt",
     "category": "aprender",
@@ -2322,7 +2335,7 @@
     "name": "TIB Geoestimation",
     "url": "https://labs.tib.eu/geoestimation/",
     "category": "busqueda",
-    "note": "[EN] Estima en qué lugar del mundo se tomó una foto.",
+    "note": "Estima en qué lugar del mundo se tomó una foto.",
     "added": "2024-01-27"
   },
   {
@@ -2341,6 +2354,7 @@
   },
   {
     "id": "universidad-nacional-de-ingenieria",
+    "lang": "es",
     "name": "Primera doctora en ciencias de la UNI",
     "url": "https://andina.pe/agencia/noticia-amor-a-las-ciencias-conoce-a-primera-mujer-grado-doctora-ciencias-de-uni-973929.aspx",
     "category": "aprender",
@@ -2960,6 +2974,7 @@
   },
   {
     "id": "aave",
+    "lang": "es",
     "name": "Aave",
     "url": "https://aave.com/",
     "category": "diseno",
@@ -3401,6 +3416,7 @@
   },
   {
     "id": "agentic-work-management-de-asana",
+    "lang": "es",
     "name": "Asana AI",
     "url": "https://asana.com/es/product/ai",
     "category": "diseno",
@@ -5044,6 +5060,7 @@
   },
   {
     "id": "universidad-100-online",
+    "lang": "es",
     "name": "Dionisio Romero University",
     "url": "https://www.dromerouniversity.com/",
     "category": "diseno",
@@ -5358,6 +5375,7 @@
   },
   {
     "id": "on-formtec-la-sujecion-que-te-libera",
+    "lang": "es",
     "name": "On FormTec",
     "url": "https://www.on.com/es-us/explore/technology/on-formtec",
     "category": "diseno",
@@ -5526,6 +5544,7 @@
   },
   {
     "id": "carter-ogunsola-creative-developer-brand-2",
+    "lang": "es",
     "name": "Onlines",
     "url": "https://onlines.com.ar/",
     "category": "diseno",
