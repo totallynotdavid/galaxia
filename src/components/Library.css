@@ -1,0 +1,71 @@
+@layer components {
+  .library-topic + .library-topic {
+    margin-block-start: 32px;
+  }
+  .library-title {
+    margin-block-end: 4px;
+    font-size: 16px;
+    font-weight: 500;
+    text-wrap: balance;
+  }
+  .library-count {
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* The rows pad their text, so the list steps out to align it with the
+     headings. */
+  .library-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+    column-gap: 12px;
+    margin: 0 -8px;
+    padding: 0;
+    list-style: none;
+  }
+  .library-link {
+    display: flex;
+    gap: 10px;
+    padding: 8px;
+    border-radius: 8px;
+    transition: background-color 0.15s ease;
+  }
+  .library-link .icon {
+    margin-block-start: 2px;
+  }
+  .library-text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .library-name {
+    font-weight: 500;
+  }
+  .library-note {
+    color: var(--ink-muted);
+    text-wrap: pretty;
+  }
+  .library-mark {
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    height: 20px;
+    color: var(--ink-faint);
+    transition: color 0.15s ease;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .library-link:hover {
+      background: var(--surface);
+    }
+    .library-link:hover .library-mark {
+      color: var(--ink);
+    }
+  }
+  .library-link:active {
+    background: var(--surface-hover);
+  }
+}

@@ -4,6 +4,7 @@
   }
   .results-title {
     margin-block-end: 12px;
+    font-size: 16px;
     font-weight: 500;
   }
   .results-count {
