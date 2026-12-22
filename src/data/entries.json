@@ -1424,14 +1424,6 @@
     "icon": "icons/standard-ebooks-a1e0.webp"
   },
   {
-    "id": "bookfi-1-duda-c92e",
-    "name": "BookFi 1 Duda",
-    "url": "http://en.bookfi.net/",
-    "category": "biblioteca",
-    "note": "Propio .pdf .djvu .epub",
-    "added": "2020-03-09"
-  },
-  {
     "id": "semantic-scholar-b220",
     "name": "Semantic Scholar",
     "url": "https://www.semanticscholar.org/",
@@ -1452,8 +1444,8 @@
   },
   {
     "id": "biblioteca-g-nesis-1-2-630d",
-    "name": "Biblioteca Génesis 1 2",
-    "url": "http://libgen.lc/",
+    "name": "Library Genesis",
+    "url": "https://libgen.li/",
     "category": "biblioteca",
     "sub": "Academia",
     "note": "Libros universitarios, artículos científicos, ficción, cómics y revistas",
@@ -1716,15 +1708,6 @@
     "category": "biblioteca",
     "sub": "Producción china",
     "note": "Xiuren, TuiGirl, MyGirl, MiiTao,+",
-    "added": "2020-03-09"
-  },
-  {
-    "id": "cnsexy-1cb8",
-    "name": "CNSexy",
-    "url": "https://cnsexy.top/",
-    "category": "biblioteca",
-    "sub": "Producción china",
-    "note": "Muchos meses y sin actualizaciones desde diciembre",
     "added": "2020-03-09"
   },
   {
@@ -3142,14 +3125,6 @@
     "added": "2024-10-09"
   },
   {
-    "id": "cocos-y-lucas-bcp-6290",
-    "name": "Cocos y Lucas BCP",
-    "url": "https://www.cocosylucasbcp.com/",
-    "category": "herramientas",
-    "note": "Cambio de divisas dólar-sol",
-    "added": "2022-01-10"
-  },
-  {
     "id": "cambio-seguro-2cee",
     "lang": "es",
     "name": "Cambio Seguro",
@@ -3468,7 +3443,7 @@
   {
     "id": "cheveretodownloader-6be0",
     "name": "CheveretoDownloader",
-    "url": "https://github.com/MandoCoding/CheveretoDownloader",
+    "url": "https://web.archive.org/web/20220802043049/https://github.com/MandoCoding/CheveretoDownloader",
     "category": "herramientas",
     "note": "Descarga contenido de sitios",
     "added": "2022-01-10",
@@ -3494,7 +3469,7 @@
   {
     "id": "chimera-32ee",
     "name": "chimera",
-    "url": "https://notabug.org/Aesir/chimera",
+    "url": "https://web.archive.org/web/20200515203841/https://notabug.org/Aesir/chimera",
     "category": "herramientas",
     "note": "Descarga música directamente desde servidores de pago. Interfaz API disponible",
     "added": "2020-03-09",
