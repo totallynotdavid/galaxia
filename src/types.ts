@@ -13,6 +13,8 @@ export type Entry = {
   image?: { src: string; width: number; height: number };
   /** Favicon under public/, 64px webp. */
   icon?: string;
+  /** Silent looping clip under public/, shown over the image. */
+  video?: string;
 };
 
 export type Category = {

@@ -1,0 +1,51 @@
+@layer components {
+  .playback {
+    position: relative;
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    margin-inline-start: auto;
+    border-radius: 9999px;
+    background: var(--pill);
+    color: var(--ink-muted);
+    transition-property: color, transform;
+    transition-duration: 0.12s;
+    transition-timing-function: var(--ease);
+  }
+  /* The sort menu starts 8px away, so the hit area grows 4px on that side. */
+  .playback::before {
+    content: "";
+    position: absolute;
+    inset: -6px -4px -6px -8px;
+  }
+  .playback:active {
+    transform: scale(0.96);
+  }
+  .playback + .sort {
+    margin-inline-start: 0;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .playback:hover {
+      color: var(--ink);
+    }
+  }
+
+  @media (max-width: 759px) {
+    .playback {
+      width: 36px;
+      height: 36px;
+    }
+    .playback::before {
+      inset: -4px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .playback:active {
+      transform: none;
+    }
+  }
+}
