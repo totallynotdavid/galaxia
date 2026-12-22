@@ -23,7 +23,7 @@ El sitio queda en <http://localhost:5173/galaxia/> y se recarga al guardar.
 | `bun run dev:lan`   | Servidor local visible desde la red (`--host`).                      |
 | `bun run build`     | Genera el sitio en `dist/`.                                          |
 | `bun run preview`   | Sirve el resultado de `build`.                                       |
-| `bun run lint`      | Revisa el código, el formato y el Markdown sin escribir.             |
+| `bun run lint`      | Revisa el código, el formato, el Markdown y las entradas.            |
 | `bun run typecheck` | Revisa los tipos.                                                    |
 | `bun run fix`       | Aplica las correcciones seguras y da formato.                        |
 | `bun run check`     | Ejecuta `lint`, `typecheck` y `build`, como la integración continua. |
@@ -38,6 +38,9 @@ El sitio queda en <http://localhost:5173/galaxia/> y se recarga al guardar.
 3. Escribe una nota de una línea que diga para qué sirve el enlace. Si el sitio
    se puede leer en español, añade `"lang": "es"`; la tarjeta lo muestra.
 4. Revisa el resultado con `bun run dev`.
+5. Ejecuta `bun run lint:entries`. Señala campos que faltan o sobran, categorías
+   que no existen, enlaces repetidos y archivos de `public/` que ninguna entrada
+   usa. La integración continua ejecuta la misma revisión.
 
 ## Revisar los enlaces rotos
 

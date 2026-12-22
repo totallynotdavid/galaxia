@@ -1,5 +1,5 @@
 import type { Entry } from "../types.ts";
-import curated from "./entries.json";
-import imported from "./entries-import.json";
+import list from "./entries.json";
 
-export const entries = [...curated, ...imported] as Entry[];
+// `bun run lint:entries` checks the shape that this cast assumes.
+export const entries = list as Entry[];

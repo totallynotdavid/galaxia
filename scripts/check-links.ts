@@ -1,23 +1,19 @@
 import { lookup } from "node:dns/promises";
-import { readFile, writeFile } from "node:fs/promises";
+import { writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
-import type { Entry, LinkProblem, LinkReport } from "../src/types.ts";
+import type { LinkProblem, LinkReport } from "../src/types.ts";
+import { readEntries } from "./entries.ts";
 
 const concurrency = 32;
 const timeout = 12_000;
 
-const data = (name: string) =>
-  fileURLToPath(new URL(`../src/data/${name}`, import.meta.url));
-const readJson = async (name: string) =>
-  JSON.parse(await readFile(data(name), "utf8"));
-
-const entries: Entry[] = (
-  await Promise.all(["entries.json", "entries-import.json"].map(readJson))
-).flat();
+const reportFile = fileURLToPath(
+  new URL("../src/data/links.json", import.meta.url),
+);
 
 // The Internet Archive bans a client that opens many copies at once, and an
 // onion address resolves only inside Tor.
-const links = entries.filter(({ url }) => {
+const links = (await readEntries()).filter(({ url }) => {
   const { hostname } = new URL(url);
   return hostname !== "web.archive.org" && !hostname.endsWith(".onion");
 });
@@ -147,7 +143,7 @@ const report: LinkReport = {
   checked: new Date().toISOString().slice(0, 10),
   problems: problems.toSorted((a, b) => a.id.localeCompare(b.id)),
 };
-await writeFile(data("links.json"), `${JSON.stringify(report, null, 2)}\n`);
+await writeFile(reportFile, `${JSON.stringify(report, null, 2)}\n`);
 
 const count = (state: LinkProblem["state"]) =>
   problems.filter((problem) => problem.state === state).length;
