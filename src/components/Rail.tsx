@@ -2,6 +2,7 @@ import { followLink } from "../location.ts";
 import { Menu } from "./Menu.tsx";
 import "./Rail.css";
 import { RailLinks } from "./RailLinks.tsx";
+import { site } from "../site.ts";
 
 export function Rail({ current }: { current: string }) {
   return (
@@ -13,7 +14,7 @@ export function Rail({ current }: { current: string }) {
         <a
           className="rail-logo"
           href={import.meta.env.BASE_URL}
-          aria-label="Galaxia"
+          aria-label={site.name}
           onClick={followLink}
         >
           <svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true">
@@ -30,10 +31,7 @@ export function Rail({ current }: { current: string }) {
         <p className="rail-blurb">
           Una selección diaria de sitios, herramientas y recursos.
         </p>
-        <a
-          className="rail-source"
-          href="https://github.com/totallynotdavid/urls"
-        >
+        <a className="rail-source" href={site.repository}>
           Código en GitHub
         </a>
       </div>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .ring { fill: #fff }
+      .hole { fill: #111 }
+    }
+  </style>
+  <circle class="ring" cx="14" cy="14" r="14" fill="#111" />
+  <circle class="hole" cx="14" cy="14" r="5" fill="#fff" />
+</svg>
