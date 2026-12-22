@@ -39,7 +39,7 @@ export const categories: Category[] = [
     title: "Búsqueda",
     group: "explorar",
     subtitle: "Buscadores e indexadores",
-    subs: [],
+    subs: ["Google"],
   },
   {
     slug: "desarrollo",
@@ -85,7 +85,7 @@ export const categories: Category[] = [
     title: "Discoteca",
     group: "recursos",
     subtitle: "Música y audiolibros",
-    subs: [],
+    subs: ["Efectos de sonido"],
   },
   {
     slug: "basededatos",
@@ -99,7 +99,7 @@ export const categories: Category[] = [
     title: "Software",
     group: "recursos",
     subtitle: "Programas y aplicaciones",
-    subs: [],
+    subs: ["PWA"],
   },
   {
     slug: "utilidades",

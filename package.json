@@ -11,7 +11,8 @@
     "typecheck": "tsc",
     "fix": "oxlint --fix && oxfmt .",
     "links": "bun scripts/check-links.ts",
-    "lint": "bun run lint:js && bun run lint:format && bun run lint:md",
+    "lint": "bun run lint:js && bun run lint:format && bun run lint:md && bun run lint:entries",
+    "lint:entries": "bun scripts/check-entries.ts",
     "lint:format": "oxfmt --check .",
     "lint:js": "oxlint --deny-warnings",
     "lint:md": "markdownlint-cli2 '*.md' '.github/*.md'",
@@ -30,6 +31,7 @@
     "markdownlint-cli2": "^0.24.2",
     "oxfmt": "^0.83.0",
     "oxlint": "^1.98.0",
+    "sharp": "^0.35.6",
     "typescript": "^7.1.2",
     "vite": "^8.4.5"
   }
