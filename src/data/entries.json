@@ -902,6 +902,7 @@
     "category": "diseno",
     "note": "Herramienta de diseño para crear, compartir y publicar.",
     "added": "2026-05-08",
+    "video": "video/paper.mp4",
     "image": {
       "src": "img/paper.avif",
       "width": 640,
@@ -1000,6 +1001,7 @@
     "category": "diseno",
     "note": "Espacio para guardar y descubrir inspiración visual.",
     "added": "2026-07-16",
+    "video": "video/cosmos.mp4",
     "image": {
       "src": "img/cosmos.avif",
       "width": 640,
@@ -5642,6 +5644,7 @@
     "note": "Agente de programación y entorno de desarrollo.",
     "added": "2025-10-15",
     "icon": "icons/amp.webp",
+    "video": "video/amp.mp4",
     "image": {
       "src": "img/amp.avif",
       "width": 640,

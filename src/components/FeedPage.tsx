@@ -3,6 +3,7 @@ import { find } from "../data/search.ts";
 import type { Category } from "../types.ts";
 import "./FeedPage.css";
 import { Pills } from "./Pills.tsx";
+import { PlaybackButton } from "./PlaybackButton.tsx";
 import { Rail } from "./Rail.tsx";
 import { Results } from "./Results.tsx";
 import { Search } from "./Search.tsx";
@@ -16,6 +17,7 @@ export function FeedPage({ category }: { category: Category }) {
     () => find({ category: category.slug, sub, sort, query: settled }),
     [category.slug, sub, sort, settled],
   );
+  const hasClips = [...here, ...elsewhere].some((entry) => entry.video);
   const header = useRef<HTMLElement>(null);
 
   /** New results start at their top, under the sticky bar. */
@@ -42,6 +44,7 @@ export function FeedPage({ category }: { category: Category }) {
               showFirst();
             }}
           />
+          {hasClips && <PlaybackButton />}
           <SortMenu
             value={sort}
             onChange={(value) => {

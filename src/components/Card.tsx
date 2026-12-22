@@ -1,5 +1,6 @@
 import { describe, isArchived } from "../describe.ts";
 import type { Entry } from "../types.ts";
+import { Clip } from "./Clip.tsx";
 import { Icon } from "./Icon.tsx";
 import { LanguageMark } from "./LanguageMark.tsx";
 import { LinkMark } from "./LinkMark.tsx";
@@ -41,6 +42,7 @@ export function Card({ entry, order }: { entry: Entry; order: number }) {
             loading={order === 0 ? "eager" : "lazy"}
             fetchPriority={order === 0 ? "high" : undefined}
           />
+          {entry.video && <Clip src={entry.video} />}
           <span className="media-label">
             <span className="media-icon">
               <Icon entry={entry} />
