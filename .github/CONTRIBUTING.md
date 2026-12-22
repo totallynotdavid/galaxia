@@ -27,20 +27,40 @@ El sitio queda en <http://localhost:5173/galaxia/> y se recarga al guardar.
 | `bun run typecheck` | Revisa los tipos.                                                    |
 | `bun run fix`       | Aplica las correcciones seguras y da formato.                        |
 | `bun run check`     | Ejecuta `lint`, `typecheck` y `build`, como la integración continua. |
+| `bun run add <url>` | Añade un enlace con su nombre, icono, miniatura y fecha.             |
 | `bun run links`     | Comprueba los enlaces y escribe `src/data/links.json`.               |
 
-## Añadir o corregir un enlace
+## Añadir un enlace
 
-1. Abre [`src/data/entries.json`](../src/data/entries.json).
-2. Copia una entrada vecina. Los campos son `id` (único, en minúsculas y con
-   guiones), `name`, `url`, `category`, `note` y `added` (`AAAA-MM-DD`). `sub`
-   es opcional y debe existir en la lista `subs` de la categoría.
-3. Escribe una nota de una línea que diga para qué sirve el enlace. Si el sitio
-   se puede leer en español, añade `"lang": "es"`; la tarjeta lo muestra.
-4. Revisa el resultado con `bun run dev`.
-5. Ejecuta `bun run lint:entries`. Señala campos que faltan o sobran, categorías
-   que no existen, enlaces repetidos y archivos de `public/` que ninguna entrada
-   usa. La integración continua ejecuta la misma revisión.
+```sh
+bun run add https://ejemplo.com --sub Tipografías --note "Para qué sirve"
+```
+
+El comando abre la página en Chrome, que debe estar instalado, y toma de ella el
+nombre, el icono y la miniatura. Si la página no ofrece una imagen adecuada, usa
+una captura. Luego escribe la entrada en
+[`src/data/entries.json`](../src/data/entries.json) y muestra el resultado.
+
+- `--category`: categoría de [`src/categories.ts`](../src/categories.ts). Sin
+  ella, el enlace va a `diseno`.
+- `--sub`: una de las `subs` de la categoría.
+- `--note`: una línea en español que diga para qué sirve el enlace.
+- `--name`: reemplaza el nombre que da la página.
+- `--added`: fecha `AAAA-MM-DD`. Sin ella, la de hoy.
+- `--image`: archivo o dirección de otra miniatura, o `none` para no usar
+  ninguna.
+
+Antes de subir el cambio, mira la miniatura y revisa la tarjeta con
+`bun run dev`.
+
+## Corregir un enlace
+
+Edita su entrada en `src/data/entries.json`. `id` es único y va en minúsculas y
+con guiones. `"lang": "es"` indica que el sitio se puede leer en español, y la
+tarjeta lo muestra. Después ejecuta `bun run lint:entries`: señala campos que
+faltan o sobran, categorías que no existen, enlaces repetidos y archivos de
+`public/` que ninguna entrada usa. La integración continua ejecuta la misma
+revisión.
 
 ## Revisar los enlaces rotos
 

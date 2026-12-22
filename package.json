@@ -4,6 +4,7 @@
   "author": "totallynotdavid",
   "type": "module",
   "scripts": {
+    "add": "bun scripts/add-entry.ts",
     "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist/server && bun scripts/prerender.ts",
     "check": "bun run lint && bun run typecheck && bun run build",
     "dev": "vite",
