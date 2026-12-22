@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import "./Menu.css";
 import { RailLinks } from "./RailLinks.tsx";
+import { site } from "../site.ts";
 
 /** Matches the width at which Rail.css hides the menu button. */
 const wide = "(min-width: 760px)";
@@ -59,10 +60,7 @@ export function Menu({ current }: { current: string }) {
           <p className="menu-blurb">
             Una selección diaria de sitios, herramientas y recursos.
           </p>
-          <a
-            className="menu-source"
-            href="https://github.com/totallynotdavid/urls"
-          >
+          <a className="menu-source" href={site.repository}>
             Código en GitHub
           </a>
         </div>

@@ -1,0 +1,12 @@
+@layer components {
+  .not-found-link {
+    display: inline-flex;
+    align-items: center;
+    height: 44px;
+    margin-top: 16px;
+    padding-inline: 20px;
+    border-radius: 22px;
+    color: var(--paper);
+    background: var(--ink);
+  }
+}
