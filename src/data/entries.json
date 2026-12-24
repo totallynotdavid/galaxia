@@ -11231,5 +11231,37 @@
       "height": 336
     },
     "icon": "icons/fontsight.webp"
+  },
+  {
+    "id": "bb-pop",
+    "name": "BB-POP",
+    "url": "https://brightbandtech.github.io/bb-pop/",
+    "category": "diseno",
+    "sub": "Animaciones",
+    "note": "Página de un modelo meteorológico abierto, con figuras animadas y gráficos claros",
+    "added": "2026-12-24",
+    "image": {
+      "src": "img/bb-pop.avif",
+      "width": 640,
+      "height": 320
+    },
+    "icon": "icons/bb-pop.webp",
+    "video": "video/bb-pop.mp4"
+  },
+  {
+    "id": "teki",
+    "name": "Teki",
+    "url": "https://www.teki.gg/",
+    "category": "diseno",
+    "sub": "Animaciones",
+    "note": "Portafolio con señales que reaccionan al puntero y transiciones de entrada",
+    "added": "2026-12-24",
+    "image": {
+      "src": "img/teki.avif",
+      "width": 640,
+      "height": 336
+    },
+    "icon": "icons/teki.webp",
+    "video": "video/teki.mp4"
   }
 ]
