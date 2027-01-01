@@ -11263,5 +11263,19 @@
     },
     "icon": "icons/teki.webp",
     "video": "video/teki.mp4"
+  },
+  {
+    "id": "refto-explore",
+    "name": "Refto Explore",
+    "url": "https://refto.one/explore",
+    "category": "diseno",
+    "note": "Galería de sitios web con capturas de página completa y filtros por categoría, estilo y tema; para ver la lista completa hace falta una cuenta gratuita",
+    "added": "2027-01-02",
+    "image": {
+      "src": "img/refto-explore.avif",
+      "width": 640,
+      "height": 354
+    },
+    "icon": "icons/refto-explore.webp"
   }
 ]
